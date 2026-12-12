@@ -32,6 +32,9 @@ describe('layout', () => {
     expect(themeIdx).toBeGreaterThan(-1)
     expect(cssIdx === -1 || themeIdx < cssIdx).toBe(true)
   })
+  it('has a labelled light/dark toggle in the header', () => {
+    expect(page.querySelector('header button[aria-label="Koyu temaya geç"]')).not.toBeNull()
+  })
   it('does not mark html.js before the app bundle runs (failed JS must not hide content)', () => {
     const head = html.slice(0, html.indexOf('</head>'))
     const inline = [...head.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join('\n')

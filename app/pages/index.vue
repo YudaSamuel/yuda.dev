@@ -11,9 +11,9 @@ useSchemaOrg([businessSchema(yuda.business)])
   <div>
     <HomeHero />
     <HomeServices />
+    <HomeWhy />
     <HomeProcess />
     <HomeSolutions />
-    <HomeWhy />
     <HomeProducts />
     <HomeLatestPosts />
     <HomeFaq />

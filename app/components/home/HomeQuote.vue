@@ -7,39 +7,20 @@ const wa = computed(() => {
 </script>
 
 <template>
-  <section id="teklif" class="pb-24 sm:pb-32" aria-labelledby="teklif-baslik">
+  <section id="teklif" class="border-t border-border py-24 text-center sm:py-32" aria-labelledby="teklif-baslik">
     <UiContainer>
-      <div v-reveal class="relative isolate overflow-hidden rounded-[2rem] border border-border bg-card px-6 py-14 sm:px-14 sm:py-16">
-        <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
-        <div class="absolute -right-24 -top-24 -z-10 size-80 rounded-full bg-brand-bright/15 blur-3xl" aria-hidden="true" />
-        <div class="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
-          <div>
-            <p class="mb-4 inline-flex items-center gap-2 font-mono text-xs font-medium uppercase tracking-[0.18em] text-brand">
-              <span class="text-brand-bright" aria-hidden="true">&lt;/&gt;</span>Teklif ve iletişim
-            </p>
-            <h2 id="teklif-baslik" class="text-3xl font-bold leading-tight sm:text-5xl">Projenizi konuşalım</h2>
-            <p class="mt-5 max-w-xl text-lg leading-relaxed text-fg-muted">
-              Ücretsiz keşif görüşmesinde ihtiyacınızı dinliyor, size yazılı ve net bir teklif hazırlıyoruz.
-            </p>
-            <p class="mt-6 text-sm text-fg-muted">
-              <span class="font-medium text-fg">Hizmet bölgesi:</span>
-              {{ yuda.business.areaServed.join(' · ') }}
-            </p>
-          </div>
-          <div class="flex flex-col gap-3">
-            <UiButton to="/iletisim" size="lg">
-              Teklif formunu doldur
-              <Icon name="lucide:arrow-right" class="size-5" aria-hidden="true" />
-            </UiButton>
-            <UiButton v-if="wa" :to="wa" size="lg" variant="secondary">
-              <Icon name="lucide:message-circle" class="size-5" aria-hidden="true" />WhatsApp'tan yaz
-            </UiButton>
-            <a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 text-fg-muted transition-colors hover:text-fg">
-              <Icon name="lucide:mail" class="size-5" aria-hidden="true" />{{ yuda.business.email }}
-            </a>
-          </div>
-        </div>
+      <h2 id="teklif-baslik" class="text-4xl font-semibold leading-tight sm:text-6xl">Projenizi konuşalım</h2>
+      <p class="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-fg-muted">
+        Ücretsiz keşif görüşmesinde ihtiyacınızı dinler, size yazılı ve net bir teklif hazırlarız.
+      </p>
+      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <UiButton to="/iletisim" size="lg">Ücretsiz teklif al</UiButton>
+        <UiButton v-if="wa" :to="wa" size="lg" variant="secondary">
+          <Icon name="lucide:message-circle" class="size-4" aria-hidden="true" />WhatsApp'tan yaz
+        </UiButton>
+        <a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center justify-center rounded-lg border border-border bg-card px-5 text-[0.9375rem] font-medium shadow-xs transition-colors duration-150 hover:bg-bg-inset">{{ yuda.business.email }}</a>
       </div>
+      <p class="mt-8 text-sm text-fg-muted">Hizmet bölgesi: {{ yuda.business.areaServed.join(', ') }}</p>
     </UiContainer>
   </section>
 </template>

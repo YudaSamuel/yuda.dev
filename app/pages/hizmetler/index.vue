@@ -14,8 +14,6 @@ useSchemaOrg([businessSchema(yuda.business)])
 <template>
   <div>
     <header class="relative isolate overflow-hidden border-b border-border">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
-      <div class="bg-glow absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="py-14 sm:py-24">
           <SiteBreadcrumbs :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Hizmetler', path: '/hizmetler' }]" />
@@ -35,7 +33,7 @@ useSchemaOrg([businessSchema(yuda.business)])
         <li v-reveal="160">
           <NuxtLink to="/urunler" class="card-lift flex h-full flex-col justify-between rounded-2xl border border-dashed border-border bg-bg-subtle p-6 sm:p-7">
             <div>
-              <p class="font-mono text-xs uppercase tracking-widest text-brand">Hazır çözümler</p>
+              <p class="text-sm font-medium text-fg-muted">Hazır çözümler</p>
               <h2 class="mt-3 text-xl font-semibold">Hazır scriptler</h2>
               <p class="mt-2 leading-relaxed text-fg-muted">Belirli bir işi bugün çözmek isteyen geliştiriciler için tek seferlik ödemeli ürünler.</p>
             </div>

@@ -9,7 +9,6 @@ useSeoMeta({ robots: 'noindex, follow' })
 
 <template>
   <section class="relative isolate overflow-hidden">
-    <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
     <UiContainer>
       <div class="mx-auto max-w-2xl py-24 text-center sm:py-32">
         <span class="inline-flex size-16 items-center justify-center rounded-full bg-brand-soft text-brand">

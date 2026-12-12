@@ -27,7 +27,7 @@ const proofs = [
             <a :href="p.href" target="_blank" rel="noopener" class="card-lift group flex h-full flex-col rounded-2xl border border-border bg-card p-7">
               <div class="flex items-center justify-between">
                 <span class="inline-flex size-12 items-center justify-center rounded-xl bg-brand-soft text-brand"><Icon :name="p.icon" class="size-6" aria-hidden="true" /></span>
-                <span class="font-mono text-xs uppercase tracking-widest text-fg-muted">Hedef · {{ p.target }}</span>
+                <span class="text-sm font-medium text-fg-muted">Hedef · {{ p.target }}</span>
               </div>
               <h3 class="mt-6 text-xl font-semibold">{{ p.title }}</h3>
               <p class="mt-2 flex-1 leading-relaxed text-fg-muted">{{ p.text }}</p>

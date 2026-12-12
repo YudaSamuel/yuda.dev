@@ -47,7 +47,7 @@ const values = [
         </div>
         <aside class="space-y-4">
           <div class="rounded-2xl border border-border bg-card p-6">
-            <p class="font-mono text-xs uppercase tracking-widest text-brand">Hizmet bölgesi</p>
+            <p class="text-sm font-medium text-fg-muted">Hizmet bölgesi</p>
             <p class="mt-3 text-fg">{{ yuda.business.areaServed.join(', ') }}</p>
             <p class="mt-2 text-sm text-fg-muted">Türkiye'nin her yerinden projeleri online yürütüyoruz.</p>
           </div>

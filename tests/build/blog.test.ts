@@ -99,3 +99,13 @@ describe('category page', () => {
     expect(postLinks(page.querySelector('main')!)).toEqual(expected)
   })
 })
+
+describe('pagination', () => {
+  const totalPages = Math.ceil(livePosts().length / 9)
+  it.runIf(totalPages > 1)('links the next page and marks the current one', () => {
+    const nav = readPage('/blog').querySelector('nav[aria-label="Sayfalar"]')!
+    expect(nav.querySelector('a[rel="next"]')!.getAttribute('href')).toBe('/blog/sayfa/2/')
+    expect(nav.querySelector('a[aria-current="page"]')!.text.trim()).toBe('1')
+    expect(nav.text).toContain(`Sayfa 1 / ${totalPages}`)
+  })
+})

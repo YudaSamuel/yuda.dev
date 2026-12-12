@@ -7,11 +7,11 @@ const props = withDefaults(defineProps<{
 
 const external = computed(() => /^https?:\/\//.test(props.to))
 const classes = computed(() => [
-  'inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-colors duration-200 min-h-11',
-  props.size === 'lg' ? 'px-6 py-3 text-base' : 'px-4 py-2 text-sm',
-  props.variant === 'primary' && 'bg-brand text-brand-fg hover:bg-brand-hover',
-  props.variant === 'secondary' && 'border border-border bg-card text-fg hover:border-fg-muted',
-  props.variant === 'ghost' && 'text-fg hover:bg-bg-subtle',
+  'inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-150',
+  props.size === 'lg' ? 'min-h-11 px-5 text-[0.9375rem]' : 'min-h-9 px-3.5 text-sm',
+  props.variant === 'primary' && 'bg-primary text-primary-fg hover:bg-primary-hover',
+  props.variant === 'secondary' && 'border border-border bg-card text-fg shadow-xs hover:bg-bg-inset',
+  props.variant === 'ghost' && 'text-fg hover:bg-bg-inset',
 ])
 </script>
 

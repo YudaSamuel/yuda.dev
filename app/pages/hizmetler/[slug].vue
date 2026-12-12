@@ -21,8 +21,6 @@ useSchemaOrg([
 <template>
   <article v-if="service">
     <header class="relative isolate overflow-hidden border-b border-border">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
-      <div class="bg-glow absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="py-14 sm:py-24">
           <SiteBreadcrumbs :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Hizmetler', path: '/hizmetler' }, { name: service.navTitle, path: service.path }]" />
@@ -49,7 +47,7 @@ useSchemaOrg([
         </div>
         <aside class="lg:sticky lg:top-24 lg:self-start">
           <div class="rounded-2xl border border-border bg-card p-6">
-            <p class="font-mono text-xs uppercase tracking-widest text-brand">Fiyatlandırma</p>
+            <p class="text-sm font-medium text-fg-muted">Fiyatlandırma</p>
             <p class="mt-3 text-sm leading-relaxed text-fg-muted">{{ service.priceNote }}</p>
             <UiButton to="/iletisim" class="mt-5 w-full">Ücretsiz teklif iste</UiButton>
           </div>
@@ -96,7 +94,7 @@ useSchemaOrg([
       <UiContainer>
         <div class="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <div>
-            <p class="font-mono text-xs uppercase tracking-[0.18em] text-brand">Teklif</p>
+            <p class="text-sm font-medium text-fg-muted">Teklif</p>
             <h2 id="hizmet-teklif-baslik" class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">{{ service.navTitle }} için ücretsiz teklif alın</h2>
             <p class="mt-4 text-lg leading-relaxed text-fg-muted">Formu doldurun, ihtiyacınızı konuşmak için size dönelim. Yazılı ve net bir teklifle ilerleriz.</p>
           </div>

@@ -49,11 +49,10 @@ const trail = [
 <template>
   <article v-if="post">
     <header class="relative isolate overflow-hidden border-b border-border">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="py-12 sm:py-16">
           <SiteBreadcrumbs :trail="trail" />
-          <NuxtLink :to="`/blog/kategori/${post.category}`" class="mt-10 inline-block font-mono text-xs uppercase tracking-[0.18em] text-brand">{{ categoryLabel(post.category) }}</NuxtLink>
+          <NuxtLink :to="`/blog/kategori/${post.category}`" class="mt-10 inline-block text-sm font-medium text-fg-muted">{{ categoryLabel(post.category) }}</NuxtLink>
           <h1 class="mt-3 max-w-4xl text-4xl font-bold leading-[1.1] sm:text-5xl">{{ post.title }}</h1>
           <p class="mt-5 max-w-3xl text-lg leading-relaxed text-fg-muted">{{ post.description }}</p>
           <p class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-fg-muted">
@@ -78,11 +77,11 @@ const trail = [
         <div v-if="extras?.services.length || extras?.products.length" class="mt-14 grid gap-4 sm:grid-cols-2">
           <NuxtLink v-for="s in extras.services" :key="s.path" :to="s.path" class="card-lift flex gap-4 rounded-2xl border border-border bg-card p-5">
             <Icon :name="s.icon" class="mt-1 size-6 shrink-0 text-brand" aria-hidden="true" />
-            <span><span class="block font-mono text-xs uppercase tracking-wider text-fg-muted">Hizmet</span><span class="mt-1 block font-semibold">{{ s.navTitle }}</span><span class="mt-1 block text-sm text-fg-muted">{{ s.summary }}</span></span>
+            <span><span class="block text-sm font-medium text-fg-muted">Hizmet</span><span class="mt-1 block font-semibold">{{ s.navTitle }}</span><span class="mt-1 block text-sm text-fg-muted">{{ s.summary }}</span></span>
           </NuxtLink>
           <NuxtLink v-for="x in extras.products" :key="x.path" :to="x.path" class="card-lift flex gap-4 rounded-2xl border border-border bg-card p-5">
             <Icon name="lucide:package" class="mt-1 size-6 shrink-0 text-brand" aria-hidden="true" />
-            <span><span class="block font-mono text-xs uppercase tracking-wider text-fg-muted">Hazır script · ${{ x.price }}</span><span class="mt-1 block font-semibold">{{ x.name }}</span><span class="mt-1 block text-sm text-fg-muted">{{ x.summary }}</span></span>
+            <span><span class="block text-sm font-medium text-fg-muted">Hazır script · ${{ x.price }}</span><span class="mt-1 block font-semibold">{{ x.name }}</span><span class="mt-1 block text-sm text-fg-muted">{{ x.summary }}</span></span>
           </NuxtLink>
         </div>
 
@@ -93,7 +92,7 @@ const trail = [
 
       <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start">
         <nav v-if="toc.length" aria-labelledby="bu-yazida" class="rounded-2xl border border-border bg-card p-6">
-          <p id="bu-yazida" class="font-mono text-xs uppercase tracking-widest text-brand">Bu yazıda</p>
+          <p id="bu-yazida" class="text-sm font-medium text-fg-muted">Bu yazıda</p>
           <ol class="mt-4 space-y-2.5 text-sm">
             <li v-for="l in toc" :key="l.id">
               <a :href="`#${l.id}`" class="text-fg-muted transition-colors hover:text-fg">{{ l.text }}</a>

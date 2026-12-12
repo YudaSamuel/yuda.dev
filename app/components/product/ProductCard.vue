@@ -4,7 +4,7 @@ defineProps<{ product: { path: string; name: string; summary: string; price: num
 
 <template>
   <NuxtLink :to="product.path" class="card-lift group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card">
-    <div class="relative aspect-[16/9] overflow-hidden bg-bg-inset">
+    <div class="relative aspect-[16/9] overflow-hidden border-b border-border bg-bg-inset">
       <img :src="product.images[0].src" :alt="product.images[0].alt" width="640" height="360" loading="lazy" decoding="async" class="size-full object-cover transition-transform duration-500 group-hover:scale-105">
       <span v-if="product.status === 'out_of_stock'" class="absolute left-3 top-3 rounded-full bg-fg px-3 py-1 text-xs font-medium text-bg">Stokta yok</span>
     </div>

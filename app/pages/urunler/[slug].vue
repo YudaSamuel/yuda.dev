@@ -39,12 +39,11 @@ useSchemaOrg([
 <template>
   <article v-if="product">
     <header class="relative isolate overflow-hidden border-b border-border">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-2">
           <div>
             <SiteBreadcrumbs :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Ürünler', path: '/urunler' }, { name: product.name, path: product.path }]" />
-            <p class="mt-10 font-mono text-xs uppercase tracking-[0.18em] text-brand">Hazır script</p>
+            <p class="mt-10 text-sm font-medium text-fg-muted">Hazır script</p>
             <h1 class="mt-3 text-4xl font-bold leading-[1.08] sm:text-5xl">{{ product.name }}</h1>
             <p class="mt-5 text-lg leading-relaxed text-fg-muted">{{ product.summary }}</p>
             <div class="mt-8 flex flex-wrap items-center gap-4">

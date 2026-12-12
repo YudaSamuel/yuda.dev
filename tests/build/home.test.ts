@@ -12,7 +12,7 @@ describe('home structure', () => {
     expect(h1[0].text).toContain('Antalya')
   })
   it('orders sections per the design rules', () => {
-    expect(sectionIds()).toEqual(['hero', 'hizmetler', 'surec', 'cozumler', 'neden-yuda', 'urunler', 'blog', 'sss', 'teklif'])
+    expect(sectionIds()).toEqual(['hero', 'hizmetler', 'neden-yuda', 'surec', 'cozumler', 'urunler', 'blog', 'sss', 'teklif'])
   })
   it('uses h2 for every section heading after the hero', () => {
     for (const id of sectionIds().slice(1)) {
@@ -30,6 +30,11 @@ describe('hero', () => {
     expect(hero.querySelector('a[href="/iletisim/"]')).not.toBeNull()
     expect(hero.querySelector('a[href="/hizmetler/"]')).not.toBeNull()
   })
+  it('keeps the sample interfaces decorative and says the data is sample data', () => {
+    const wall = hero.querySelector('[aria-hidden="true"]')!
+    expect(wall.querySelectorAll('a, button, input')).toHaveLength(0)
+    expect(hero.text).toContain('örnek verilerle')
+  })
   it('is never gated behind a scroll reveal', () => {
     expect(hero.querySelectorAll('[data-reveal]')).toHaveLength(0)
   })
@@ -40,9 +45,9 @@ describe('sections', () => {
     const links = page.querySelectorAll('section#hizmetler a[href^="/hizmetler/"]').filter((a) => a.getAttribute('href') !== '/hizmetler/')
     expect(links).toHaveLength(5)
   })
-  it('explains the delivery process in at least 4 steps with a diagram', () => {
+  it('explains the delivery process in at least 4 steps, each with its deliverable', () => {
     expect(page.querySelectorAll('section#surec [data-step]').length).toBeGreaterThanOrEqual(4)
-    expect(page.querySelector('section#surec svg[role="img"]')).not.toBeNull()
+    expect(page.querySelector('section#surec')!.text).toContain('Güvenlik ve kalite raporu')
   })
   it('shows Antalya sector solutions', () => {
     const text = page.querySelector('section#cozumler')!.text

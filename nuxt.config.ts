@@ -34,7 +34,7 @@ export default defineNuxtConfig({
       htmlAttrs: { lang: 'tr' },
       meta: [
         { name: 'theme-color', content: '#ffffff', media: '(prefers-color-scheme: light)' },
-        { name: 'theme-color', content: '#0b1120', media: '(prefers-color-scheme: dark)' },
+        { name: 'theme-color', content: '#09090b', media: '(prefers-color-scheme: dark)' },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
@@ -54,11 +54,12 @@ export default defineNuxtConfig({
     },
   },
   fonts: {
-    // Body text uses the system font stack (zero download, full Turkish support).
-    // Only the brand display font is self-hosted; not preloaded so it never
-    // competes with CSS for first paint (font-display: swap).
+    // Geist sets all site text (variable font, one file per subset). Outfit is only
+    // for the logo wordmark. Not preloaded, so fonts never compete with CSS for
+    // first paint (font-display: swap with metric-matched fallbacks).
     defaults: { subsets: ['latin', 'latin-ext'], preload: false },
     families: [
+      { name: 'Geist', weights: ['400 700'], provider: 'google' },
       { name: 'Outfit', weights: [700], provider: 'google' },
     ],
   },

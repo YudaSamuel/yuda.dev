@@ -15,7 +15,7 @@ watch(() => route.path, () => {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-border bg-bg/85 backdrop-blur supports-[backdrop-filter]:bg-bg/70">
+  <header class="sticky top-0 z-50 border-b border-border bg-bg">
     <UiContainer>
       <div class="flex h-16 items-center justify-between gap-4">
         <NuxtLink to="/" class="flex items-center text-fg" aria-label="Yuda ana sayfa">

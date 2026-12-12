@@ -15,7 +15,6 @@ const links = [
 <template>
   <NuxtLayout>
     <section class="relative isolate overflow-hidden">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="mx-auto max-w-2xl py-24 text-center sm:py-32">
           <p class="font-mono text-sm text-brand"><span class="text-brand-bright">&lt;/</span> {{ error?.statusCode ?? 500 }} <span class="text-brand-bright">&gt;</span></p>

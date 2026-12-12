@@ -4,8 +4,6 @@ defineProps<{ title: string; subtitle: string; trail: { name: string; path: stri
 
 <template>
   <header class="relative isolate overflow-hidden border-b border-border">
-    <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
-    <div class="bg-glow absolute inset-0 -z-10" aria-hidden="true" />
     <UiContainer>
       <div class="py-14 sm:py-20">
         <SiteBreadcrumbs :trail="trail" />

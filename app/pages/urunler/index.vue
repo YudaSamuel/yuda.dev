@@ -12,8 +12,6 @@ usePageSeo({
 <template>
   <div>
     <header class="relative isolate overflow-hidden border-b border-border">
-      <div class="bg-grid absolute inset-0 -z-10" aria-hidden="true" />
-      <div class="bg-glow absolute inset-0 -z-10" aria-hidden="true" />
       <UiContainer>
         <div class="py-14 sm:py-24">
           <SiteBreadcrumbs :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Ürünler', path: '/urunler' }]" />
