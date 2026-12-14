@@ -120,6 +120,10 @@
 .prose-yuda ol { @apply list-decimal pl-6 space-y-2 marker:text-brand marker:font-semibold; }
 .prose-yuda strong { @apply text-fg font-semibold; }
 .prose-yuda code { @apply rounded bg-bg-inset px-1.5 py-0.5 text-[0.9em]; }
+.prose-table { @apply overflow-x-auto rounded-xl border border-border; }
+.prose-table table { @apply w-full min-w-[36rem] border-collapse text-left text-[0.9375rem] leading-normal; }
+.prose-table th { @apply bg-bg-subtle px-4 py-3 text-sm font-medium text-fg; }
+.prose-table td { @apply border-t border-border px-4 py-3 align-top; }
 .prose-yuda h2 a, .prose-yuda h3 a { @apply text-inherit no-underline; }
 
 /* ---------- Reduced motion: show everything, no movement ---------- */

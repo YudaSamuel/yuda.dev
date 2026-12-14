@@ -1,6 +1,6 @@
 ---
-title: "Antalya Web Tasarım Hizmeti"
-description: "Antalya'da işletmenize özel, hızlı ve Google uyumlu web sitesi tasarımı. Kurumsal site, tanıtım sayfası ve yerel SEO altyapısı tek elden."
+title: "Antalya Web Tasarım ve Web Sitesi Yapımı"
+description: "Antalya'da işletmenize özel web sitesi yapımı: hızlı, mobil uyumlu, yerel SEO altyapısı hazır. Kurumsal siteler 2–4 haftada yayında. Teklif alın."
 h1: "Antalya Web Tasarım"
 navTitle: "Web Tasarım"
 icon: "lucide:layout-template"
@@ -21,6 +21,12 @@ faqs:
 ## Kimler için?
 
 Antalya'da müşterisine internette ulaşmak isteyen her işletme için: oteller ve pansiyonlar, restoran ve kafeler, klinikler, emlak ofisleri, tur ve tekne şirketleri, avukatlık ve muhasebe büroları, yerel mağazalar. Amacımız "güzel görünen" bir siteden çok **müşteri getiren** bir site kurmak.
+
+Otel, butik otel ve tatil köyleri için web sitesinde önceliğimiz doğrudan rezervasyondur. Komisyonlu kanallara bağımlılığı azaltmanın yollarını [otel web sitesiyle doğrudan rezervasyon](/blog/otel-web-sitesi-dogrudan-rezervasyon/) yazımızda anlattık.
+
+## Antalya'da web sitesi yapımına nereden başlanır?
+
+Önce sitenin tek bir işi olmalı: telefon açtırmak, rezervasyon almak ya da teklif formu doldurtmak. Sayfalar, metinler ve bütçe bu hedefe göre belirlenir. Teklif almadan önce [Antalya'da web sitesi yaptırma rehberimizi](/blog/antalya-web-sitesi-yaptirmak/) okumanız, aldığınız teklifleri karşılaştırmanızı kolaylaştırır. Haritada görünmek için ayrıca [Google İşletme Profili](/blog/google-isletme-profili-nasil-acilir/) açmanız gerekir.
 
 ## Neler dahil?
 

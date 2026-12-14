@@ -1,7 +1,8 @@
 ---
-title: "Bug Bounty Nedir? Philips ve chess.com Deneyimimiz"
-description: "Bug bounty programları nasıl işler, nasıl başlanır, nelere dikkat edilir? Philips ve chess.com'da raporladığımız açıklar üzerinden anlatıyoruz."
+title: "Bug Bounty Nedir, Güvenilir mi? Gerçek Örneklerle"
+description: "Bug bounty nedir, güvenilir mi, nasıl başlanır? Philips ve chess.com'a raporladığımız gerçek güvenlik açıkları üzerinden sade bir anlatım."
 date: "2026-11-23"
+updated: "2026-12-14"
 keyword: "bug bounty nedir"
 category: "gelistiriciler-icin"
 tags: ["bug bounty", "siber güvenlik", "xss"]
@@ -12,6 +13,8 @@ relatedServices: ["siber-guvenlik"]
 ---
 
 **Bug bounty**, bir şirketin belirlediği kapsam ve kurallar içinde güvenlik açığı bulup bildiren araştırmacılara para ödülü verdiği ya da onları bir teşekkür listesinde (Hall of Fame / Hall of Honors) andığı programdır. Para ödülü olmayan türüne **açık bildirim politikası** (Vulnerability Disclosure Policy, VDP) denir.
+
+İngilizce **bounty**, "ödül" demektir; bug bounty de "hata ödülü" anlamına gelir.
 
 Philips'in koordineli açıklama programında Hall of Honors listesine girdik, chess.com'a da kalıcı bir XSS açığı raporladık. Aşağıda programların nasıl işlediğini ve bu iki deneyimden çıkardıklarımızı paylaşıyoruz.
 
@@ -24,6 +27,17 @@ Philips'in koordineli açıklama programında Hall of Honors listesine girdik, c
 | Kapsam | Açıkça listelenmiş alan adları ve uygulamalar | Genellikle daha geniş, "tüm sistemlerimiz" olabilir |
 
 Philips'in programı ikinci türdendir: şirket, güvenlik bildirimlerini nasıl kabul ettiğini açıklar ve geçerli bulgu raporlayan araştırmacıları Hall of Honors listesinde anar.
+
+## Bug bounty güvenilir mi?
+
+Tanınmış platformlardaki ve şirketlerin kendi resmi sitelerindeki programlar gerçektir. Yine de ödül garanti değildir: rapor geçersiz, kapsam dışı ya da daha önce bildirilmiş olabilir. Bir programa güvenmeden önce şunlara bakın:
+
+- Program, şirketin **kendi alan adında** veya bilinen bir platformda mı yayımlanmış?
+- Kapsam, yasak testler ve ödül koşulları yazılı mı?
+- Sizden başvuru ücreti ya da peşin ödeme isteniyor mu? Gerçek programlar araştırmacıdan para istemez.
+- "Güvenli liman" (safe harbor) ifadesi var mı? Kurallara uyan araştırmacıya karşı yasal yola gidilmeyeceğini belirtir.
+
+Şirket tarafında ise program, açık arama iznini yazılı kurallara bağlar. İzin verilmeyen sistemlerde test yapmak programın parçası değildir.
 
 ## Süreç adım adım
 
@@ -39,7 +53,7 @@ Her rapor kabul edilmez. Sık karşılaşılan sonuçlar şunlardır: **duplicat
 
 **Philips:** Bazı alt alan adlarında güvenlik açıkları bulduk ve programın koordineli açıklama süreciyle raporladık; bulgular kabul edildi ve [Philips Hall of Honors](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html) listesinde yer aldık. Büyük kurumlarda ana site çoğu zaman iyi korunur. Açıklar daha az ilgi gören, eski kampanya ya da test için açılıp unutulmuş alt alan adlarında çıkar.
 
-**chess.com:** Kalıcı (stored) XSS açığı bulduk. Stored XSS'te saldırganın girdiği zararlı kod sunucuda saklanır ve o içeriği görüntüleyen kullanıcıların tarayıcısında çalışır. Bu açık üzerinden hesaplara erişilebildiğini gösteren bir bulgu raporladık ve süreci bir [rapor videosuyla](https://www.youtube.com/watch?v=ikSVujJ8fp0) belgeledik.
+**chess.com bug bounty bulgumuz:** Kalıcı (stored) XSS açığı bulduk. Stored XSS'te saldırganın girdiği zararlı kod sunucuda saklanır ve o içeriği görüntüleyen kullanıcıların tarayıcısında çalışır. Bu açık üzerinden hesaplara erişilebildiğini gösteren bir bulgu raporladık ve süreci bir [rapor videosuyla](https://www.youtube.com/watch?v=ikSVujJ8fp0) belgeledik.
 
 İki deneyimin ortak dersleri:
 

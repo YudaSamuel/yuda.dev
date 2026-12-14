@@ -73,6 +73,12 @@ describe('robots.txt and sitemap', () => {
     expect(robots).toMatch(/User-agent: OAI-SearchBot[\s\S]*?Allow: \//)
     expect(robots).toMatch(/User-agent: PerplexityBot[\s\S]*?Allow: \//)
   })
+  it('sitemap has no XSLT stylesheet and leaves out noindex pages', () => {
+    const sm = readFile('sitemap.xml')
+    expect(sm).not.toContain('<?xml-stylesheet')
+    expect(sm).not.toContain('/iletisim/tesekkurler/')
+    expect(sm).toContain('/iletisim/')
+  })
   it('sitemap lists the home page', () => {
     expect(readFile('sitemap.xml')).toContain('<loc>https://yuda.dev/</loc>')
   })

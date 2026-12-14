@@ -2,6 +2,7 @@
 title: "IPTV Nedir, Nasıl Çalışır? Yasal mı? 2026 Rehberi"
 description: "IPTV nedir, nasıl çalışır, OTT ve uydu yayınından farkı ne? Yasal ve lisanssız IPTV ayrımı ve otellerde IPTV sistemleri üzerine sade bir rehber."
 date: "2026-11-28"
+updated: "2026-12-14"
 keyword: "iptv nedir"
 category: "isletmeler-icin"
 tags: ["iptv", "otel", "yayın teknolojileri"]
@@ -114,6 +115,22 @@ Bu sistemlerde kanalların lisansı otel tarafından ilgili yayıncı ya da dağ
 ### IPTV için ne gerekir?
 
 Yeterli hızda bir internet bağlantısı, IPTV'yi destekleyen bir cihaz (set üstü kutu, akıllı TV uygulaması, telefon veya bilgisayar) ve lisanslı bir abonelik.
+
+### TV+ nedir, IPTV mi?
+
+TV+, Turkcell'in televizyon platformudur ve lisanslı bir hizmettir. Evdeki kutulu kullanımı IPTV, telefon ve akıllı TV uygulaması ise OTT mantığıyla çalışır. Güncel paketler ve cihazlar için [Turkcell'in TV+ sayfasına](https://www.turkcell.com.tr/servisler/tvplus) bakın.
+
+### IPTV paralı mı?
+
+Teknolojinin kendisi için ücret ödenmez; ödediğiniz ücret yayın paketi içindir. Lisanslı hizmetler aylık abonelikle çalışır ve fatura keser. Ücret pakete ve kampanyaya göre değişir.
+
+### IPTV'nin içinde neler var?
+
+Lisanslı bir IPTV paketinde genellikle canlı kanallar, isteğe bağlı film ve diziler, program rehberi ve geri izleme bulunur. Hangi kanalların olduğu satın aldığınız pakete bağlıdır; listeyi operatörün kendi sayfasından kontrol edin.
+
+### Set top box (IPTV cihazı) nedir?
+
+Set top box, Türkçesiyle set üstü kutu, ağdan gelen yayını çözüp HDMI ile televizyona aktaran cihazdır. Akıllı televizyonunuzda operatörün resmi uygulaması varsa ayrı bir kutuya ihtiyaç duymayabilirsiniz.
 
 ### IPTV ile OTT aynı şey mi?
 

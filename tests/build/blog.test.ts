@@ -109,3 +109,11 @@ describe('pagination', () => {
     expect(nav.text).toContain(`Sayfa 1 / ${totalPages}`)
   })
 })
+
+describe('tables in posts', () => {
+  it('sit in a scrollable frame so they never squash on phones', () => {
+    const tables = readPage('/blog/iptv-nedir').querySelectorAll('main table')
+    expect(tables.length).toBeGreaterThan(0)
+    for (const t of tables) expect((t.parentNode as any).getAttribute('class')).toContain('prose-table')
+  })
+})

@@ -95,6 +95,7 @@ describe('404 and legacy URLs', () => {
     const t = readFile('terms.html')
     expect(t).toContain('url=/sartlar/')
     expect(t).toContain('<link rel="canonical" href="https://yuda.dev/sartlar/">')
-    expect(t).toContain('noindex')
+    // noindex would tell Google to drop the old URL instead of passing it on to /sartlar/.
+    expect(t).not.toContain('noindex')
   })
 })

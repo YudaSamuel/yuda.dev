@@ -41,6 +41,7 @@ await cover('yuda-ne-demek', 'Yuda Ne Demek? Yüda İsminin Anlamı', 'İşletme
 await cover('telegram-bot-yaptirmak', 'Telegram Bot Yaptırmak: Fiyat ve Süreç', 'İşletmeler İçin')
 await cover('iptv-neden-turkiyede-yasak', "IPTV Türkiye'de Neden Yasak?", 'İşletmeler İçin')
 await cover('iptv-ne-ise-yarar', 'IPTV Ne İşe Yarar? 7 Kullanım Alanı', 'İşletmeler İçin')
+await cover('lisansli-yazilim-nedir', 'Lisanslı Yazılım Nedir?', 'İşletmeler İçin')
 await cover('test-planlanmis', 'Planlanmış Test Yazısı', 'Test')
 console.log('images done')
 

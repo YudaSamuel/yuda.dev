@@ -2,6 +2,7 @@
 title: "Google İşletme Profili Nasıl Açılır? Antalya Rehberi"
 description: "Antalya'daki işletmeniz Google Haritalar'da ve yerel aramalarda görünsün: Google İşletme Profili açma, doğrulama ve öne çıkarma adımları."
 date: "2026-11-21"
+updated: "2026-12-14"
 keyword: "google işletme profili nasıl açılır"
 category: "isletmeler-icin"
 tags: ["yerel seo", "google işletme profili", "antalya"]
@@ -12,6 +13,8 @@ relatedServices: ["web-tasarim"]
 ---
 
 Birisi telefonuna "Antalya web tasarım", "Konyaaltı diş kliniği" ya da "yakınımdaki kafe" yazdığında, Google sonuçların en üstünde genellikle bir harita ve üç işletme gösterir. Bu alana girmenin yolu web sitenizden önce **Google İşletme Profili**'nden geçer. Ücretsizdir, birkaç adımda açılır ve yerel müşterinin sizi bulmasını doğrudan etkiler.
+
+İşletme hesabı veya "Google harita kaydı" diye aradığınız şey de budur: Google Hesabınızla giriş yapar, işletmenizi ekler ve sahibi olduğunuzu doğrularsınız.
 
 Bu rehberde profili nasıl açacağınızı, doğrulayacağınızı ve rakiplerinizin önüne nasıl geçeceğinizi adım adım anlatıyoruz.
 

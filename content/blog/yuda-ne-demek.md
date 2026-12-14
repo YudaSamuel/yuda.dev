@@ -1,7 +1,8 @@
 ---
-title: "Yuda Ne Demek? Yüda İsminin Anlamı ve Kökeni"
+title: "Yuda Ne Demek? Yehuda ve Yahuda İsminin Anlamı"
 description: "Yuda ne demek, Yüda ve Yahuda aynı isim mi? İsmin İbranice kökeni, övgü ve şükran anlamı, farklı dillerdeki yazılışları kaynaklarıyla."
 date: "2026-11-27"
+updated: "2026-12-14"
 keyword: "yuda ne demek"
 category: "isletmeler-icin"
 tags: ["isim anlamı", "yuda", "yüda"]
@@ -34,6 +35,14 @@ Kısa cevap: **övgü ve şükran**. İsmin kökü İbranicedeki **Y-D-H** harfl
 İslami kaynaklarda da aynı kişi **Yahuda** adıyla, Hz. Yakub'un oğullarından ve Hz. Yusuf'un kardeşlerinden biri olarak anılır. Yani isim, üç büyük dinin ortak anlatısında yer alan çok eski bir isimdir.
 
 Bazı dilbilimciler farklı bir köken de önermiştir. Örneğin Edward Lipiński, ismi Arapçadaki "yarık, vadi" anlamına gelen bir kelimeyle ilişkilendirir. Bu görüş azınlıkta kalır. İsim sözlüklerinin büyük çoğunluğu "övgü, şükran" anlamını esas alır.
+
+## Yahuda ve Yehuda ne demek?
+
+**Yehuda** ismin İbranice özgün biçimi, **Yahuda** ise Türkçe ve Arapçadaki karşılığıdır. İkisi de aynı anlamı taşır: "övülen, övgüye değer, şükran". Yani "yahuda ne demek" ile "yuda ne demek" sorularının cevabı aynıdır.
+
+## Jude isminin anlamı
+
+**Jude**, Judah isminin İngilizcedeki kısa biçimidir ve aynı kökten gelir. Anlamı da aynıdır: övgü ve şükran. İngilizce konuşulan ülkelerde erkek adı olarak kullanılır.
 
 ## Yüda ile Yuda aynı isim mi?
 

@@ -2,6 +2,7 @@
 title: "Yazılım Lisans Sistemi Nedir, Neden Gerekir?"
 description: "Sattığınız script ve temaların izinsiz dağıtılmasını nasıl önlersiniz? Lisans sistemlerinin çalışma mantığı, sık yapılan hatalar ve dikkat edilecekler."
 date: "2026-11-20"
+updated: "2026-12-14"
 keyword: "yazılım lisans sistemi"
 category: "gelistiriciler-icin"
 tags: ["lisans", "script", "güvenlik"]
@@ -22,6 +23,8 @@ Lisans sistemi, yazılımınızın yalnızca hak sahibi kişiler tarafından kul
 2. Yazılım kurulduğunda veya belirli aralıklarla, bu anahtarı sizin **lisans sunucunuza** gönderir.
 3. Sunucu anahtarın geçerli olup olmadığını, hangi alan adı veya sunucu için verildiğini kontrol eder.
 4. Doğrulama başarısızsa yazılım çalışmaz ya da sınırlı modda çalışır.
+
+Bu yazı yazılım **satanlar** içindir. Kullandığınız programın lisanslı olup olmadığını merak ediyorsanız [lisanslı yazılım nedir](/blog/lisansli-yazilim-nedir/) yazımıza bakın.
 
 ## Neden gerekir?
 

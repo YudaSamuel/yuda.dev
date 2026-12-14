@@ -1,7 +1,8 @@
 ---
-title: "IPTV Türkiye'de Neden Yasak? Yasak Olan Aslında Ne?"
+title: "IPTV Türkiye'de Neden Yasak, Yasaklandı mı?"
 description: "IPTV Türkiye'de neden yasak sanılıyor? Yasak olan teknoloji değil lisanssız yayın. Hangi kanunlar uygulanıyor, riskler neler, sade bir anlatım."
 date: "2026-12-09"
+updated: "2026-12-14"
 keyword: "iptv neden türkiyede yasak"
 category: "isletmeler-icin"
 tags: ["iptv", "telif hakkı", "rtük"]
@@ -26,6 +27,10 @@ Bu yazıda neyin yasak olduğunu, hangi kanunların uygulandığını ve lisanss
 | Hukuki durum | Yasal | Telif hakkı ihlali, suç |
 
 IPTV yalnızca bir yayın taşıma yöntemidir; uydu veya kablo gibi. Nasıl ki uydudan korsan yayın yapmak uydu teknolojisini yasak yapmıyorsa, lisanssız IPTV de IPTV'yi yasak yapmaz. Teknolojinin nasıl çalıştığını [IPTV nedir](/blog/iptv-nedir/) yazımızda anlattık.
+
+## IPTV yasaklandı mı?
+
+Hayır, IPTV teknolojisi yasaklanmadı. Tivibu gibi lisanslı hizmetler yayında. Haberlerde "IPTV yasaklandı" diye geçen gelişmeler, izinsiz yayın yapan satıcılara yönelik soruşturmalar ve bu yayınların sunulduğu adreslere getirilen erişim engelleridir.
 
 ## Lisanssız IPTV neden yasak? 5 temel neden
 

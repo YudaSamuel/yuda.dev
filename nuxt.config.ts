@@ -78,6 +78,8 @@ export default defineNuxtConfig({
       logo: 'https://yuda.dev/img/logo.png',
     },
   },
+  // No XSL stylesheet: browsers are dropping XSLT and crawlers never needed it.
+  sitemap: { xsl: false, exclude: ['/iletisim/tesekkurler/'] },
   robots: {
     groups: [
       { userAgent: ['OAI-SearchBot', 'PerplexityBot'], allow: ['/'] },
