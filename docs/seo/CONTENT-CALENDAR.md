@@ -17,6 +17,15 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 | Antalya'da Web Sitesi Yaptırmak: 2026 Rehberi | antalya web sitesi yaptırmak | web-tasarim |
 | Yazılım Lisans Sistemi Nedir, Neden Gerekir? | yazılım lisans sistemi | /urunler/lisans-sistemi |
 | Google İşletme Profili Nasıl Açılır? Antalya Rehberi | google işletme profili nasıl açılır | web-tasarim |
+| IPTV Nedir, Nasıl Çalışır? | iptv nedir | yazilim-gelistirme |
+| Yuda Ne Demek? | yuda ne demek | web-tasarim |
+| Telegram Bot Yaptırmak | telegram bot yaptırmak | yazilim-gelistirme |
+| IPTV Türkiye'de Neden Yasak? | iptv neden türkiyede yasak | yazilim-gelistirme |
+| IPTV Ne İşe Yarar? | iptv ne işe yarar | yazilim-gelistirme |
+| Lisanslı Yazılım Nedir? | lisanslı yazılım nedir | yazilim-gelistirme |
+| Web Tasarımcı Siteyi Yarım Bıraktı (16 Aralık) | web tasarımcı siteyi yarım bıraktı | web-tasarim |
+| Web Sitesinin Kaynak Kodu Kime Ait? (18 Aralık) | web sitesinin kaynak kodu kime ait | yazilim-gelistirme |
+| Villa Kiralama Sitesi Yaptırmak (21 Aralık) | villa kiralama sitesi yaptırmak | web-tasarim |
 
 ## Takvim
 
@@ -25,7 +34,7 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 | 1 | 2026-11-23 Pzt | Bug Bounty Nedir? Philips ve chess.com'da Bulduğumuz Açıklar | bug bounty nedir | B | siber-guvenlik | geliştiriciler |
 | 2 | 2026-11-25 Çar | WordPress Siteniz Hacklendi mi? 7 Belirti ve İlk Yapılacaklar | wordpress hacklendi | T | siber-guvenlik | işletmeler |
 | 3 | 2026-11-27 Cum | Otel Web Sitesinde Doğrudan Rezervasyon Nasıl Artar? | otel doğrudan rezervasyon | T | web-tasarim | işletmeler |
-| 4 | 2026-11-30 Pzt | Sızma Testi Nedir, Hangi İşletmenin İhtiyacı Var? | sızma testi nedir | K | siber-guvenlik | işletmeler |
+| 4 | 2026-12-23 Çar | Sızma Testi Nedir, Hangi İşletmeye Gerekir? | sızma testi nedir | K | siber-guvenlik | işletmeler |
 | 5 | 2026-12-02 Çar | Yerel SEO Nedir? Antalya'daki İşletmeler İçin Başlangıç | yerel seo nedir | B | web-tasarim | işletmeler |
 | 6 | 2026-12-04 Cum | Özel Yazılım Fiyatlarını Ne Belirler? | özel yazılım fiyatları | K | yazilim-gelistirme | işletmeler |
 | 7 | 2026-12-07 Pzt | Restoranlar İçin QR Menü: Neye Dikkat Etmeli? | qr menü | T | web-tasarim | işletmeler |
