@@ -17,8 +17,8 @@ describe('/hizmetler', () => {
 
 describe('/hizmetler/web-tasarim', () => {
   const page = readPage('/hizmetler/web-tasarim')
-  it('has an Antalya h1, short title and canonical', () => {
-    expect(page.querySelector('h1')!.text).toContain('Antalya')
+  it('has a web design h1, short title and canonical', () => {
+    expect(page.querySelector('h1')!.text).toContain('Web Tasarım')
     expect(page.querySelector('title')!.text.length).toBeLessThanOrEqual(60)
     expect(page.querySelector('link[rel="canonical"]')!.getAttribute('href')).toBe('https://yuda.dev/hizmetler/web-tasarim/')
   })
@@ -31,16 +31,16 @@ describe('/hizmetler/web-tasarim', () => {
     expect(nodesOfType(page, 'ProfessionalService')).toHaveLength(1)
   })
   it('renders its FAQ questions', () => {
-    expect(page.text).toContain("Antalya'da bir web sitesi ne kadar sürede hazır olur?")
+    expect(page.text).toContain('Bir web sitesi ne kadar sürede hazır olur?')
   })
   it('shows its three newest related posts', () => {
     const expected = livePosts().filter((p) => p.relatedServices.includes('web-tasarim')).slice(0, 3).map((p) => `/blog/${p.slug}/`)
     expect(expected.length).toBeGreaterThan(0)
     expect(postLinks(page.querySelector('section[aria-labelledby="ilgili-baslik"]')!)).toEqual(expected)
   })
-  it('shows the email fallback instead of the form while the access key is empty', () => {
+  it('sends the quote form by email while the Web3Forms key is empty', () => {
     expect(page.querySelector('form[action="https://api.web3forms.com/submit"]')).toBeNull()
-    expect(page.querySelector('#teklif a[href="mailto:contact@yuda.dev"]')).not.toBeNull()
+    expect(page.querySelector('#teklif form')!.getAttribute('action')).toMatch(/^mailto:contact@yuda\.dev/)
   })
 })
 

@@ -1,10 +1,10 @@
 ---
 title: "Otel Web Sitesinde Doğrudan Rezervasyon Nasıl Artar?"
-description: "Antalya'daki oteller ve pansiyonlar için: OTA komisyonunu azaltan, doğrudan rezervasyon getiren bir otel web sitesinin 9 adımı ve yasal kontrol listesi."
+description: "Oteller ve pansiyonlar için: OTA komisyonunu azaltan, doğrudan rezervasyon getiren bir otel web sitesinin 9 adımı ve yasal kontrol listesi."
 date: "2026-11-27"
 keyword: "otel doğrudan rezervasyon"
 category: "isletmeler-icin"
-tags: ["otel", "turizm", "web tasarım", "antalya"]
+tags: ["otel", "turizm", "web tasarım", "rezervasyon"]
 cover: "/images/blog/otel-web-sitesi-dogrudan-rezervasyon.webp"
 coverAlt: "Otel web sitesinde doğrudan rezervasyon yazısı kapak görseli"
 author: "Yuda"

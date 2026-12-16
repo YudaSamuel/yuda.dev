@@ -21,9 +21,9 @@ const rows = [
         <li v-for="(s, i) in services" :key="s.path" :class="i < 2 ? 'lg:col-span-3' : 'lg:col-span-2'">
           <NuxtLink :to="s.path" class="card-lift group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card">
             <!-- Decorative sample of the service -->
-            <div class="relative h-48 overflow-hidden border-b border-border bg-bg-subtle px-6 pt-6 text-xs" aria-hidden="true">
+            <div class="relative hidden h-48 overflow-hidden border-b sm:block border-border bg-bg-subtle px-6 pt-6 text-xs" aria-hidden="true">
               <div v-if="slug(s.path) === 'web-tasarim'" class="mx-auto h-full max-w-sm rounded-t-lg border border-b-0 border-border bg-card p-4 shadow-xs">
-                <p class="flex items-center gap-2 rounded-full border border-border px-3 py-2"><Icon name="lucide:search" class="size-3.5 text-fg-muted" />antalya butik otel</p>
+                <p class="flex items-center gap-2 rounded-full border border-border px-3 py-2"><Icon name="lucide:search" class="size-3.5 text-fg-muted" />denize sıfır butik otel</p>
                 <div class="mt-4"><p class="text-fg-muted">ornek-otel.com</p><p class="mt-0.5 text-sm font-medium text-brand">Kaleiçi'nde 12 odalı butik otel</p><p class="mt-1 text-fg-muted">Odalar, fiyatlar ve online rezervasyon.</p></div>
                 <div class="mt-4 space-y-2"><p class="h-2 w-2/3 rounded-full bg-placeholder" /><p class="h-2 w-full rounded-full bg-bg-inset" /></div>
               </div>

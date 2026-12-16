@@ -6,7 +6,7 @@ describe('site data', () => {
     expect(business.email).toBe('contact@yuda.dev')
   })
   it('lists the exact service area', () => {
-    expect(business.areaServed).toEqual(['Antalya', 'Muratpaşa', 'Konyaaltı', 'Kepez', 'Aksu', 'Döşemealtı'])
+    expect(business.areaServed).toEqual(['Türkiye'])
   })
   it('starts with empty phone and whatsapp', () => {
     expect(business.phone).toBe('')

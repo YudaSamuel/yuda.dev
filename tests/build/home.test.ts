@@ -6,10 +6,10 @@ const html = readFile('index.html')
 const sectionIds = () => page.querySelectorAll('main section[id]').map((s) => s.getAttribute('id'))
 
 describe('home structure', () => {
-  it('has exactly one h1 mentioning Antalya', () => {
+  it('has exactly one h1 naming the services', () => {
     const h1 = page.querySelectorAll('h1')
     expect(h1).toHaveLength(1)
-    expect(h1[0].text).toContain('Antalya')
+    expect(h1[0].text).toContain('Yazılım ve Web Tasarım')
   })
   it('orders sections per the design rules', () => {
     expect(sectionIds()).toEqual(['hero', 'hizmetler', 'neden-yuda', 'surec', 'cozumler', 'urunler', 'blog', 'sss', 'teklif'])
@@ -49,7 +49,7 @@ describe('sections', () => {
     expect(page.querySelectorAll('section#surec [data-step]').length).toBeGreaterThanOrEqual(4)
     expect(page.querySelector('section#surec')!.text).toContain('Güvenlik ve kalite raporu')
   })
-  it('shows Antalya sector solutions', () => {
+  it('shows sector solutions', () => {
     const text = page.querySelector('section#cozumler')!.text
     for (const s of ['Otel', 'Restoran', 'Sağlık', 'Emlak']) expect(text).toContain(s)
   })
@@ -75,9 +75,9 @@ describe('sections', () => {
   it('has an FAQ with at least 4 questions', () => {
     expect(page.querySelectorAll('section#sss details').length).toBeGreaterThanOrEqual(4)
   })
-  it('names every service-area district in the quote section', () => {
+  it('names the service area in the quote section', () => {
     const text = page.querySelector('section#teklif')!.text
-    for (const d of ['Antalya', 'Muratpaşa', 'Konyaaltı', 'Kepez', 'Aksu', 'Döşemealtı']) expect(text).toContain(d)
+    expect(text).toContain('Hizmet bölgesi: Türkiye')
   })
   it('avoids doorway keyword lists', () => {
     expect(page.text.toLowerCase()).not.toContain('muratpaşa web tasarım')
@@ -100,6 +100,9 @@ describe('motion and progressive enhancement', () => {
       .filter(([, sel, body]) => sel.includes('[data-reveal]') && /opacity:\s*0(?![.\d])/.test(body))
     expect(hiding.length).toBeGreaterThan(0)
     for (const [, sel] of hiding) expect(sel, sel).toContain('.js')
+  })
+  it('answers the increased-contrast setting', () => {
+    expect(allCss).toContain('prefers-contrast')
   })
   it('respects reduced motion', () => {
     expect(allCss).toContain('prefers-reduced-motion')

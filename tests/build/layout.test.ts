@@ -10,16 +10,16 @@ describe('layout', () => {
       expect(page.querySelector(`header nav a[href="${href}"]`), href).not.toBeNull()
     }
   })
-  it('has a "Teklif Al" CTA in the header', () => {
-    const cta = page.querySelectorAll('header a[href="/iletisim/"]').find((a) => a.text.includes('Teklif Al'))
+  it('has a "Teklif al" CTA in the header', () => {
+    const cta = page.querySelectorAll('header a[href="/iletisim/"]').find((a) => a.text.includes('Teklif al'))
     expect(cta).toBeDefined()
   })
   it('footer links the contact email', () => {
     expect(page.querySelector('footer a[href="mailto:contact@yuda.dev"]')).not.toBeNull()
   })
-  it('footer lists every service-area district', () => {
+  it('footer names the service area', () => {
     const footer = page.querySelector('footer')!.text
-    for (const d of ['Antalya', 'Muratpaşa', 'Konyaaltı', 'Kepez', 'Aksu', 'Döşemealtı']) expect(footer).toContain(d)
+    expect(footer).toContain('Türkiye')
   })
   it('renders no tel: or wa.me links while phone/whatsapp are empty', () => {
     expect(page.querySelectorAll('a[href^="tel:"]')).toHaveLength(0)

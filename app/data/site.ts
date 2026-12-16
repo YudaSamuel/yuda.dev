@@ -10,7 +10,7 @@ export const business = {
   email: 'contact@yuda.dev',
   phone: filled ? '+90 555 000 00 00' : '',
   whatsapp: filled ? '+90 555 000 00 00' : '',
-  areaServed: ['Antalya', 'Muratpaşa', 'Konyaaltı', 'Kepez', 'Aksu', 'Döşemealtı'],
+  areaServed: ['Türkiye'],
   sameAs: ['https://github.com/yudasamuel'] as string[],
 }
 

@@ -1,18 +1,18 @@
 ---
-title: "Google İşletme Profili Nasıl Açılır? Antalya Rehberi"
-description: "Antalya'daki işletmeniz Google Haritalar'da ve yerel aramalarda görünsün: Google İşletme Profili açma, doğrulama ve öne çıkarma adımları."
+title: "Google İşletme Profili Nasıl Açılır? Adım Adım"
+description: "İşletmeniz Google Haritalar'da ve yerel aramalarda görünsün: Google İşletme Profili açma, doğrulama ve öne çıkarma adımları."
 date: "2026-11-21"
 updated: "2026-12-14"
 keyword: "google işletme profili nasıl açılır"
 category: "isletmeler-icin"
-tags: ["yerel seo", "google işletme profili", "antalya"]
+tags: ["yerel seo", "google işletme profili", "google haritalar"]
 cover: "/images/blog/google-isletme-profili-nasil-acilir.webp"
 coverAlt: "Google İşletme Profili nasıl açılır rehberi kapak görseli"
 author: "Yuda"
 relatedServices: ["web-tasarim"]
 ---
 
-Birisi telefonuna "Antalya web tasarım", "Konyaaltı diş kliniği" ya da "yakınımdaki kafe" yazdığında, Google sonuçların en üstünde genellikle bir harita ve üç işletme gösterir. Bu alana girmenin yolu web sitenizden önce **Google İşletme Profili**'nden geçer. Ücretsizdir, birkaç adımda açılır ve yerel müşterinin sizi bulmasını doğrudan etkiler.
+Birisi telefonuna "web tasarım", "diş kliniği" ya da "yakınımdaki kafe" yazdığında, Google sonuçların en üstünde genellikle bir harita ve üç işletme gösterir. Bu alana girmenin yolu web sitenizden önce **Google İşletme Profili**'nden geçer. Ücretsizdir, birkaç adımda açılır ve yerel müşterinin sizi bulmasını doğrudan etkiler.
 
 İşletme hesabı veya "Google harita kaydı" diye aradığınız şey de budur: Google Hesabınızla giriş yapar, işletmenizi ekler ve sahibi olduğunuzu doğrularsınız.
 
@@ -34,7 +34,7 @@ Mesafeyi değiştiremezsiniz, ama alaka ve bilinirlik tamamen sizin elinizde.
 
 1. **business.google.com** adresine işletmeniz için kullandığınız Google hesabıyla girin.
 2. İşletme adınızı yazın. Google zaten bir kayıt bulursa onu sahiplenebilirsiniz; yoksa yeni profil oluşturun.
-3. Adı, tabelanızda ve faturanızda nasıl geçiyorsa **öyle** yazın. "Antalya En İyi Web Tasarım Yuda" gibi anahtar kelime eklemek Google kurallarına aykırıdır ve profilin askıya alınmasına yol açabilir.
+3. Adı, tabelanızda ve faturanızda nasıl geçiyorsa **öyle** yazın. "En İyi Web Tasarım Yuda" gibi anahtar kelime eklemek Google kurallarına aykırıdır ve profilin askıya alınmasına yol açabilir.
 
 ## 2. Doğru kategoriyi seçin
 
@@ -45,7 +45,7 @@ Birincil kategori, profilinizin hangi aramalarda çıkacağını en çok etkiley
 Burada iki seçenek var:
 
 - **Müşteriler size geliyorsa** (mağaza, kafe, klinik, otel): adresinizi girin, haritada gösterilsin.
-- **Siz müşteriye gidiyorsanız ya da işinizi online yürütüyorsanız** (yazılım, tadilat, temizlik, tur rehberliği): **hizmet bölgesi işletmesi** seçin. Adresinizi doğrulama için yine girersiniz ama müşterilere gösterilmez. Bunun yerine Antalya, Muratpaşa, Konyaaltı, Kepez gibi hizmet verdiğiniz bölgeleri seçersiniz.
+- **Siz müşteriye gidiyorsanız ya da işinizi online yürütüyorsanız** (yazılım, tadilat, temizlik, tur rehberliği): **hizmet bölgesi işletmesi** seçin. Adresinizi doğrulama için yine girersiniz ama müşterilere gösterilmez. Bunun yerine hizmet verdiğiniz il ve ilçeleri seçersiniz.
 
 Ev adresinizi herkese açık göstermek zorunda değilsiniz; hizmet bölgesi seçeneği tam olarak bunun için var.
 
@@ -67,7 +67,7 @@ Google, eksiksiz profilleri daha çok gösterir. Şunları mutlaka doldurun:
 
 ## 6. Ad, adres, telefon tutarlılığı
 
-Yerel SEO'da sık atlanan bir kural: İşletme adınız, adresiniz (ya da hizmet bölgeniz) ve telefonunuz her yerde **aynı** yazılmalı. Web sitenizde, Google profilinizde, sosyal medyada ve firma rehberlerinde farklı yazımlar Google'ın kafasını karıştırır. "Muratpaşa / Antalya" ile "Antalya Merkez" ya da iki farklı telefon numarası güveni azaltır.
+Yerel SEO'da sık atlanan bir kural: İşletme adınız, adresiniz (ya da hizmet bölgeniz) ve telefonunuz her yerde **aynı** yazılmalı. Web sitenizde, Google profilinizde, sosyal medyada ve firma rehberlerinde farklı yazımlar Google'ın kafasını karıştırır. Bir yerde "Merkez", başka bir yerde ilçe adı yazmak ya da iki farklı telefon numarası kullanmak güveni azaltır.
 
 ## 7. Yorum toplayın ve yanıtlayın
 
@@ -85,4 +85,4 @@ Açıp unutulan profil zamanla geride kalır. Ayda birkaç kez yeni fotoğraf ek
 
 Google İşletme Profili müşteriyi kapınıza getirir; web siteniz ise ikna eder. Profildeki "Web sitesi" bağlantısına tıklayan kişi hızlı açılan, mobil uyumlu ve aradığını hemen bulabildiği bir sayfa görmeli. Profilinizle uyumlu bir site, hizmet bölgenizi ve hizmetlerinizi anlatan sayfalar ve düzenli blog içeriği, yerel aramadaki bilinirliğinizi birlikte güçlendirir.
 
-Antalya'da işletmeniz için yerel SEO altyapısı hazır bir web sitesi kurmak isterseniz [web tasarım hizmetimize](/hizmetler/web-tasarim) göz atabilir ya da [bizden ücretsiz teklif](/iletisim) isteyebilirsiniz.
+İşletmeniz için yerel SEO altyapısı hazır bir web sitesi kurmak isterseniz [web tasarım hizmetimize](/hizmetler/web-tasarim) göz atabilir ya da [bizden ücretsiz teklif](/iletisim) isteyebilirsiniz.

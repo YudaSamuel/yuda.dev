@@ -2,7 +2,8 @@
 /**
  * Quote form. Works without JS (plain POST to Web3Forms, which redirects to
  * /iletisim/tesekkurler/). With JS it submits via fetch and shows inline status.
- * If no access key is configured, an email fallback is rendered instead.
+ * Without an access key the same form opens the visitor's email app with the
+ * answers filled in (JS), or posts them to a mailto: address (no JS).
  */
 const props = defineProps<{ service?: string; product?: string }>()
 const { yuda } = useAppConfig()
@@ -18,12 +19,23 @@ const budgets = ['< 10.000 ₺', '10.000–30.000 ₺', '30.000–75.000 ₺', '
 const uid = useId()
 const f = (name: string) => `${uid}-${name}`
 
-const state = ref<'idle' | 'sending' | 'success' | 'error'>('idle')
+const emailMode = computed(() => !yuda.form.accessKey)
+const mailSubject = 'Teklif talebi – yuda.dev'
+const state = ref<'idle' | 'sending' | 'success' | 'mailto' | 'error'>('idle')
 const formEl = ref<HTMLFormElement>()
 
 async function onSubmit(e: Event) {
   if (!formEl.value) return
   e.preventDefault()
+  if (emailMode.value) {
+    const names: Record<string, string> = { ad: 'Ad soyad', isletme: 'İşletme', iletisim: 'İletişim', hizmet: 'Hizmet', butce: 'Bütçe', mesaj: 'Proje' }
+    const lines = [...new FormData(formEl.value).entries()]
+      .filter(([k, v]) => names[k] && String(v).trim())
+      .map(([k, v]) => `${names[k]}: ${v}`)
+    window.location.href = `mailto:${yuda.business.email}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(lines.join('\n'))}`
+    state.value = 'mailto'
+    return
+  }
   state.value = 'sending'
   try {
     const body = Object.fromEntries(new FormData(formEl.value).entries())
@@ -43,32 +55,29 @@ async function onSubmit(e: Event) {
   }
 }
 
-const field = 'mt-2 block w-full rounded-xl border border-border bg-bg px-4 py-3 text-fg placeholder:text-fg-muted/70 focus:border-brand-bright focus:outline-none focus:ring-2 focus:ring-brand-bright/30'
+const field = 'mt-2 block w-full rounded-lg border border-border bg-bg px-4 py-3 text-fg placeholder:text-fg-muted/70 focus:border-brand-bright focus:outline-none focus:ring-2 focus:ring-brand-bright/30'
 const label = 'block text-sm font-medium text-fg'
 </script>
 
 <template>
-  <div v-if="!yuda.form.accessKey" class="rounded-2xl border border-border bg-card p-6 sm:p-8">
-    <p class="font-semibold text-fg">Teklif formu şu an kullanılamıyor.</p>
-    <p class="mt-2 text-fg-muted">
-      Projenizi kısaca anlatan bir e-posta gönderin, aynı gün içinde dönüş yapalım:
-      <a :href="`mailto:${yuda.business.email}`" class="font-medium text-brand underline underline-offset-4">{{ yuda.business.email }}</a>
-    </p>
-  </div>
-
   <form
-    v-else
     ref="formEl"
     method="POST"
-    :action="yuda.form.endpoint"
+    :action="emailMode ? `mailto:${yuda.business.email}?subject=${encodeURIComponent(mailSubject)}` : yuda.form.endpoint"
+    :enctype="emailMode ? 'text/plain' : undefined"
     class="rounded-2xl border border-border bg-card p-6 sm:p-8"
     @submit="onSubmit"
   >
-    <input type="hidden" name="access_key" :value="yuda.form.accessKey">
-    <input type="hidden" name="subject" value="Yeni teklif talebi – yuda.dev">
-    <input type="hidden" name="from_name" value="yuda.dev">
-    <input type="hidden" name="redirect" value="https://yuda.dev/iletisim/tesekkurler/">
-    <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <template v-if="!emailMode">
+      <input type="hidden" name="access_key" :value="yuda.form.accessKey">
+      <input type="hidden" name="subject" value="Yeni teklif talebi – yuda.dev">
+      <input type="hidden" name="from_name" value="yuda.dev">
+      <input type="hidden" name="redirect" value="https://yuda.dev/iletisim/tesekkurler/">
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </template>
+    <p v-else class="mb-6 rounded-lg bg-bg-inset px-4 py-3 text-sm text-fg-muted">
+      Formu doldurup gönderdiğinizde e-posta uygulamanız bu bilgilerle açılır. Size kalan tek şey göndermek. Aynı gün içinde dönüş yaparız.
+    </p>
 
     <div class="grid gap-5 sm:grid-cols-2">
       <div>
@@ -114,13 +123,14 @@ const label = 'block text-sm font-medium text-fg'
       <button
         type="submit"
         :disabled="state === 'sending'"
-        class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3 font-medium text-brand-fg transition-colors hover:bg-brand-hover disabled:opacity-60"
+        class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-primary-fg transition-colors hover:bg-primary-hover disabled:opacity-60"
       >
         <Icon v-if="state === 'sending'" name="lucide:loader-circle" class="size-5 animate-spin" aria-hidden="true" />
-        {{ state === 'sending' ? 'Gönderiliyor…' : 'Teklif iste' }}
+        {{ state === 'sending' ? 'Gönderiliyor…' : emailMode ? 'E-postayla teklif iste' : 'Teklif iste' }}
       </button>
       <p role="status" aria-live="polite" class="text-sm">
         <span v-if="state === 'success'" class="text-emerald-600 dark:text-emerald-400">Teşekkürler! Mesajınız ulaştı, en kısa sürede dönüş yapacağız.</span>
+        <span v-else-if="state === 'mailto'">E-posta uygulamanız açılmadıysa <a :href="`mailto:${yuda.business.email}`" class="font-medium text-brand underline underline-offset-4">{{ yuda.business.email }}</a> adresine yazın.</span>
         <span v-else-if="state === 'error'" class="text-brand">Gönderilemedi. Lütfen tekrar deneyin veya {{ yuda.business.email }} adresine yazın.</span>
       </p>
     </div>

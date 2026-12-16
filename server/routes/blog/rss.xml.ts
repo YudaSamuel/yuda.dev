@@ -28,7 +28,7 @@ export default defineEventHandler(async (event) => {
     <title>Yuda Blog</title>
     <link>https://yuda.dev/blog</link>
     <atom:link href="https://yuda.dev/blog/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Antalya'daki işletmeler ve geliştiriciler için web, yazılım, yerel SEO ve güvenlik rehberleri.</description>
+    <description>İşletmeler ve geliştiriciler için web, yazılım, yerel SEO ve güvenlik rehberleri.</description>
     <language>tr</language>
 ${items}
   </channel>

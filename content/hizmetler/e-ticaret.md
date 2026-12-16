@@ -1,7 +1,7 @@
 ---
-title: "Antalya E-Ticaret Sitesi Kurulumu"
-description: "Antalya'da e-ticaret sitesi kurulumu: ödeme, kargo ve stok entegrasyonu, hızlı ürün sayfaları ve Google'da görünür bir online mağaza."
-h1: "Antalya E-Ticaret Sitesi"
+title: "E-Ticaret Sitesi Kurulumu"
+description: "E-ticaret sitesi kurulumu: ödeme, kargo ve stok entegrasyonu, hızlı ürün sayfaları ve Google'da görünür bir online mağaza."
+h1: "E-Ticaret Sitesi Kurulumu"
 navTitle: "E-Ticaret"
 icon: "lucide:shopping-bag"
 order: 4
@@ -18,7 +18,7 @@ faqs:
 
 ## Kimler için?
 
-Mağazasını internete taşımak isteyen Antalya'daki üreticiler, butikler, yöresel ürün satıcıları ve turistlere ürün gönderen işletmeler için. Pazaryeri komisyonlarına bağımlı kalmadan kendi müşteri kitlesini oluşturmak isteyenler için.
+Mağazasını internete taşımak isteyen üreticiler, butikler, yöresel ürün satıcıları ve turistlere ürün gönderen işletmeler için. Pazaryeri komisyonlarına bağımlı kalmadan kendi müşteri kitlesini oluşturmak isteyenler için.
 
 ## Neler dahil?
 

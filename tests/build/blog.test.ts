@@ -44,7 +44,7 @@ describe('shipped content database', () => {
     let sql = raw
     try { sql = gunzipSync(Buffer.from(raw, 'base64')).toString('utf8') }
     catch { /* plain text dump */ }
-    expect(sql).toContain('antalya-web-sitesi-yaptirmak')
+    expect(sql).toContain('web-sitesi-yaptirmak')
     for (const p of HIDDEN) expect(sql, p).not.toContain(p.split('/').pop())
   })
 })
@@ -69,7 +69,7 @@ describe('RSS', () => {
 })
 
 describe('post page', () => {
-  const page = readPage('/blog/antalya-web-sitesi-yaptirmak')
+  const page = readPage('/blog/web-sitesi-yaptirmak')
   it('has h1 and a machine-readable date', () => {
     expect(page.querySelectorAll('h1')).toHaveLength(1)
     expect(page.querySelector('time[datetime="2026-11-18"]')).not.toBeNull()
@@ -84,7 +84,7 @@ describe('post page', () => {
   })
   it('has breadcrumbs Ana Sayfa > Blog > category > title', () => {
     const names = nodesOfType(page, 'BreadcrumbList')[0].itemListElement.map((i: any) => i.name)
-    expect(names).toEqual(['Ana Sayfa', 'Blog', 'İşletmeler İçin', "Antalya'da Web Sitesi Yaptırmak: 2026 Rehberi"])
+    expect(names).toEqual(['Ana Sayfa', 'Blog', 'İşletmeler İçin', 'Web Sitesi Yaptırmak: Bilmeniz Gerekenler'])
   })
   it('links its related service', () => {
     expect(page.querySelector('a[href="/hizmetler/web-tasarim/"]')).not.toBeNull()

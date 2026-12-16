@@ -3,8 +3,8 @@ const { yuda } = useAppConfig()
 
 usePageSeo({
   title: 'İletişim ve Ücretsiz Teklif',
-  description: "Antalya'da web sitesi, yazılım veya güvenlik testi için ücretsiz teklif alın. Formu doldurun ya da e-posta ile bize ulaşın.",
-  ogImage: { title: 'Ücretsiz teklif alın', subtitle: 'Antalya · aynı gün dönüş' },
+  description: "Web sitesi, yazılım veya güvenlik testi için ücretsiz teklif alın. Formu doldurun ya da e-posta ile bize ulaşın.",
+  ogImage: { title: 'Ücretsiz teklif alın', subtitle: 'Aynı gün dönüş' },
 })
 useSchemaOrg([defineWebPage({ '@type': 'ContactPage' }), businessSchema(yuda.business)])
 

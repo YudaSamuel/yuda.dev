@@ -1,7 +1,7 @@
 ---
-title: "Antalya Özel Yazılım Geliştirme"
-description: "Antalya'daki işletmeler için özel yazılım: rezervasyon, stok, CRM ve otomasyon sistemleri. İhtiyacınıza göre tasarlanan, ölçeklenebilir çözümler."
-h1: "Antalya Özel Yazılım Geliştirme"
+title: "Özel Yazılım Geliştirme Hizmeti"
+description: "İşletmeler için özel yazılım: rezervasyon, stok, CRM ve otomasyon sistemleri. İhtiyacınıza göre tasarlanan, ölçeklenebilir çözümler."
+h1: "Özel Yazılım Geliştirme"
 navTitle: "Yazılım Geliştirme"
 icon: "lucide:code-xml"
 order: 2
@@ -20,7 +20,7 @@ faqs:
 
 ## Kimler için?
 
-Excel tablolarıyla, WhatsApp gruplarıyla ya da birbirine bağlanmayan programlarla iş yürütmeye çalışan işletmeler için. Antalya'da özellikle turizm, sağlık turizmi, emlak, lojistik ve perakende sektörlerinde **tekrar eden işleri otomatikleştiren** yazılımlar geliştiriyoruz.
+Excel tablolarıyla, WhatsApp gruplarıyla ya da birbirine bağlanmayan programlarla iş yürütmeye çalışan işletmeler için. Özellikle turizm, sağlık turizmi, emlak, lojistik ve perakende sektörlerinde **tekrar eden işleri otomatikleştiren** yazılımlar geliştiriyoruz.
 
 ## Neler yapıyoruz?
 

@@ -60,7 +60,7 @@ const card = 'rounded-xl border border-border bg-card p-5 shadow-xs'
         <div :class="card" class="hidden sm:block">
           <div class="flex items-center gap-3">
             <span class="inline-flex size-9 items-center justify-center rounded-full bg-bg-inset"><Icon name="lucide:package" class="size-4" /></span>
-            <div><p class="font-medium">Sipariş 1042</p><p class="text-xs text-fg-muted">2 ürün, Konyaaltı</p></div>
+            <div><p class="font-medium">Sipariş 1042</p><p class="text-xs text-fg-muted">2 ürün, kargoya hazır</p></div>
           </div>
           <ol class="mt-4 space-y-3">
             <li v-for="(s, i) in steps" :key="s" class="flex items-center gap-3">

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Fonts must cover Turkish (ş ğ ı İ): Outfit comes from @nuxt/fonts (latin-ext),
 // Noto Sans is fetched by og-image with ogImage.fontSubsets including latin-ext.
-withDefaults(defineProps<{ title?: string; subtitle?: string; eyebrow?: string }>(), { title: 'Yuda', subtitle: '', eyebrow: 'Antalya · Yazılım ve Web' })
+withDefaults(defineProps<{ title?: string; subtitle?: string; eyebrow?: string }>(), { title: 'Yuda', subtitle: '', eyebrow: 'Yazılım ve Web' })
 </script>
 
 <template>

@@ -2,7 +2,7 @@ import type { Business } from '~/data/site'
 
 export const SITE_URL = 'https://yuda.dev'
 
-/** ProfessionalService node. Service-area business: no street address, no geo. */
+/** ProfessionalService node. Online service across Türkiye: no street address, no geo. */
 export function businessSchema(b: Business): Record<string, unknown> {
   const node: Record<string, unknown> = {
     '@type': 'ProfessionalService',
@@ -11,8 +11,7 @@ export function businessSchema(b: Business): Record<string, unknown> {
     url: `${SITE_URL}/`,
     email: b.email,
     image: `${SITE_URL}/img/logo.png`,
-    address: { '@type': 'PostalAddress', addressLocality: 'Antalya', addressRegion: 'Antalya', addressCountry: 'TR' },
-    areaServed: b.areaServed.map((name, i) => ({ '@type': i === 0 ? 'City' : 'AdministrativeArea', name })),
+    areaServed: b.areaServed.map((name) => ({ '@type': 'Country', name })),
   }
   if (b.phone) node.telephone = b.phone
   if (b.sameAs.length) node.sameAs = b.sameAs

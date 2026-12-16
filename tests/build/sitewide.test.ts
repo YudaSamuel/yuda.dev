@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { listRoutes, readFile, readPage, routeToFile } from './helpers'
 
-const routes = listRoutes().filter((r) => !r.startsWith('/__'))
+// Redirect stubs for moved URLs are not pages; they are tested on their own.
+const routes = listRoutes().filter((r) => !r.startsWith('/__') && !/http-equiv="refresh"/.test(readFile(routeToFile(r))))
 const pages = routes.map((r) => ({ route: r, page: readPage(r), html: readFile(routeToFile(r)) }))
 
 describe('sitewide', () => {
@@ -58,5 +59,19 @@ describe('sitewide', () => {
     const dupes = (xs: (string | undefined)[]) => xs.filter((x, i) => xs.indexOf(x) !== i)
     expect(dupes(titles)).toEqual([])
     expect(dupes(descs)).toEqual([])
+  })
+})
+
+describe('no city targeting', () => {
+  // The owner asked for the site to stop targeting Antalya: no page names it.
+  it('never mentions Antalya on any built page or feed', () => {
+    expect(readFile('blog/rss.xml')).not.toMatch(/antalya/i)
+    const offenders = pages.filter((p) => /antalya/i.test(p.html.replace(/antalya-web-sitesi-yaptirmak/g, ''))).map((p) => p.route)
+    expect(offenders).toEqual([])
+  })
+  it('keeps the old blog URL working with a redirect', () => {
+    const t = readFile('blog/antalya-web-sitesi-yaptirmak/index.html')
+    expect(t).toContain('url=/blog/web-sitesi-yaptirmak/')
+    expect(t).toContain('<link rel="canonical" href="https://yuda.dev/blog/web-sitesi-yaptirmak/">')
   })
 })

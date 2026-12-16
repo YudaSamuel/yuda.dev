@@ -1,17 +1,17 @@
 ---
-title: "Antalya'da Web Sitesi Yaptırmak: 2026 Rehberi"
-description: "Antalya'da web sitesi yaptırmadan önce bilmeniz gerekenler: fiyatı neler belirler, ajans nasıl seçilir, hangi özellikler gerçekten gerekli?"
+title: "Web Sitesi Yaptırmak: Bilmeniz Gerekenler"
+description: "Web sitesi yaptırmadan önce bilmeniz gerekenler: fiyatı neler belirler, ajans nasıl seçilir, hangi özellikler gerçekten gerekli?"
 date: "2026-11-18"
-keyword: "antalya web sitesi yaptırmak"
+keyword: "web sitesi yaptırmak"
 category: "isletmeler-icin"
-tags: ["web tasarım", "antalya", "yerel seo"]
-cover: "/images/blog/antalya-web-sitesi-yaptirmak.webp"
-coverAlt: "Antalya'da web sitesi yaptırmak rehberi kapak görseli"
+tags: ["web tasarım", "web sitesi", "seo"]
+cover: "/images/blog/web-sitesi-yaptirmak.webp"
+coverAlt: "Web sitesi yaptırmak rehberi kapak görseli"
 author: "Yuda"
 relatedServices: ["web-tasarim"]
 ---
 
-Antalya'da bir işletme sahibiyseniz, müşterilerinizin büyük kısmı sizi önce Google'da ya da haritalarda arıyor. Turist sezonunda otelinizi, kliniğinizi veya restoranınızı arayan biri, sizi bulamazsa rakibinizi bulur. Bu rehberde, web sitesi yaptırmadan önce sormanız gereken soruları ve dikkat etmeniz gereken noktaları topladık.
+Bir işletme sahibiyseniz, müşterilerinizin büyük kısmı sizi önce Google'da ya da haritalarda arıyor. Otelinizi, kliniğinizi veya restoranınızı arayan biri, sizi bulamazsa rakibinizi bulur. Bu rehberde, web sitesi yaptırmadan önce sormanız gereken soruları ve dikkat etmeniz gereken noktaları topladık.
 
 ## 1. Önce amacı netleştirin
 
@@ -29,7 +29,7 @@ Hedef belli olunca, tasarımdan menüye kadar her karar daha kolay verilir.
 Web sitesi fiyatları büyük farklılık gösterir, çünkü "web sitesi" kelimesi çok farklı işleri kapsar. Maliyeti belirleyen başlıca etkenler şunlardır:
 
 - **Sayfa sayısı ve içerik:** Tek sayfalık tanıtım ile 20 sayfalık kurumsal site aynı iş değildir. Metinlerin sizin tarafınızdan mı, ajans tarafından mı yazılacağı da fiyatı etkiler.
-- **Dil seçenekleri:** Antalya'da çoğu işletme Türkçe, İngilizce ve Rusça ya da Almanca içerik ister. Her dil ek çeviri ve düzenleme demektir.
+- **Dil seçenekleri:** Yabancı müşteri alan işletmeler Türkçenin yanında İngilizce, Rusça ya da Almanca içerik ister. Her dil ek çeviri ve düzenleme demektir.
 - **Özel özellikler:** Rezervasyon, online ödeme, üyelik ve çok şubeli yapılar maliyeti artırır.
 - **Hazır tema veya özel tasarım:** Hazır temalar ucuzdur ama hantal olabilir ve rakiplerinizle aynı görünmenize yol açabilir.
 - **Bakım ve barındırma:** Sitenin yayında, güncel ve güvenli kalması sürekli bir iştir. Bunu teklifte mutlaka ayrıca sorun.
@@ -46,7 +46,7 @@ Bütçeniz ne olursa olsun, şu özelliklerden vazgeçmeyin:
 
 ## 4. Yerel SEO'yu unutmayın
 
-Antalya'da müşteri arıyorsanız, sitenizin "Antalya" ve hizmet verdiğiniz ilçelerle ilişkilendirilmesi gerekir. Bunun için:
+Belirli bir şehirde müşteri arıyorsanız, sitenizin o şehir ve hizmet verdiğiniz ilçelerle ilişkilendirilmesi gerekir. Bunun için:
 
 - **Google İşletme Profili** açın ve sitedeki işletme adı, telefon ve hizmet bölgesi bilgileriyle birebir aynı tutun.
 - Hizmet sayfalarınızda hangi bölgelere hizmet verdiğinizi doğal bir dille anlatın.
@@ -64,7 +64,7 @@ Antalya'da müşteri arıyorsanız, sitenizin "Antalya" ve hizmet verdiğiniz il
 
 ## 6. Sık yapılan 5 hata
 
-Antalya'daki işletme sitelerinde en sık karşılaştığımız hatalar şunlar:
+İşletme sitelerinde en sık karşılaştığımız hatalar şunlar:
 
 1. **Alan adını ajansın adına almak.** Alan adı ve barındırma hesabı mutlaka işletmenin kendi adına olmalı. Aksi halde ajansla yollarınız ayrıldığında sitenize ulaşamayabilirsiniz.
 2. **Sezona yetişmeye çalışmak.** Turizm sezonu başlamadan iki hafta önce site yaptırmak; hem acele işe hem de Google'ın siteyi tanıması için zaman kalmamasına yol açar. Kış aylarında başlamak en iyisidir.
@@ -89,4 +89,4 @@ En sık gecikme sebebi içeriklerin hazır olmamasıdır. Fotoğraf ve metinleri
 
 İyi bir web sitesi, işletmeniz için 7/24 çalışan bir satış temsilcisi gibidir. Amacınızı netleştirir, olmazsa olmazlardan taviz vermez ve yerel SEO'yu baştan planlarsanız, siteniz yalnızca güzel görünmekle kalmaz, müşteri de getirir.
 
-Antalya'da işletmeniz için bir web sitesi planlıyorsanız, [web tasarım hizmetimize](/hizmetler/web-tasarim) göz atabilir ya da [bizden ücretsiz teklif](/iletisim) isteyebilirsiniz.
+İşletmeniz için bir web sitesi planlıyorsanız, [web tasarım hizmetimize](/hizmetler/web-tasarim) göz atabilir ya da [bizden ücretsiz teklif](/iletisim) isteyebilirsiniz.

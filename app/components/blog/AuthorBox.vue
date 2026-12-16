@@ -11,7 +11,7 @@ const { yuda } = useAppConfig()
     <div>
       <p class="font-semibold">{{ yuda.author.name }}</p>
       <p class="mt-1 text-sm leading-relaxed text-fg-muted">
-        Antalya merkezli yazılım geliştirici ve güvenlik araştırmacısı. Philips ve chess.com bug bounty programlarında bulgu raporladı.
+        Yazılım geliştirici ve güvenlik araştırmacısı. Philips ve chess.com bug bounty programlarında bulgu raporladı.
       </p>
       <NuxtLink :to="yuda.author.url" class="mt-2 inline-flex text-sm font-medium text-brand">Hakkımızda</NuxtLink>
     </div>

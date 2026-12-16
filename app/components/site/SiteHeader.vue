@@ -6,7 +6,7 @@ const nav = [
   { to: '/hakkimizda', label: 'Hakkımızda' },
   { to: '/iletisim', label: 'İletişim' },
 ]
-const mobileNav = [...nav, { to: '/urunler', label: 'Hazır Scriptler' }]
+const mobileNav = [...nav, { to: '/urunler', label: 'Hazır scriptler' }]
 const menu = ref<HTMLDetailsElement>()
 const route = useRoute()
 watch(() => route.path, () => {
@@ -38,7 +38,7 @@ watch(() => route.path, () => {
 
         <div class="flex items-center gap-1">
           <SiteThemeToggle />
-          <UiButton to="/iletisim" class="hidden sm:inline-flex">Teklif Al</UiButton>
+          <UiButton to="/iletisim" class="hidden sm:inline-flex">Teklif al</UiButton>
           <details ref="menu" class="group lg:hidden">
             <summary class="flex size-11 list-none items-center justify-center rounded-xl text-fg hover:bg-bg-subtle [&::-webkit-details-marker]:hidden" aria-label="Menü">
               <Icon name="lucide:menu" class="size-5 group-open:hidden" aria-hidden="true" />
@@ -48,7 +48,7 @@ watch(() => route.path, () => {
               <NuxtLink v-for="item in mobileNav" :key="item.to" :to="item.to" class="block rounded-lg px-3 py-3 text-base text-fg hover:bg-bg-subtle">
                 {{ item.label }}
               </NuxtLink>
-              <UiButton to="/iletisim" size="lg" class="mt-3 w-full">Teklif Al</UiButton>
+              <UiButton to="/iletisim" size="lg" class="mt-3 w-full">Teklif al</UiButton>
             </nav>
           </details>
         </div>

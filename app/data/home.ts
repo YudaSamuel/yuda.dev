@@ -43,8 +43,8 @@ export const sectors = [
 ] as const
 
 export const homeFaqs = [
-  { q: 'Antalya dışındaki işletmelerle de çalışıyor musunuz?', a: 'Evet. Antalya merkezliyiz ve Muratpaşa, Konyaaltı, Kepez, Aksu ve Döşemealtı\'ndaki işletmelerle yüz yüze görüşebiliyoruz; Türkiye\'nin her yerinden projeleri online olarak yürütüyoruz.' },
-  { q: 'Antalya\'da yazılım şirketi seçerken nelere bakmalıyım?', a: 'Teklifin yazılı olmasına, kaynak kodun ve erişimlerin size teslim edilmesine, güvenlik testinin kapsama girip girmediğine ve teslimden sonraki desteğe bakın. Bitmiş bir işi ya da doğrulanabilir bir referansı görmek isteyin. Biz bu maddeleri teklifte yazılı olarak veririz.' },
+  { q: 'Hangi şehirlerdeki işletmelerle çalışıyorsunuz?', a: 'Türkiye\'nin her yerinden işletmelerle çalışıyoruz. Görüşmeleri ve proje takibini online yürütüyoruz; her aşamada çalışan sürümü size gösteriyoruz.' },
+  { q: 'Yazılım şirketi seçerken nelere bakmalıyım?', a: 'Teklifin yazılı olmasına, kaynak kodun ve erişimlerin size teslim edilmesine, güvenlik testinin kapsama girip girmediğine ve teslimden sonraki desteğe bakın. Bitmiş bir işi ya da doğrulanabilir bir referansı görmek isteyin. Biz bu maddeleri teklifte yazılı olarak veririz.' },
   { q: 'Bir web sitesi veya yazılım ne kadar sürede hazır olur?', a: 'Tanıtım odaklı bir kurumsal site genellikle 2–4 hafta, özel yazılım ve mobil uygulamalar ise kapsamına göre 1–3 ay sürer. Keşif görüşmesinden sonra net bir takvim veririz.' },
   { q: 'Fiyatları nasıl belirliyorsunuz?', a: 'Hazır paket satmıyoruz; fiyat sayfa sayısı, özellikler ve entegrasyonlara göre belirlenir. Ücretsiz ön görüşmeden sonra yazılı ve sabit bir teklif sunarız.' },
   { q: 'Teslimden sonra destek veriyor musunuz?', a: 'Evet. Teslimden sonra hata düzeltme garantisi veriyoruz; isterseniz aylık bakım ve güvenlik güncellemeleri için destek anlaşması yapabiliriz.' },

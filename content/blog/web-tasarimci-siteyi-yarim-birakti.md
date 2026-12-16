@@ -89,7 +89,7 @@ Baştan yapılsa bile metinler, fotoğraflar ve tasarım kararları boşa gitmez
 4. Kaynak kod ve parolalar her aşamada paylaşılır.
 5. İş yarıda kalırsa neyin teslim edileceği bellidir.
 
-Ajans seçerken sorabileceğiniz diğer sorular için [Antalya'da web sitesi yaptırma rehberimize](/blog/antalya-web-sitesi-yaptirmak/) bakabilirsiniz.
+Ajans seçerken sorabileceğiniz diğer sorular için [web sitesi yaptırma rehberimize](/blog/web-sitesi-yaptirmak/) bakabilirsiniz.
 
 ## Sık sorulan sorular
 

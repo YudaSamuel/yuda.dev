@@ -1,7 +1,7 @@
 ---
-title: "Antalya Mobil Uygulama Geliştirme"
-description: "Antalya'da iOS ve Android mobil uygulama geliştirme. Rezervasyon, sadakat, sipariş ve saha uygulamaları; tasarımdan mağaza yayınına kadar."
-h1: "Antalya Mobil Uygulama Geliştirme"
+title: "Mobil Uygulama Geliştirme"
+description: "iOS ve Android mobil uygulama geliştirme. Rezervasyon, sadakat, sipariş ve saha uygulamaları; tasarımdan mağaza yayınına kadar."
+h1: "Mobil Uygulama Geliştirme"
 navTitle: "Mobil Uygulama"
 icon: "lucide:smartphone"
 order: 3

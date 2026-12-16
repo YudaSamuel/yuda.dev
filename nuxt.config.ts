@@ -25,7 +25,7 @@ export default defineNuxtConfig({
   site: {
     url: 'https://yuda.dev',
     name: 'Yuda',
-    description: "Antalya'da web tasarım, özel yazılım, mobil uygulama ve siber güvenlik hizmetleri.",
+    description: "İşletmeler için web tasarım, özel yazılım, mobil uygulama ve siber güvenlik hizmetleri.",
     defaultLocale: 'tr',
     trailingSlash: true,
   },

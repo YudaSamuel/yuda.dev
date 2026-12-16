@@ -4,7 +4,7 @@ description: "Villa kiralama sitesi yaptırmak isteyenler için: müsaitlik takv
 date: "2026-12-21"
 keyword: "villa kiralama sitesi yaptırmak"
 category: "isletmeler-icin"
-tags: ["villa kiralama", "antalya", "rezervasyon"]
+tags: ["villa kiralama", "tatil evi", "rezervasyon"]
 cover: "/images/blog/villa-kiralama-sitesi-yaptirmak.webp"
 coverAlt: "Villa kiralama sitesi yaptırmak rehberinin kapak görseli"
 author: "Yuda"

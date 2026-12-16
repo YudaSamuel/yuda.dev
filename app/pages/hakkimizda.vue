@@ -2,8 +2,8 @@
 const { yuda } = useAppConfig()
 usePageSeo({
   title: 'Hakkımızda',
-  description: 'Yuda, Antalya merkezli bir yazılım ve güvenlik ekibi. Web, özel yazılım ve sızma testi hizmetlerini tek çatı altında sunuyoruz.',
-  ogImage: { title: 'Hakkımızda', subtitle: 'Antalya merkezli yazılım ve güvenlik ekibi' },
+  description: 'Yuda, bir yazılım ve güvenlik ekibi. Web, özel yazılım ve sızma testi hizmetlerini tek çatı altında sunuyoruz.',
+  ogImage: { title: 'Hakkımızda', subtitle: 'Yazılım ve güvenlik ekibi' },
 })
 useSchemaOrg([
   defineWebPage({ '@type': 'AboutPage' }),
@@ -13,7 +13,7 @@ const values = [
   { icon: 'lucide:shield-check', title: 'Güvenlik önce', text: 'Her sistemi yayına almadan önce saldırgan gözüyle test ederiz.' },
   { icon: 'lucide:gauge', title: 'Hız ve sadelik', text: 'Gereksiz ağırlık yok; hızlı açılan, kolay kullanılan ürünler.' },
   { icon: 'lucide:eye', title: 'Şeffaflık', text: 'Net teklif, net takvim, her aşamada çalışan bir sürüm.' },
-  { icon: 'lucide:map-pin', title: 'Yerel ve ulaşılabilir', text: 'Antalya\'dayız; yüz yüze görüşebilir, aynı gün dönebiliriz.' },
+  { icon: 'lucide:message-circle', title: 'Ulaşılabilir', text: 'Sorularınıza aynı gün dönüyor, her aşamayı sizinle paylaşıyoruz.' },
 ]
 </script>
 
@@ -21,7 +21,7 @@ const values = [
   <div>
     <SitePageHero
       eyebrow="Hakkımızda"
-      title="Antalya merkezli yazılım ve güvenlik ekibi"
+      title="Yazılım ve güvenlik ekibi"
       subtitle="İşletmelere müşteri getiren dijital ürünler kuruyor, bunları güvenlik araştırmacısı gözüyle test ediyoruz."
       :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Hakkımızda', path: '/hakkimizda' }]"
     />
@@ -31,11 +31,11 @@ const values = [
           <h2>Biz kimiz?</h2>
           <!-- TODO(kullanıcı): Bu bölümü gerçek hikâyeniz, deneyim yılınız ve ekibinizle güncelleyin. -->
           <p>
-            Yuda; web tasarım, özel yazılım, mobil uygulama ve siber güvenlik alanlarında çalışan, Antalya merkezli bir ekip.
+            Yuda; web tasarım, özel yazılım, mobil uygulama ve siber güvenlik alanlarında çalışan bir ekip.
             Uluslararası bug bounty programlarında bulduğumuz açıklar Philips ve chess.com gibi şirketler tarafından kabul edildi.
           </p>
           <p>
-            Bu deneyimi Antalya'daki işletmelerin dijital ürünlerine taşıyoruz: turizmden sağlığa, emlaktan perakendeye kadar
+            Bu deneyimi işletmelerin dijital ürünlerine taşıyoruz: turizmden sağlığa, emlaktan perakendeye kadar
             farklı sektörlerde hızlı, güvenli ve müşteri getiren sistemler kuruyoruz.
           </p>
           <h2>Nasıl çalışıyoruz?</h2>

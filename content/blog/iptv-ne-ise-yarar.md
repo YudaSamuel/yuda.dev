@@ -39,7 +39,7 @@ IPTV'nin işletmelerdeki en yaygın kullanım alanı otellerdir. Otel IPTV siste
 - Oda servisi siparişi veya hesap özeti için otel yönetim sistemiyle (PMS) bağlantı,
 - Tüm odalara tek tıkla **duyuru** gönderme.
 
-Antalya gibi farklı ülkelerden misafir ağırlayan bir turizm şehrinde, misafirin kendi dilinde bilgi alması hem memnuniyeti artırır hem de resepsiyonun yükünü azaltır.
+Farklı ülkelerden misafir ağırlayan turizm bölgelerinde, misafirin kendi dilinde bilgi alması hem memnuniyeti artırır hem de resepsiyonun yükünü azaltır.
 
 ## 3. Hastanelerde hasta odaları ve bekleme salonları
 

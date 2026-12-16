@@ -45,8 +45,23 @@ describe('/iletisim', () => {
     expect(nodesOfType(page, 'ProfessionalService')).toHaveLength(1)
   })
   it('lists the service area and email', () => {
-    expect(page.text).toContain('Döşemealtı')
+    expect(page.text).toContain('Türkiye')
     expect(page.querySelector('main a[href="mailto:contact@yuda.dev"]')).not.toBeNull()
+  })
+})
+
+describe('/iletisim quote form without a Web3Forms key', () => {
+  const form = readPage('/iletisim').querySelector('main form')!
+  it('still offers the form, sending it by email instead of a dead end', () => {
+    expect(form).not.toBeNull()
+    expect(form.getAttribute('action')).toMatch(/^mailto:contact@yuda\.dev\?subject=/)
+    expect(form.getAttribute('enctype')).toBe('text/plain')
+    expect(form.querySelector('input[name="access_key"]')).toBeNull()
+    for (const n of ['ad', 'iletisim', 'mesaj', 'kvkk']) expect(form.querySelector(`[name="${n}"]`)?.hasAttribute('required'), n).toBe(true)
+    expect(form.text).toContain('E-postayla teklif iste')
+  })
+  it('no longer says the form is unavailable', () => {
+    expect(readPage('/iletisim').text).not.toContain('kullanılamıyor')
   })
 })
 

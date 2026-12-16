@@ -31,7 +31,7 @@ useSchemaOrg([
           <p class="mt-6 max-w-2xl text-lg leading-relaxed text-fg-muted sm:text-xl">{{ service.summary }}</p>
           <div class="mt-9 flex flex-col gap-3 sm:flex-row">
             <UiButton to="/iletisim" size="lg">
-              Ücretsiz Teklif Al
+              Ücretsiz teklif al
               <Icon name="lucide:arrow-right" class="size-5" aria-hidden="true" />
             </UiButton>
             <UiButton to="#sss" size="lg" variant="secondary">Sık sorulanlar</UiButton>

@@ -4,8 +4,8 @@ const { data: services } = await useAsyncData('services-list', () =>
   queryCollection('services').select('path', 'navTitle', 'summary', 'icon', 'order').order('order', 'ASC').all())
 
 usePageSeo({
-  title: "Antalya'da Yazılım ve Web Hizmetleri",
-  description: "Antalya'daki işletmeler için web tasarım, özel yazılım, mobil uygulama, e-ticaret ve siber güvenlik hizmetleri. Ücretsiz keşif görüşmesi.",
+  title: "Yazılım ve Web Hizmetleri",
+  description: "İşletmeler için web tasarım, özel yazılım, mobil uygulama, e-ticaret ve siber güvenlik hizmetleri. Ücretsiz keşif görüşmesi.",
   ogImage: { title: 'Hizmetlerimiz', subtitle: 'Web · Yazılım · Mobil · E-Ticaret · Güvenlik' },
 })
 useSchemaOrg([businessSchema(yuda.business)])
@@ -17,7 +17,7 @@ useSchemaOrg([businessSchema(yuda.business)])
       <UiContainer>
         <div class="py-14 sm:py-24">
           <SiteBreadcrumbs :trail="[{ name: 'Ana Sayfa', path: '/' }, { name: 'Hizmetler', path: '/hizmetler' }]" />
-          <h1 class="mt-10 max-w-3xl text-4xl font-bold leading-[1.08] sm:text-6xl">Antalya'da yazılım ve web hizmetleri</h1>
+          <h1 class="mt-10 max-w-3xl text-4xl font-bold leading-[1.08] sm:text-6xl">Yazılım ve web hizmetleri</h1>
           <p class="mt-6 max-w-2xl text-lg leading-relaxed text-fg-muted sm:text-xl">
             İhtiyacınıza göre tek bir hizmet ya da uçtan uca bir proje. Hepsinde aynı ilke: hızlı, güvenli ve müşteri getiren dijital ürünler.
           </p>

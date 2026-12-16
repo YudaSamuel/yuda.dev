@@ -1,32 +1,32 @@
 ---
-title: "Antalya Web Tasarım ve Web Sitesi Yapımı"
-description: "Antalya'da işletmenize özel web sitesi yapımı: hızlı, mobil uyumlu, yerel SEO altyapısı hazır. Kurumsal siteler 2–4 haftada yayında. Teklif alın."
-h1: "Antalya Web Tasarım"
+title: "Web Tasarım ve Web Sitesi Yapımı"
+description: "İşletmenize özel web sitesi yapımı: hızlı, mobil uyumlu, SEO altyapısı hazır. Kurumsal siteler 2–4 haftada yayında. Teklif alın."
+h1: "Web Tasarım ve Web Sitesi Yapımı"
 navTitle: "Web Tasarım"
 icon: "lucide:layout-template"
 order: 1
 summary: "Kurumsal siteden tek sayfalık tanıtıma; hızlı, mobil uyumlu ve aramalarda bulunan web siteleri."
 priceNote: "Her proje kapsamına göre fiyatlandırılır. Ücretsiz ön görüşmeden sonra net bir teklif ve teslim tarihi paylaşırız."
 faqs:
-  - q: "Antalya'da bir web sitesi ne kadar sürede hazır olur?"
+  - q: "Bir web sitesi ne kadar sürede hazır olur?"
     a: "Tanıtım odaklı kurumsal siteler genellikle 2–4 hafta içinde yayına alınır. Süre; sayfa sayısına, içeriklerin hazır olup olmamasına ve ek özelliklere göre değişir."
   - q: "İçerikleri ve görselleri siz mi hazırlıyorsunuz?"
     a: "İsterseniz metinleri sizinle görüşerek biz yazarız; arama motorlarına uygun başlık ve açıklamaları da biz hazırlarız. Görseller için sizin fotoğraflarınızı veya lisanslı görselleri kullanırız."
   - q: "Siteyi sonradan kendim güncelleyebilir miyim?"
     a: "Evet. İhtiyacınıza göre içerik yönetim paneli kurabilir ya da güncellemeleri bakım anlaşmasıyla biz yapabiliriz."
-  - q: "Yüz yüze görüşebilir miyiz?"
-    a: "Muratpaşa, Konyaaltı, Kepez ve çevre ilçelerdeki işletmelerle yüz yüze görüşebiliyoruz; isterseniz tüm süreci online da yürütebiliriz."
+  - q: "Hangi şehirlerdeki işletmelerle çalışıyorsunuz?"
+    a: "Görüşmeleri online yapıyoruz; Türkiye'nin her yerinden işletmelerle çalışıyoruz. İhtiyaç olursa yüz yüze görüşme de planlayabiliriz."
 ---
 
 ## Kimler için?
 
-Antalya'da müşterisine internette ulaşmak isteyen her işletme için: oteller ve pansiyonlar, restoran ve kafeler, klinikler, emlak ofisleri, tur ve tekne şirketleri, avukatlık ve muhasebe büroları, yerel mağazalar. Amacımız "güzel görünen" bir siteden çok **müşteri getiren** bir site kurmak.
+Müşterisine internette ulaşmak isteyen her işletme için: oteller ve pansiyonlar, restoran ve kafeler, klinikler, emlak ofisleri, tur ve tekne şirketleri, avukatlık ve muhasebe büroları, yerel mağazalar. Amacımız "güzel görünen" bir siteden çok **müşteri getiren** bir site kurmak.
 
 Otel, butik otel ve tatil köyleri için web sitesinde önceliğimiz doğrudan rezervasyondur. Komisyonlu kanallara bağımlılığı azaltmanın yollarını [otel web sitesiyle doğrudan rezervasyon](/blog/otel-web-sitesi-dogrudan-rezervasyon/) yazımızda anlattık.
 
-## Antalya'da web sitesi yapımına nereden başlanır?
+## Web sitesi yapımına nereden başlanır?
 
-Önce sitenin tek bir işi olmalı: telefon açtırmak, rezervasyon almak ya da teklif formu doldurtmak. Sayfalar, metinler ve bütçe bu hedefe göre belirlenir. Teklif almadan önce [Antalya'da web sitesi yaptırma rehberimizi](/blog/antalya-web-sitesi-yaptirmak/) okumanız, aldığınız teklifleri karşılaştırmanızı kolaylaştırır. Haritada görünmek için ayrıca [Google İşletme Profili](/blog/google-isletme-profili-nasil-acilir/) açmanız gerekir.
+Önce sitenin tek bir işi olmalı: telefon açtırmak, rezervasyon almak ya da teklif formu doldurtmak. Sayfalar, metinler ve bütçe bu hedefe göre belirlenir. Teklif almadan önce [web sitesi yaptırma rehberimizi](/blog/web-sitesi-yaptirmak/) okumanız, aldığınız teklifleri karşılaştırmanızı kolaylaştırır. Haritada görünmek için ayrıca [Google İşletme Profili](/blog/google-isletme-profili-nasil-acilir/) açmanız gerekir.
 
 ## Neler dahil?
 

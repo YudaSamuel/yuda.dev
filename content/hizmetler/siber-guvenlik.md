@@ -1,7 +1,7 @@
 ---
-title: "Antalya Siber Güvenlik ve Sızma Testi"
-description: "Web siteniz ve uygulamalarınız için sızma testi ve güvenlik denetimi. Philips ve chess.com'da açık bulmuş bir ekipten Antalya'da güvenlik hizmeti."
-h1: "Antalya Siber Güvenlik ve Sızma Testi"
+title: "Siber Güvenlik ve Sızma Testi Hizmeti"
+description: "Web siteniz ve uygulamalarınız için sızma testi ve güvenlik denetimi. Philips ve chess.com'da açık bulmuş bir ekipten güvenlik hizmeti."
+h1: "Siber Güvenlik ve Sızma Testi"
 navTitle: "Siber Güvenlik"
 icon: "lucide:shield-check"
 order: 5
@@ -25,7 +25,7 @@ Güvenlik bizim için bir ek hizmet değil, uzmanlık alanımız. Uluslararası 
 - **Philips:** Bazı alt alan adlarında bulunan güvenlik açıkları nedeniyle [Philips Hall of Honors](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html) listesinde yer aldık.
 - **chess.com:** Kalıcı (stored) XSS açığı üzerinden hesaplara erişim sağlanabildiğini gösteren bir bulgu raporladık ([rapor videosu](https://www.youtube.com/watch?v=ikSVujJ8fp0)).
 
-Aynı bakış açısıyla Antalya'daki işletmelerin web sitelerini, yönetim panellerini ve API'lerini test ediyoruz.
+Aynı bakış açısıyla işletmelerin web sitelerini, yönetim panellerini ve API'lerini test ediyoruz.
 
 ## Neleri test ediyoruz?
 

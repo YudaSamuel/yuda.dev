@@ -6,14 +6,14 @@ export const MIN_WORDS = 600
 
 /** Keywords owned by the service (pillar) pages. Blog posts must not target them. */
 export const PILLAR_KEYWORDS = [
-  'antalya web tasarım',
-  'antalya yazılım',
-  'antalya özel yazılım',
-  'antalya yazılım geliştirme',
-  'antalya mobil uygulama',
-  'antalya e-ticaret sitesi',
-  'antalya sızma testi',
-  'antalya siber güvenlik',
+  'web tasarım',
+  'yazılım',
+  'özel yazılım',
+  'özel yazılım geliştirme',
+  'mobil uygulama geliştirme',
+  'e-ticaret sitesi kurulumu',
+  'sızma testi',
+  'siber güvenlik',
 ]
 
 /** Markdown body without frontmatter. */

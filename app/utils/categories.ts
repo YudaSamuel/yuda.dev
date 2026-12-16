@@ -1,5 +1,5 @@
 export const BLOG_CATEGORIES = {
-  'isletmeler-icin': { label: 'İşletmeler İçin', description: "Antalya'daki işletmeler için web sitesi, yazılım, yerel SEO ve güvenlik rehberleri." },
+  'isletmeler-icin': { label: 'İşletmeler İçin', description: "İşletmeler için web sitesi, yazılım, yerel SEO ve güvenlik rehberleri." },
   'gelistiriciler-icin': { label: 'Geliştiriciler İçin', description: 'Script geliştiricileri ve yazılımcılar için lisanslama, güvenlik ve teknik rehberler.' },
 } as const
 

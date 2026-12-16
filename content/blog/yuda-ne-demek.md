@@ -79,7 +79,7 @@ Türkiye'de Yuda adı nadir görülür. Daha çok tarih ve din kaynaklarındaki 
 
 ## yuda.dev'deki Yuda nedir?
 
-Bu sitenin adı olan **Yuda**, Antalya merkezli bir yazılım ve güvenlik markasıdır. Web tasarım, özel yazılım, mobil uygulama ve siber güvenlik hizmetleri veriyoruz. İşletmenizin müşteri getiren bir web sitesine ihtiyacı varsa [Antalya web tasarım hizmetimize](/hizmetler/web-tasarim/) göz atabilirsiniz. Ekibimizi tanımak için [Hakkımızda](/hakkimizda/) sayfasına bakabilirsiniz.
+Bu sitenin adı olan **Yuda**, bir yazılım ve güvenlik markasıdır. Web tasarım, özel yazılım, mobil uygulama ve siber güvenlik hizmetleri veriyoruz. İşletmenizin müşteri getiren bir web sitesine ihtiyacı varsa [web tasarım hizmetimize](/hizmetler/web-tasarim/) göz atabilirsiniz. Ekibimizi tanımak için [Hakkımızda](/hakkimizda/) sayfasına bakabilirsiniz.
 
 ## Sık sorulan sorular
 

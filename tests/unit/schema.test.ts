@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest'
 import { breadcrumbItems, businessSchema } from '~/utils/schema'
 import { business } from '~/data/site'
 
-const AREA = ['Antalya', 'Muratpaşa', 'Konyaaltı', 'Kepez', 'Aksu', 'Döşemealtı']
 
 describe('businessSchema', () => {
   it('omits telephone when phone is empty', () => {
@@ -14,15 +13,12 @@ describe('businessSchema', () => {
   it('never exposes a street address or geo', () => {
     const s = businessSchema(business) as any
     expect(s['@type']).toBe('ProfessionalService')
-    expect(s.address.streetAddress).toBeUndefined()
     expect(s.geo).toBeUndefined()
-    expect(s.address).toEqual({ '@type': 'PostalAddress', addressLocality: 'Antalya', addressRegion: 'Antalya', addressCountry: 'TR' })
+    expect(s.address).toBeUndefined()
   })
-  it('lists the exact service area, Antalya as City', () => {
+  it('serves all of Türkiye', () => {
     const s = businessSchema(business) as any
-    expect(s.areaServed.map((a: any) => a.name)).toEqual(AREA)
-    expect(s.areaServed[0]['@type']).toBe('City')
-    expect(s.areaServed[1]['@type']).toBe('AdministrativeArea')
+    expect(s.areaServed).toEqual([{ '@type': 'Country', name: 'Türkiye' }])
   })
   it('omits sameAs when empty', () => {
     expect('sameAs' in businessSchema({ ...business, sameAs: [] })).toBe(false)

@@ -5,7 +5,7 @@ if (!Number.isInteger(page) || page < 2) throw createError({ statusCode: 404, st
 
 usePageSeo({
   title: `Blog – Sayfa ${page}`,
-  description: `Yuda blog yazıları, sayfa ${page}. Antalya'daki işletmeler ve geliştiriciler için web, yazılım ve güvenlik rehberleri.`,
+  description: `Yuda blog yazıları, sayfa ${page}. İşletmeler ve geliştiriciler için web, yazılım ve güvenlik rehberleri.`,
 })
 </script>
 

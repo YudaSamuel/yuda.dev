@@ -1,7 +1,7 @@
 <script setup lang="ts">
 usePageSeo({
   title: 'Blog: Web, Yazılım ve Yerel SEO Rehberleri',
-  description: "Antalya'daki işletmeler ve geliştiriciler için web sitesi, yazılım, yerel SEO ve siber güvenlik üzerine pratik rehberler.",
+  description: "İşletmeler ve geliştiriciler için web sitesi, yazılım, yerel SEO ve siber güvenlik üzerine pratik rehberler.",
   ogImage: { title: 'Yuda Blog', subtitle: 'İşletmeler ve geliştiriciler için rehberler' },
 })
 </script>

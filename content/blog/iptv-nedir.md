@@ -100,7 +100,7 @@ Bu sorulardan birine bile şüpheli cevap alıyorsanız uzak durun. Lisanssız p
 
 ## Otellerde IPTV sistemleri
 
-IPTV'nin en yaygın ve tamamen yasal kullanım alanlarından biri otellerdir. Antalya'daki pek çok otelde odadaki televizyon, otelin kendi ağında çalışan bir IPTV sistemine bağlıdır. Bu sistemler şunları sağlar:
+IPTV'nin en yaygın ve tamamen yasal kullanım alanlarından biri otellerdir. Pek çok otelde odadaki televizyon, otelin kendi ağında çalışan bir IPTV sistemine bağlıdır. Bu sistemler şunları sağlar:
 
 - **Kişiselleştirilmiş karşılama ekranı:** Misafirin adı ve diliyle açılan hoş geldin sayfası.
 - **Otel bilgileri:** Restoran saatleri, menüler, spa ve aktivite programı, transfer bilgisi.

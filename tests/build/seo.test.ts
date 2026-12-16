@@ -5,7 +5,7 @@ import { jsonLd, nodesOfType, readFile, readPage } from './helpers'
 describe('home page SEO', () => {
   const page = readPage('/')
   it('has the exact home title', () => {
-    expect(page.querySelector('title')?.text).toBe('Antalya Yazılım ve Web Tasarım Hizmeti | Yuda')
+    expect(page.querySelector('title')?.text).toBe('Yazılım ve Web Tasarım Hizmeti | Yuda')
   })
   it('has canonical https://yuda.dev/', () => {
     expect(page.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe('https://yuda.dev/')
@@ -45,7 +45,7 @@ describe('OG images', () => {
     expect(tpl).toMatch(/#ff3131/i)
   })
   it('are generated PNGs on blog and product pages too', () => {
-    for (const r of ['/blog/antalya-web-sitesi-yaptirmak', '/urunler/proxy-chain']) {
+    for (const r of ['/blog/web-sitesi-yaptirmak', '/urunler/proxy-chain']) {
       expect(readPage(r).querySelector('meta[property="og:image"]')?.getAttribute('content'), r).toMatch(/^https:\/\/yuda\.dev\/_og\/.+\.png$/)
     }
   })
