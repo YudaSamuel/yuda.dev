@@ -2,6 +2,7 @@
 title: "Villa Kiralama Sitesi Yaptırmak: Neler Gerekli?"
 description: "Villa kiralama sitesi yaptırmak isteyenler için: müsaitlik takvimi, ödeme, izin belgesi, Airbnb takvim eşitleme ve fiyatı belirleyen etkenler."
 date: "2026-12-21"
+updated: "2026-12-28"
 keyword: "villa kiralama sitesi yaptırmak"
 category: "isletmeler-icin"
 tags: ["villa kiralama", "tatil evi", "rezervasyon"]
@@ -11,9 +12,7 @@ author: "Yuda"
 relatedServices: ["web-tasarim", "yazilim-gelistirme"]
 ---
 
-**Villa kiralama sitesi yaptırırken en önemli üç parça; doğru çalışan bir müsaitlik takvimi, net fiyat ve güvenli ödemedir.** Güzel fotoğraflar misafiri siteye çeker, ama rezervasyonu bu üçü tamamlatır. Siteden önce çözmeniz gereken bir konu daha var: **izin belgesi**.
-
-Bu rehber, Kaş, Kalkan, Kemer veya Belek gibi bölgelerde villasını kendi sitesinden de kiralamak isteyen ev sahipleri ve birkaç villa yöneten işletmeler için.
+**Villa kiralama sitesi yaptırırken en önemli üç parça; doğru çalışan bir müsaitlik takvimi, net fiyat ve güvenli ödemedir.** Fotoğraflar misafiri siteye getirir, rezervasyonu bu üçü tamamlatır. Hepsinden önce de bir belge işi var; Kaş'ta tek villanız da olsa, on villa da yönetseniz oradan başlamak gerekiyor.
 
 ## Önce yasal taraf: izin belgesi
 
@@ -48,7 +47,7 @@ En sık korkulan sorun, aynı villanın aynı tarihe iki kez kiralanmasıdır. T
 - **Anlık değildir.** Airbnb, bağlı takvimleri [yaklaşık 3 saatte bir](https://www.airbnb.com/help/article/99) güncellediğini belirtiyor. Bu arada iki yerden rezervasyon gelebilir.
 - **Yalnızca müsaitliği taşır.** Fiyat ve misafir bilgisi aktarılmaz.
 
-Bir iki villa için iCal ve biraz dikkat çoğu zaman yeterlidir. Daha fazla villanız varsa veya yaz aylarında günde birkaç rezervasyon alıyorsanız **kanal yöneticisi** entegrasyonu düşünün. Arada kalan dönemde basit bir önlem de işe yarar: siteden gelen rezervasyonu hemen kesinleştirmek yerine kısa süreli "ön onay" durumuna alın.
+Bir iki villada iCal ve biraz dikkat yeter. Villa sayısı arttıkça ya da ağustosta günde birkaç talep gelmeye başladıkça **kanal yöneticisi** gerekir. O güne kadar şu küçük önlem iş görüyor: siteden gelen rezervasyonu hemen kesinleştirmeyin, birkaç saatlik "ön onay" verin.
 
 ## Ödeme: kapora mı, tam tutar mı?
 
@@ -80,7 +79,7 @@ Dolandırıcılar gerçek villaların fotoğraflarını kopyalayıp sahte sitele
 | Dil | Türkçe ve İngilizce | 3 veya daha fazla dil |
 | Yönetim | Basit panel | Ev sahibi hesapları, gelir raporu |
 
-Tek villası olan biri için önce sade bir siteyle başlayıp talep geldikçe ödeme ve entegrasyon eklemek genellikle daha mantıklıdır.
+Tek villanız varsa sağ sütuna bakmayın. Talep formu ve takvimle başlayın, ödeme ekranını rezervasyonlar gelince ekleyin.
 
 ## Airbnb'yi bırakmalı mısınız?
 
@@ -90,17 +89,11 @@ Hemen değil. Platformlar sizi tanımayan misafiri getirir. Kendi siteniz ise si
 
 Yaz sezonu için kış ayları uygundur. Google'ın yeni bir siteyi tanıması zaman alır ve erken rezervasyon yapan misafirler aylar öncesinden aramaya başlar.
 
-## Sık sorulan sorular
-
-### Villamı kendi sitemden kiralamak için izin belgesi gerekir mi?
-
-Kiralama tek seferde 100 gün veya daha kısaysa kanun izin belgesi ister. Kiralamayı hangi siteden yaptığınız bunu değiştirmez.
-
-### Başkalarının villalarını da sitemde kiralayabilir miyim?
+## Başkasının villasını da kiralayabilir misiniz?
 
 Kanuna göre konut sahibi dışındaki kiralamalar A grubu seyahat acentesi üzerinden yapılmalıdır. Böyle bir iş kurmadan önce TÜRSAB'a veya bir avukata danışın.
 
-### Hazır tema ile villa sitesi olur mu?
+## Hazır tema yeter mi?
 
 Tek villa ve talep formu için olabilir. Online ödeme, dönemsel fiyat ve takvim eşitleme gerektiğinde temanın bunları gerçekten destekleyip desteklemediğini önce deneyin.
 

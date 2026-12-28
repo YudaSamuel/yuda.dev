@@ -2,6 +2,7 @@
 title: "Sızma Testi Nedir, Hangi İşletmeye Gerekir?"
 description: "Sızma testi nedir, zafiyet taramasından farkı ne, hangi işletme yaptırmalı? Test türleri, aşamalar ve iyi bir raporda olması gerekenler."
 date: "2026-12-23"
+updated: "2026-12-28"
 keyword: "sızma testi nedir"
 category: "isletmeler-icin"
 tags: ["siber güvenlik", "sızma testi", "web sitesi güvenliği"]
@@ -17,7 +18,7 @@ relatedServices: ["siber-guvenlik"]
 
 ## Sızma testi ile zafiyet taraması aynı şey mi?
 
-Değil. İkisi sık karıştırılır ve bazen tarama raporu "sızma testi" diye satılır.
+Değil. Yine de piyasada tarama raporunun "sızma testi" diye satıldığı oluyor, fiyat çok düşükse sebebi genellikle bu.
 
 | | Zafiyet taraması | Sızma testi |
 |---|---|---|
@@ -45,7 +46,7 @@ Kapsam da ayrıca seçilir: web sitesi, mobil uygulama, API, iç ağ ya da çal�
 5. **Rapor:** Bulgular risk sırasıyla yazılır.
 6. **Tekrar kontrol:** Düzeltmelerden sonra açıkların kapandığı doğrulanır.
 
-Son adım sık atlanır. Oysa tekrar kontrol yapılmadan testin işe yarayıp yaramadığını bilemezsiniz.
+Teklifte son adımın yazılı olduğundan emin olun. Düzeltildi denen açığın yarım kapandığı çok görülür.
 
 ## Hangi işletmenin ihtiyacı var?
 
@@ -79,24 +80,20 @@ Bazı sektörlerde sızma testi mevzuatla zorunludur ve testi yapacak firmada be
 
 ## Ne sıklıkla yapılmalı?
 
-Tek bir doğru yoktur. Pratik bir kural: önemli bir değişiklikten sonra (yeni ödeme sistemi, yeni panel, altyapı taşınması) ve değişiklik olmasa bile yılda bir kez. Aradaki dönemde otomatik tarama ve düzenli güncelleme yapılır.
+Pratik bir kural: önemli bir değişiklikten sonra (yeni ödeme sistemi, yeni panel, altyapı taşınması) ve değişiklik olmasa bile yılda bir kez. Aradaki dönemde otomatik tarama ve düzenli güncelleme yapılır.
 
 ## Sızma testi mi, bug bounty mi?
 
 Sızma testinde belirli bir ekip, belirli sürede, anlaşılan kapsamı inceler ve rapor verir. Bug bounty'de ise birçok araştırmacı süresiz olarak açık arar ve bulduğu açık için ödül alır. Küçük ve orta ölçekli işletmeler için başlangıç noktası genellikle sızma testidir. Diğer yöntemi [bug bounty nedir](/blog/bug-bounty-nedir/) yazımızda anlattık.
 
-## Sık sorulan sorular
-
-### Sızma testi siteme zarar verir mi?
-
-Kurallı yapılan test hizmeti aksatmayacak şekilde planlanır. Yine de risk sıfır değildir. Testten önce yedek alın ve mümkünse canlı sistemin kopyası üzerinde çalışılmasını isteyin.
-
-### Sızma testi ne kadar sürer?
+## Ne kadar sürer, siteye zarar verir mi?
 
 Kapsama bağlıdır. Küçük bir web uygulaması birkaç iş gününde incelenebilir; birden fazla uygulama ve API içeren sistemlerde süre haftaları bulabilir.
 
-### Testten geçen site hacklenemez mi?
+Test, siteyi durdurmayacak şekilde planlanır ama "sıfır risk" diyen kimseye inanmayın. Başlamadan yedek alın. Mümkünse canlı sitenin kopyasında çalışılsın.
 
-Hayır, böyle bir garanti verilemez. Test, yapıldığı tarihteki durumu gösterir. Riski azaltır, sıfırlamaz.
+## Testten geçen site hacklenemez mi?
+
+Hacklenebilir. Rapor, testin yapıldığı günün fotoğrafıdır. Ertesi gün eklenen bir eklenti tabloyu değiştirir.
 
 Siteniz veya uygulamanız için kapsam belirlemek isterseniz [siber güvenlik ve sızma testi](/hizmetler/siber-guvenlik/) sayfamızda neleri test ettiğimizi ve nasıl raporladığımızı görebilirsiniz.

@@ -46,6 +46,10 @@ await cover('web-tasarimci-siteyi-yarim-birakti', 'Web Tasarımcı Siteyi Yarım
 await cover('web-sitesi-kaynak-kodu-kime-ait', 'Web Sitesinin Kaynak Kodu Kime Ait?', 'İşletmeler İçin')
 await cover('villa-kiralama-sitesi-yaptirmak', 'Villa Kiralama Sitesi Yaptırmak', 'İşletmeler İçin')
 await cover('sizma-testi-nedir', 'Sızma Testi Nedir, Kime Gerekir?', 'İşletmeler İçin')
+await cover('web-sitesi-fiyatlari', 'Web Sitesi Fiyatları 2027', 'İşletmeler İçin')
+await cover('xss-nedir', 'XSS Nedir? chess.com Örneğiyle', 'Geliştiriciler İçin')
+await cover('sitem-googleda-cikmiyor', "Sitem Google'da Çıkmıyor", 'İşletmeler İçin')
+await cover('qr-menu-zorunlu-mu', 'QR Menü Zorunlu mu?', 'İşletmeler İçin')
 await cover('test-planlanmis', 'Planlanmış Test Yazısı', 'Test')
 console.log('images done')
 

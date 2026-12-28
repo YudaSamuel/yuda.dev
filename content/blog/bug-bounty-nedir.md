@@ -2,7 +2,7 @@
 title: "Bug Bounty Nedir, Güvenilir mi? Gerçek Örneklerle"
 description: "Bug bounty nedir, güvenilir mi, nasıl başlanır? Philips ve chess.com'a raporladığımız gerçek güvenlik açıkları üzerinden sade bir anlatım."
 date: "2026-11-23"
-updated: "2026-12-14"
+updated: "2026-12-28"
 keyword: "bug bounty nedir"
 category: "gelistiriciler-icin"
 tags: ["bug bounty", "siber güvenlik", "xss"]
@@ -12,66 +12,62 @@ author: "Yuda"
 relatedServices: ["siber-guvenlik"]
 ---
 
-**Bug bounty**, bir şirketin belirlediği kapsam ve kurallar içinde güvenlik açığı bulup bildiren araştırmacılara para ödülü verdiği ya da onları bir teşekkür listesinde (Hall of Fame / Hall of Honors) andığı programdır. Para ödülü olmayan türüne **açık bildirim politikası** (Vulnerability Disclosure Policy, VDP) denir.
+**Bug bounty**, bir şirketin "sistemimizde açık bulup bize bildirirsen ödül veririz" demesidir. Bounty İngilizcede ödül anlamına gelir. Neyin test edilebileceği, neyin yasak olduğu ve bulgunun nasıl bildirileceği baştan yazılıdır.
 
-İngilizce **bounty**, "ödül" demektir; bug bounty de "hata ödülü" anlamına gelir.
+Biz bu işin iki tarafını da gördük. Philips'e bildirdiğimiz açıklar kabul edildi ve şirketin [Hall of Honors](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html) listesine girdik. chess.com'da ise kalıcı bir XSS açığı bulduk. Bu yazının geri kalanı büyük ölçüde o iki işten çıkardıklarımız.
 
-Philips'in koordineli açıklama programında Hall of Honors listesine girdik, chess.com'a da kalıcı bir XSS açığı raporladık. Aşağıda programların nasıl işlediğini ve bu iki deneyimden çıkardıklarımızı paylaşıyoruz.
+## Her program para ödemez
 
-## Bug bounty ile VDP arasındaki fark
+Philips örneğinde para ödülü yoktu. Bu türe **VDP** (açık bildirim politikası) deniyor: şirket bildirimi kabul ediyor, inceliyor, karşılığında adınızı listeye yazıyor.
 
-| | Bug bounty | VDP (açık bildirim politikası) |
+| | Bug bounty | VDP |
 |---|---|---|
-| Ödül | Önem derecesine göre para ödülü | Genellikle yok; teşekkür listesi olabilir |
-| Nerede yürür? | Çoğunlukla HackerOne, Bugcrowd, Intigriti, YesWeHack gibi platformlarda | Şirketin kendi sayfasında veya bir platformda |
-| Kapsam | Açıkça listelenmiş alan adları ve uygulamalar | Genellikle daha geniş, "tüm sistemlerimiz" olabilir |
+| Karşılığı | Önem derecesine göre para | Çoğunlukla teşekkür listesi |
+| Nerede | HackerOne, Bugcrowd, Intigriti, YesWeHack | Genellikle şirketin kendi sayfası |
+| Kapsam | Tek tek sayılmış adresler | Çoğu zaman daha geniş |
 
-Philips'in programı ikinci türdendir: şirket, güvenlik bildirimlerini nasıl kabul ettiğini açıklar ve geçerli bulgu raporlayan araştırmacıları Hall of Honors listesinde anar.
+Yeni başlayan biri için VDP'ler aslında iyi bir kapı. Para yok, ama rekabet de daha az ve özgeçmişe yazabileceğiniz gerçek bir kayıt kalıyor.
 
 ## Bug bounty güvenilir mi?
 
-Tanınmış platformlardaki ve şirketlerin kendi resmi sitelerindeki programlar gerçektir. Yine de ödül garanti değildir: rapor geçersiz, kapsam dışı ya da daha önce bildirilmiş olabilir. Bir programa güvenmeden önce şunlara bakın:
+Bilinen platformlardaki ve şirketlerin kendi sitelerindeki programlar gerçek. Ancak "açık bulursam para kesin" diye düşünmeyin. Aynı açığı sizden iki gün önce biri bildirmişse ödül onundur.
 
-- Program, şirketin **kendi alan adında** veya bilinen bir platformda mı yayımlanmış?
-- Kapsam, yasak testler ve ödül koşulları yazılı mı?
-- Sizden başvuru ücreti ya da peşin ödeme isteniyor mu? Gerçek programlar araştırmacıdan para istemez.
-- "Güvenli liman" (safe harbor) ifadesi var mı? Kurallara uyan araştırmacıya karşı yasal yola gidilmeyeceğini belirtir.
+Şüphelenmeniz gereken durum, sizden para istenmesi. Kayıt ücreti, sertifika ücreti, "ön doğrulama bedeli" gibi bir şey duyarsanız çıkın. Gerçek program araştırmacıdan para almaz.
 
-Şirket tarafında ise program, açık arama iznini yazılı kurallara bağlar. İzin verilmeyen sistemlerde test yapmak programın parçası değildir.
+Şirketin sizi dava edip etmeyeceğini merak ediyorsanız program metninde "safe harbor" bölümünü arayın. Kurallara uyan araştırmacıya karşı yasal yola gidilmeyeceğini orada yazarlar. Kapsam dışına çıktığınız anda o güvence biter.
 
-## Süreç adım adım
+## Süreç nasıl işliyor?
 
-1. **Kapsamı okumak:** Programın hangi sistemlere izin verdiğini, hangi test türlerini (ör. hizmet aksatma, sosyal mühendislik) yasakladığını okursunuz.
-2. **Keşif:** Uygulamanın nasıl çalıştığını, hangi alt alan adlarının yayında olduğunu, kullanıcı girdisinin nerelerden alındığını çıkarırsınız.
-3. **Kontrollü test:** XSS, IDOR, yetkilendirme hataları ve hatalı yapılandırmalar gibi yaygın açık türlerini, başka kullanıcıların verisine dokunmadan denersiniz.
-4. **Rapor:** Adım adım tekrar talimatı, etkisi, ekran görüntüsü ya da video ve önerilen çözümle bildirirsiniz.
-5. **Değerlendirme:** Güvenlik ekibi bulguyu doğrular ve önem derecesini genellikle **CVSS** puanlamasıyla belirler. Açık kapatılana kadar herkese açık paylaşılmaz.
+Önce kapsam okunur, hem de iki kere. Hangi alan adları dahil, otomatik tarama serbest mi, sosyal mühendislik yasak mı? Acemi raporların önemli bir kısmı, kapsamda olmayan bir adresle ilgili olduğu için kapanır.
 
-Her rapor kabul edilmez. Sık karşılaşılan sonuçlar şunlardır: **duplicate** (açığı başkası daha önce bildirmiş), **N/A** (kapsam dışı ya da açık sayılmıyor), **informative** (bilgi olarak not edildi ama ödül yok). Yeni başlayanların çoğu ilk raporlarında bunlarla karşılaşır; bu normaldir.
+Sonra keşif gelir. Uygulama ne yapıyor, kullanıcıdan nerede veri alıyor, hangi alt alan adları ayakta? Test bu haritanın üzerinde ilerler ve başka kullanıcıların verisine dokunmadan yapılır.
 
-## Philips ve chess.com'dan çıkardıklarımız
+Açık bulunduğunda rapor yazılır: adım adım nasıl tekrarlanacağı, ne işe yaradığı, ekran görüntüsü ya da video. Şirket doğrular, genellikle **CVSS** puanıyla önem derecesi verir ve kapatır. Kapanana kadar kimseye anlatmazsınız.
 
-**Philips:** Bazı alt alan adlarında güvenlik açıkları bulduk ve programın koordineli açıklama süreciyle raporladık; bulgular kabul edildi ve [Philips Hall of Honors](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html) listesinde yer aldık. Büyük kurumlarda ana site çoğu zaman iyi korunur. Açıklar daha az ilgi gören, eski kampanya ya da test için açılıp unutulmuş alt alan adlarında çıkar.
+Rapor üç kelimeyle geri dönebilir. *Duplicate*: başkası bildirmiş. *N/A*: açık değil ya da kapsam dışı. *Informative*: haklısın ama ödüllük değil. İlk raporların çoğu böyle biter. Bırakmayanlar kalır.
 
-**chess.com bug bounty bulgumuz:** Kalıcı (stored) XSS açığı bulduk. Stored XSS'te saldırganın girdiği zararlı kod sunucuda saklanır ve o içeriği görüntüleyen kullanıcıların tarayıcısında çalışır. Bu açık üzerinden hesaplara erişilebildiğini gösteren bir bulgu raporladık ve süreci bir [rapor videosuyla](https://www.youtube.com/watch?v=ikSVujJ8fp0) belgeledik.
+## Philips'te ne öğrendik?
 
-İki deneyimin ortak dersleri:
+Açıklar ana sitede değildi. Bazı alt alan adlarındaydı.
 
-- **Unutulan sistemler en büyük risktir.** Envanterinizde olmayan bir alt alan adını koruyamazsınız.
-- **Kullanıcı girdisi asla güvenilir değildir.** Yorum, profil adı, mesaj gibi her alan doğru temizlenmezse XSS'e kapı açar.
-- **Rapor anlaşılmazsa açık "tekrarlanamadı" diye kapanır.** Kısa, adım adım ve kanıtlı yazmak, açığı bulmak kadar önemlidir.
+Büyük kurumlarda ana sayfayı bir ekip gözü gibi korur. Üç yıl önceki kampanya için açılan alt alan adını ise kimse hatırlamaz; hâlâ ayaktadır ve güncellenmez. Kendi işletmeniz için buradan çıkacak ders şu: yayında olan bütün adreslerinizin listesini yapın. Listede olmayanı koruyamazsınız.
 
-## Nasıl başlanır?
+## chess.com bug bounty bulgumuz
 
-1. **Web temellerini öğrenin:** HTTP, çerezler, oturum yönetimi, tarayıcıda JavaScript'in nasıl çalıştığı.
-2. **OWASP Top 10'u çalışın:** XSS, SQL enjeksiyonu, IDOR ve erişim kontrolü hatalarını gerçekten anlayın.
-3. **Yasal ortamlarda pratik yapın:** Bilerek açık bırakılmış eğitim uygulamaları ve CTF yarışmaları bunun için var.
-4. **Yalnızca izin verilen kapsamda test edin.** Türkiye'de izinsiz test, iyi niyetle yapılsa ve açık bildirilse bile **TCK 243** (bilişim sistemine girme) ve **TCK 244** (sistemi engelleme, verileri bozma) kapsamına girebilir. Bir programın "güvenli liman" ifadesi yalnızca kendi kapsamı için geçerlidir.
-5. **Platformlarda profil oluşturun:** Kamuya açık programlarla başlayıp itibar kazandıkça özel programlara davet alırsınız.
-6. **Not tutun:** Hangi hedefte neyi denediğinizi, hangi isteği gönderdiğinizi kaydedin. Hem raporu yazarken hem de aylar sonra benzer bir sistemle karşılaştığınızda en değerli kaynağınız bu notlar olur.
+Buradaki açık **stored XSS** türündeydi. Yani yazdığımız kod sunucuda saklanıyor, o içeriği açan herkesin tarayıcısında çalışıyordu. Bunun üzerinden hesaplara erişilebildiğini gösterdik ve süreci [videoya aldık](https://www.youtube.com/watch?v=ikSVujJ8fp0).
 
-## İşletmeler için bir öneri: security.txt
+Bu bulgudan aklımızda kalan, açığın kendisinden çok anlatımı oldu. Bir güvenlik ekibi günde onlarca rapor okur. Tekrarlayamadığı raporu kapatır. Kısa yazmak, adımları numaralamak ve videoyla göstermek, açığı bulmak kadar iş.
 
-Her işletmenin bug bounty programı açmasına gerek yok. Ama bir araştırmacı sitenizde açık bulduğunda size nasıl ulaşacağını bilmeli. Bunun standart yolu, sitenizin `/.well-known/security.txt` adresine konan kısa bir dosyadır (RFC 9116). İçinde güvenlik bildirimleri için bir iletişim adresi ve dosyanın geçerlilik tarihi yer alır. Bizim dosyamız [yuda.dev/.well-known/security.txt](https://yuda.dev/.well-known/security.txt) adresinde.
+## Başlamak isteyene
 
-Sistemlerinizin düzenli olarak saldırgan gözüyle test edilmesi ise bu dosyadan daha önemli. Web sitesi, yönetim paneli ve API'leriniz için [siber güvenlik ve sızma testi](/hizmetler/siber-guvenlik) sayfamızda nasıl çalıştığımızı anlattık.
+Araçlardan başlamayın. Önce HTTP'nin, çerezlerin ve oturumun nasıl çalıştığını öğrenin; tarayıcının geliştirici penceresi ilk aylarda yeterli. Ardından OWASP Top 10 listesindeki açıkları bilerek açık bırakılmış eğitim uygulamalarında deneyin.
+
+Gerçek bir sitede izinsiz deneme yapmayın. "Zarar vermedim, haber verdim" demek sizi kurtarmayabilir: Türk Ceza Kanunu'nun 243. maddesi sisteme izinsiz girmeyi, 244. maddesi sistemi bozmayı ve engellemeyi suç sayıyor.
+
+Bir de not tutun. Hangi adrese neyi gönderdiğinizi yazın. Altı ay sonra benzer bir sistemle karşılaştığınızda en çok o deftere bakacaksınız.
+
+## Şirketler için: önce bir adres bırakın
+
+Bug bounty programı açmak çoğu işletme için erken bir adım. Ama biri sitenizde açık bulursa size nasıl ulaşacak? Bunun standart yolu `/.well-known/security.txt` adresine konan küçük bir metin dosyası. Bizimki [burada](https://yuda.dev/.well-known/security.txt); üç satırlık bir şey, on dakikada hazırlanıyor.
+
+Açıkları başkasının bulmasını beklemek istemiyorsanız sıradaki adım [sızma testi](/hizmetler/siber-guvenlik/). Orada da aynı gözle bakıyoruz, yalnız bu kez sizin izninizle ve sizin takviminizle.

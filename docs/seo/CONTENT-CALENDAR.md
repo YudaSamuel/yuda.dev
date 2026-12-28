@@ -8,6 +8,8 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 - **Deneyim notu şart:** Her yazıya senden gelecek en az bir gerçek örnek, soru ya da görsel eklenir. Yazı PR'ında "Deneyim notu" başlığıyla istenir.
 - **Kelime hacmi henüz doğrulanmadı:** Hacim verisi yok. Öncelik, arama niyeti ve rakip boşluğuna göre verildi. Search Console 4 hafta veri toplayınca takvim güncellenir.
 
+- **Kalıp yok:** "Bu yazıda ... anlatıyoruz" girişi, her yazıda SSS bölümü ve "**Etiket:** açıklama" listeleri kullanılmaz. Metin uzatmak için bölüm eklenmez.
+
 **Niyet kısaltmaları:** B = bilgi, K = karşılaştırma/karar, T = ticari (teklif yakın)
 
 ## Mevcut yazılar (çakışma kontrolü için)
@@ -26,6 +28,8 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 | Web Tasarımcı Siteyi Yarım Bıraktı (16 Aralık) | web tasarımcı siteyi yarım bıraktı | web-tasarim |
 | Web Sitesinin Kaynak Kodu Kime Ait? (18 Aralık) | web sitesinin kaynak kodu kime ait | yazilim-gelistirme |
 | Villa Kiralama Sitesi Yaptırmak (21 Aralık) | villa kiralama sitesi yaptırmak | web-tasarim |
+| Web Sitesi Fiyatları 2027 (30 Aralık) | web sitesi fiyatları 2027 | web-tasarim |
+| Sitem Google'da Çıkmıyor (4 Ocak) | sitem google'da çıkmıyor | web-tasarim |
 
 ## Takvim
 
@@ -37,9 +41,9 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 | 4 | 2026-12-23 Çar | Sızma Testi Nedir, Hangi İşletmeye Gerekir? | sızma testi nedir | K | siber-guvenlik | işletmeler |
 | 5 | 2026-12-02 Çar | Yerel SEO Nedir? Antalya'daki İşletmeler İçin Başlangıç | yerel seo nedir | B | web-tasarim | işletmeler |
 | 6 | 2026-12-04 Cum | Özel Yazılım Fiyatlarını Ne Belirler? | özel yazılım fiyatları | K | yazilim-gelistirme | işletmeler |
-| 7 | 2026-12-07 Pzt | Restoranlar İçin QR Menü: Neye Dikkat Etmeli? | qr menü | T | web-tasarim | işletmeler |
+| 7 | 2027-01-06 Çar | QR Menü Zorunlu mu? Restoranlar İçin Kurallar | qr menü zorunlu mu | T | web-tasarim | işletmeler |
 | 8 | 2026-12-09 Çar | Pazaryeri mi, Kendi E-Ticaret Siteniz mi? | pazaryeri mi kendi sitesi mi | K | e-ticaret | işletmeler |
-| 9 | 2026-12-11 Cum | XSS Açığı Nedir? Stored XSS'e Gerçek Bir Örnek | xss nedir | B | siber-guvenlik | geliştiriciler |
+| 9 | 2027-01-01 Cum | XSS Nedir? chess.com Açığımız Üzerinden Anlatım | xss nedir | B | siber-guvenlik | geliştiriciler |
 | 10 | 2026-12-14 Pzt | Google Yorumları Kurallara Uygun Nasıl Artırılır? | google yorum artırma | B | web-tasarim | işletmeler |
 | 11 | 2026-12-16 Çar | Excel'den Yönetim Paneline: Ne Zaman Yazılıma Geçmeli? | excel yerine yazılım | K | yazilim-gelistirme | işletmeler |
 | 12 | 2026-12-18 Cum | Çok Dilli Web Sitesi: Turistik İşletmeler İçin Rehber | çok dilli web sitesi | T | web-tasarim | işletmeler |

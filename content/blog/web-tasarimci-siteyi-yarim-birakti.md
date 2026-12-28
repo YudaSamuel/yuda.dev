@@ -2,6 +2,7 @@
 title: "Web Tasarımcı Siteyi Yarım Bıraktı: Ne Yapmalı?"
 description: "Web tasarımcınız siteyi yarım bıraktıysa ya da ulaşılamıyorsa: alan adı ve hosting'i kurtarma, kanıt toplama ve işi devretme adımları."
 date: "2026-12-16"
+updated: "2026-12-28"
 keyword: "web tasarımcı siteyi yarım bıraktı"
 category: "isletmeler-icin"
 tags: ["web tasarım", "web sitesi", "işletme"]
@@ -13,7 +14,7 @@ relatedServices: ["web-tasarim", "yazilim-gelistirme"]
 
 **Web tasarımcınız siteyi yarım bıraktıysa önce alan adınızı ve hosting hesabınızı güvenceye alın, sonra elinizdeki her şeyi yedekleyin, en son tartışmayı başlatın.** Sıralama önemlidir. Erişimleri almadan ilişkiyi bitirirseniz sitenize ve e-postalarınıza ulaşamayabilirsiniz.
 
-Aşağıda adımları yapmanız gereken sırayla bulacaksınız. Yazı genel bilgi verir, hukuki danışmanlık değildir.
+Kızgınken ilk yapılan şey genellikle sert bir mesaj atmaktır. Bir gün bekletin. O mesajı erişimler elinize geçtikten sonra atmak çok daha rahat.
 
 ## 1. Önce yazılı olarak ulaşmayı deneyin
 
@@ -21,15 +22,13 @@ Telefon yerine e-posta veya yazılı mesaj kullanın. Kısa ve sakin bir mesaj y
 
 > Merhaba, sitemizin teslim tarihi geçti. Kalan işlerin listesini ve yeni teslim tarihini [tarih] gününe kadar yazılı olarak paylaşır mısınız? Ayrıca alan adı, hosting ve yönetim paneli bilgilerini de bu tarihe kadar iletmenizi rica ederiz.
 
-Bu mesajın iki faydası var. Gecikmenin nedeni basitse iş çözülür. Çözülmezse elinizde tarihli bir kayıt olur.
+Bazen gerçekten hastalık ya da yoğunluk vardır ve iş bu mesajla çözülür. Çözülmezse elinizde tarihli bir kayıt kalır.
 
 ## 2. Alan adının kimde olduğunu öğrenin
 
 Alan adı, kaybedilmesi en zor telafi edilen parçadır. Yeni bir site yapılabilir, ama yıllardır kartvizitinizde yazan adres geri gelmeyebilir.
 
-- **Faturaya bakın:** Alan adını siz mi ödediniz, ajans mı?
-- **WHOIS sorgusu yapın:** Kayıt firması ve bitiş tarihi burada görünür. Sahip bilgisi gizlenmiş olabilir.
-- **Kayıt firmasına yazın:** Alan adı sizin adınıza kayıtlıysa, kimliğinizi veya şirket evrakınızı göstererek hesaba erişmek için destek isteyebilirsiniz.
+Eski faturalara bakın, alan adını kim ödemiş? Ardından bir WHOIS sorgusu yapın. Sahibin adı gizli olabilir ama kayıt firması ve bitiş tarihi orada yazar. Kayıt sizin adınızaysa o firmaya kimliğiniz veya şirket evrakınızla başvurup hesabı geri isteyebilirsiniz.
 
 Alan adı tasarımcının adına kayıtlıysa, devrini yazılı olarak isteyin. Başka bir firmaya taşımak için **transfer kodu** (yetki kodu) gerekir. Bu kodu alan adını yöneten kişi ya da kayıt firması verir.
 
@@ -61,9 +60,9 @@ Tasarımcının erişimini ancak kendi erişiminiz çalıştıktan sonra kaldır
 
 ## 6. Anlaşma olmuyorsa haklarınız
 
-Sonuç sipariş edilen web sitesi işleri çoğu zaman **eser sözleşmesi** olarak değerlendirilir. Türk Borçlar Kanunu, işi yarıda bırakan yükleniciye karşı iş sahibine belirli haklar tanır. Hangi yolun uygun olduğu sözleşmenize ve işin ne kadarının bittiğine göre değişir.
+Sonuç sipariş edilen web sitesi işleri çoğu zaman **eser sözleşmesi** olarak değerlendirilir. Türk Borçlar Kanunu, işi yarıda bırakan yükleniciye karşı iş sahibine belirli haklar tanır. Hangi yolun uygun olduğunu sözleşmenizi okuyan bir avukat söyleyebilir; bu yazı onun yerine geçmez.
 
-Avukata giderken şunları hazır bulundurun:
+Giderken yanınıza şunları alın:
 
 - Sözleşme veya teklif; yoksa yazışmalar.
 - Ödeme dekontları ve faturalar.
@@ -74,10 +73,9 @@ Küçük tutarlarda dava açmanın zamanı ve masrafı, kalan işi başkasına y
 
 ## 7. Yarım site kurtarılır mı, baştan mı yapılır?
 
-İşi devralacak kişi önce mevcut siteyi incelemeli. Genel olarak:
+İşi devralacak kişi fiyat vermeden önce mevcut siteyi incelemek isteyecektir. İstemiyorsa bu bir uyarı işareti.
 
-- **Devam edilebilir:** Dosyalar ve veritabanı elinizde, yaygın bir altyapı kullanılmış, kod okunabilir durumda.
-- **Baştan yapmak daha ucuz olabilir:** Dosyalara erişim yok, lisanssız tema veya eklenti kullanılmış, altyapı yıllardır güncellenmemiş.
+Dosyalar ve veritabanı elinizdeyse, site WordPress gibi yaygın bir altyapıdaysa çoğunlukla kaldığı yerden devam edilir. Dosyalara erişim yoksa, korsan tema kullanılmışsa ya da altyapıya yıllardır dokunulmamışsa baştan yapmak genellikle daha ucuza gelir. Bunu duymak hoş değil, ama çürük temeli onarmaya çalışmak iki kez para ödetir.
 
 Baştan yapılsa bile metinler, fotoğraflar ve tasarım kararları boşa gitmez. Site daha önce yayındaysa eski sayfa adreslerini de saklayın. Yeni siteye yönlendirme yapılmazsa Google'daki yerinizi kaybedebilirsiniz.
 
@@ -91,18 +89,12 @@ Baştan yapılsa bile metinler, fotoğraflar ve tasarım kararları boşa gitmez
 
 Ajans seçerken sorabileceğiniz diğer sorular için [web sitesi yaptırma rehberimize](/blog/web-sitesi-yaptirmak/) bakabilirsiniz.
 
-## Sık sorulan sorular
-
-### Tasarımcı parolaları vermiyor, ne yapabilirim?
+## Tasarımcı parolaları vermiyorsa
 
 Hesaplar sizin adınıza açıldıysa kayıt ve hosting firmalarına doğrudan başvurun. Hesaplar tasarımcının adınaysa yazılı talepte bulunun, yanıt gelmezse bir avukata danışın.
 
-### Siteme kendim girmeye çalışabilir miyim?
+## Kendi sitenize girmeye çalışmak
 
 Kendi hesabınıza normal yollarla, örneğin parola sıfırlama ile girebilirsiniz. Başkasının hesabına izinsiz girmeye çalışmayın; haklı olsanız bile sizi hukuken zor duruma sokar.
-
-### Yarım kalan siteyi başka bir ekip tamamlar mı?
-
-Evet, çoğu durumda. Dosyalara erişiminiz varsa önce kısa bir inceleme istenir, sonra tamamlama veya baştan yapma seçenekleri için teklif verilir.
 
 Yarım kalan bir siteniz varsa [web tasarım hizmetimiz](/hizmetler/web-tasarim/) kapsamında inceleyip tamamlamanın mı yoksa yeniden yapmanın mı mantıklı olduğunu söyleyebiliriz. [Bize yazarken](/iletisim/) site adresini ve elinizdeki erişimleri belirtmeniz yeterli.

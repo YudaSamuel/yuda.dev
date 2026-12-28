@@ -2,6 +2,7 @@
 title: "Telegram Bot Yaptırmak: Fiyat, Süre ve Süreç Rehberi"
 description: "Telegram bot yaptırmak isteyenler için rehber: botlar neler yapabilir, fiyatı ne belirler, süreç nasıl işler ve geliştiriciye neler sorulmalı."
 date: "2026-12-07"
+updated: "2026-12-28"
 keyword: "telegram bot yaptırmak"
 category: "isletmeler-icin"
 tags: ["telegram", "bot", "otomasyon"]
@@ -11,87 +12,62 @@ author: "Yuda"
 relatedServices: ["yazilim-gelistirme"]
 ---
 
-**Telegram bot yaptırmak**, işletmenizin Telegram üzerinden otomatik çalışan bir asistana sahip olması demektir: sipariş almak, randevu vermek, müşteriye bildirim göndermek, sık sorulan soruları yanıtlamak veya bir grubu yönetmek gibi işleri 7/24, insan müdahalesi olmadan yapar. Bot, Telegram'ın ücretsiz **Bot API**'si üzerinden çalışır; size özel olan kısım, botun arkasındaki yazılım ve iş kurallarıdır.
+Telegram bot yaptırmak isteyenlerin ilk sorusu hep aynı: ne kadar tutar? Dürüst cevap, botun arkasında ne olduğuna bağlı. Sabit üç soruya cevap veren bir bot birkaç günlük iştir. Sipariş alan, stok düşen, ödeme kabul eden bir bot ise sohbet penceresine sığdırılmış küçük bir yazılım projesidir.
 
-Bu yazıda bir Telegram botunun neler yapabileceğini, fiyatı neyin belirlediğini, geliştirme sürecinin adımlarını ve bir geliştiriciyle anlaşmadan önce sormanız gereken soruları anlatıyoruz.
+Telegram'ın kendisi sizden para almaz. Botların kullandığı Bot API ücretsizdir. Ödediğiniz şey yazılım, sunucu ve bakımdır.
 
-## Telegram botu neler yapabilir?
+## Botlar gerçekte ne işe yarıyor?
 
-Telegram botları, sohbet penceresinde çalışan küçük uygulamalardır. İşletmeler için en yaygın kullanım alanları şunlardır:
+En çok işe yarayanlar genellikle en sade olanlar. Yeni sipariş geldiğinde ekibin grubuna mesaj atan, sunucu durduğunda haber veren ya da her akşam günlük ciroyu yazan bir bot, müşterinin hiç görmediği ama her gün kullanılan bir araçtır.
 
-- **Sipariş ve rezervasyon:** Müşteri menüden ürün seçer, tarih ve saat belirler, bot siparişi sisteminize kaydeder.
-- **Bildirim ve hatırlatma:** Kargo durumu, randevu hatırlatması, stok uyarısı veya yeni sipariş bildirimi.
-- **Müşteri desteği:** Sık sorulan soruları cevaplar, çözemediği durumda konuşmayı bir çalışana aktarır.
-- **Grup ve kanal yönetimi:** Yeni üyeleri karşılar, spam mesajları siler, kurallara uymayanları uyarır.
-- **İç operasyon:** Ekibinize günlük satış raporu, sunucu uyarısı veya form başvurusu gönderir.
-- **Ödeme:** Telegram, dijital ürün ve hizmetlerin satışında **Telegram Stars** ile ödemeyi destekler. Fiziksel ürünler için ise desteklenen ödeme sağlayıcılarıyla çalışılır.
-- **Entegrasyon:** Web sitenize, e-ticaret altyapınıza, CRM'inize veya Google E-Tablolar'a bağlanır.
+Müşteriye dönük tarafta randevu, sipariş ve destek botları var. Müşteri menüden seçim yapar, tarih belirler, bot kaydı sisteminize işler. Cevaplayamadığı soruda konuşmayı bir çalışana devretmesi gerekir; devretmeyen botlar insanı çileden çıkarır.
 
-Botlar ayrıca **Mini App** denen, Telegram içinde açılan web arayüzleri de sunabilir. Böylece kullanıcı uygulama indirmeden ürün kataloğunda gezinebilir veya form doldurabilir.
+Gruplar için de ayrı bir tür var: yeni üyeyi karşılayan, spam mesajı silen, kuralı hatırlatan yönetim botları.
 
-## Telegram bot yaptırmanın fiyatını ne belirler?
+Sohbet yetmediğinde Telegram'ın **Mini App** özelliği devreye giriyor. Bu, Telegram'dan çıkmadan açılan bir web sayfası. Ürün kataloğu veya uzun bir form için düğmelerle dolu bir sohbetten çok daha rahat.
 
-Bir Telegram botunun fiyatı tek bir rakam değildir; aşağıdaki kalemlere göre değişir:
+## Telegram bot fiyatı neye göre değişir?
 
-| Etken | Basit bot | Kapsamlı bot |
+| | Basit bot | Kapsamlı bot |
 |---|---|---|
-| Akış | Birkaç sabit komut ve cevap | Çok adımlı menüler, form, kullanıcı oturumu |
-| Veri | Veritabanı yok | Kullanıcı, sipariş, stok kayıtları |
-| Yönetim | Yok | Yönetim paneli, raporlar |
-| Entegrasyon | Yok | Web sitesi, ödeme, CRM, harici API |
-| Ödeme | Yok | Telegram Stars veya ödeme sağlayıcısı |
-| Dil | Tek dil | Çok dilli |
-| Bakım | Kurulup bırakılır | Sunucu, güncelleme ve destek |
+| Akış | Birkaç komut, hazır cevap | Çok adımlı menü, form |
+| Kayıt | Yok | Kullanıcı, sipariş, stok |
+| Yönetim | Yok | Panel ve raporlar |
+| Bağlantı | Yok | Site, CRM, ödeme |
 
-Referans olması için: uluslararası serbest çalışan platformlarındaki ilanlarda basit botlar genellikle **100–200 dolar**, yönetim paneli ve ödeme içeren botlar ise **300–500 dolardan başlayan** fiyatlarla listeleniyor (örnek: [Contra'daki Telegram bot ilanları](https://contra.com/s/PbMlFL7X-telegram-bot)). Bu rakamlar bir başlangıç noktasıdır; kapsam büyüdükçe fiyat da artar. En doğru fiyat, botun ne yapacağı yazılı olarak netleştikten sonra verilir.
+Yurt dışındaki serbest çalışan sitelerinde basit botlar 100–200 dolar, panel ve ödeme içerenler 300–500 dolardan başlayan ilanlarla sunuluyor ([Contra'daki bir örnek](https://contra.com/s/PbMlFL7X-telegram-bot)). Bunlar bizim fiyatlarımız değil, piyasaya dair bir fikir. İlanlarda genellikle yazmayan iki kalem var: botun çalışacağı sunucu ve sonraki aylarda çıkacak küçük değişiklikler. Teklif alırken ikisini de ayrıca sorun.
 
-Fiyat karşılaştırırken yalnızca geliştirme ücretine değil, **sunucu maliyetine ve bakıma** da bakın. Bot 7/24 çalışan bir yazılımdır; bir sunucuda barınması ve Telegram güncellemelerine göre zaman zaman düzenlenmesi gerekir.
+## İş nasıl ilerler?
 
-## Telegram bot yaptırma süreci adım adım
+Önce akış yazılır. Kullanıcı "merhaba" dediğinde ne görecek, yanlış tarih yazarsa ne olacak, siparişi yarıda bırakırsa ne olacak? Bunları kâğıt üzerinde değiştirmek beş dakika sürer, kod yazıldıktan sonra değiştirmek günler alabilir.
 
-1. **Keşif görüşmesi:** Botun hangi işi çözeceği, kimlerin kullanacağı ve hangi sistemlere bağlanacağı konuşulur.
-2. **Akış tasarımı:** Kullanıcının göreceği her mesaj, buton ve menü bir akış şeması olarak çıkarılır. Bu aşamada onay vermek, sonradan yapılacak değişikliklerden çok daha ucuzdur.
-3. **Bot hesabının oluşturulması:** Bot, Telegram'ın resmi aracı **@BotFather** üzerinden oluşturulur. BotFather, botu yönetmek için gizli bir **token** verir. Bu hesabın ve token'ın sizin adınıza açılması önemlidir.
-4. **Geliştirme:** Bot yazılımı geliştirilir; mesajlar Telegram'dan ya **webhook** (Telegram'ın sunucunuza bildirim göndermesi) ya da düzenli sorgulama ile alınır. İşletmeler için webhook daha hızlı ve verimlidir.
-5. **Test:** Gerçek senaryolarla denenir: hatalı giriş, yarım kalan sipariş, aynı anda çok kullanıcı.
-6. **Yayın ve izleme:** Bot sunucuya kurulur, hata kayıtları ve kullanım istatistikleri izlenir.
+Sonra bot hesabı açılır. Telegram bunun için **@BotFather** adlı resmi botu kullanıyor. BotFather size bir **token** verir. Bu token botun anahtarıdır; eline geçiren herkes bot adına mesaj atabilir. O yüzden hesabı geliştirici değil siz açın.
 
-Basit bir bildirim botu birkaç günde, yönetim paneli ve entegrasyon içeren bir bot ise birkaç haftada tamamlanabilir. Süreyi en çok, entegrasyon yapılacak sistemlerin hazır olup olmaması belirler.
+Geliştirme aşamasında bir teknik karar var: Telegram yeni mesajları sunucunuza kendisi mi bildirecek (webhook), yoksa bot düzenli aralıklarla mı soracak? İkisi de çalışır. İşletme botlarında genellikle webhook tercih edilir, çünkü boş yere sorgu göndermez.
 
-## Geliştiriciye sormanız gereken 7 soru
+Son adım, botu bozmaya çalışmaktır. Hatalı giriş yapın, iki telefondan aynı anda sipariş verin, ödeme sırasında interneti kapatın. Müşterileriniz bunların hepsini yapacak.
 
-- **Bot hesabı ve token kimde olacak?** BotFather hesabı sizin Telegram hesabınızda olmalı; geliştirici ayrılsa bile bot sizde kalır.
-- **Kaynak kodu teslim ediliyor mu?** Sözleşmede kaynak kodunun size ait olacağı yazmalı.
-- **Bot nerede çalışacak, sunucu kimin adına?** Sunucu sizin hesabınızda değilse taşıma planı olmalı.
-- **Kişisel veriler nasıl saklanıyor?** Telefon numarası, ad veya sipariş bilgisi tutuluyorsa KVKK'ya uygun saklama ve aydınlatma metni gerekir.
-- **Token ve şifreler nasıl korunuyor?** Token koda gömülmemeli, ortam değişkeni gibi güvenli bir yerde tutulmalı.
-- **Hata olursa haberim olacak mı?** Bot durduğunda size veya geliştiriciye otomatik uyarı gitmeli.
-- **Bakım ve destek ücreti ne?** Telegram API güncellemeleri ve küçük değişiklikler için bir destek planı olmalı.
+## Anlaşmadan önce sorulacaklar
 
-## Hangi botları yapmamak gerekir?
+- BotFather hesabı ve token kimin üzerinde olacak?
+- Kaynak kodu teslim ediyor musunuz?
+- Bot hangi sunucuda çalışacak, faturası kime gelecek?
+- Bot durursa bunu kim, nasıl öğrenecek?
+- Telefon numarası ve isim tutuluyorsa KVKK metni hazır mı?
+- Üç ay sonra bir düğme eklemek istersem ne ödeyeceğim?
 
-Telegram, toplu ve istenmeyen mesaj gönderen botlara sınırlar koyar ve bu tür hesapları kapatabilir. Kullanıcının izni olmadan reklam mesajı atan, başkalarının içeriğini izinsiz paylaşan veya kişisel veri toplayan botlar hem hesabınızı hem markanızı riske atar. İyi bir bot, kullanıcının kendi isteğiyle başlattığı ve gerçekten işine yarayan bir hizmet sunar.
+İlk soruya "bizim üzerimizde" cevabı alırsanız orada durun. Geliştiriciyle yollarınız ayrıldığında bot da onunla gider.
 
 ## Telegram mı, WhatsApp mı?
 
-Türkiye'de müşterilerin çoğu WhatsApp kullanıyor; bu yüzden müşteriye dönük iletişimde WhatsApp Business daha geniş kitleye ulaşır. Telegram'ın avantajı ise **Bot API'nin ücretsiz ve esnek** olmasıdır: mesaj başına ücret yoktur, menüler, butonlar ve Mini App'ler daha kolay kurulur. Bu yüzden Telegram botları özellikle iç operasyon, topluluk ve grup yönetimi, bildirim sistemleri ve teknolojiye yakın müşteri kitleleri için iyi bir seçimdir.
+Müşterileriniz WhatsApp'taysa Telegram botu onları taşımaz. Türkiye'de geniş kitleye ulaşmak için çoğu işletmenin ilk durağı WhatsApp Business olmalı.
 
-## Sık sorulan sorular
+Telegram ise kural ve ücret bakımından daha serbesttir: mesaj başına ödeme yoktur, menü ve düğme kurmak kolaydır. Ekip içi bildirimler, topluluk grupları ve dijital ürün satışı için bu yüzden daha uygun. İkisini birlikte kullanan da çok: müşteriyle WhatsApp'ta konuşup siparişi ekibe Telegram'dan düşürmek gibi.
 
-### Telegram bot yapmak ücretli mi?
+Bir de yapılmaması gerekenler var. İzinsiz toplu mesaj atan botları Telegram kapatır. Üstelik bot, kendisine ilk mesajı atmamış birine yazamaz. "Binlerce kişiye mesaj atan bot" vaadi duyarsanız, satılan şey kapanacak bir hesaptır.
 
-Telegram'ın Bot API'si ücretsizdir. Ödediğiniz ücret, botun yazılımı, sunucusu ve bakımı içindir.
+## Ödeme alınabiliyor mu?
 
-### Bot kendi başına mı çalışır?
+Evet. Dijital ürün ve hizmetlerde Telegram kendi birimi olan **Telegram Stars** ile ödeme alınmasını istiyor; ayrıntılar [resmi belgede](https://core.telegram.org/bots/payments-stars). Fiziksel ürünlerde desteklenen ödeme sağlayıcılarına bağlanılıyor. Script veya lisans satacaksanız bot, satış sonrası anahtarı da otomatik gönderebilir. Bunun mantığını [yazılım lisans sistemi](/blog/lisans-sistemi-nedir/) yazısında bulabilirsiniz.
 
-Evet, bir kez kurulduktan sonra sunucuda 7/24 çalışır. Sunucu kapanırsa bot da cevap veremez; bu yüzden izleme önemlidir.
-
-### Telegram botu ile ödeme alınabilir mi?
-
-Dijital ürün ve hizmetlerde Telegram Stars ile ödeme alınabilir; ayrıntılar Telegram'ın [Bot Payments API belgesinde](https://core.telegram.org/bots/payments-stars) anlatılıyor. Fiziksel ürünlerde ise desteklenen ödeme sağlayıcıları kullanılır.
-
-### Mevcut web sitem botla konuşabilir mi?
-
-Evet. Siteniz veya paneliniz bir API sunuyorsa bot ona bağlanabilir; yoksa küçük bir ara katman yazılır.
-
-İşletmenize özel bir Telegram botu, yönetim paneli veya entegrasyon düşünüyorsanız [özel yazılım geliştirme hizmetimizde](/hizmetler/yazilim-gelistirme/) nasıl çalıştığımızı anlattık. Bot üzerinden script veya dijital ürün satıyorsanız [yazılım lisans sistemi](/blog/lisans-sistemi-nedir/) yazımız da işinize yarayabilir.
+Aklınızdaki botu iki üç cümleyle anlatmanız fiyat konuşmak için yeterli. Bu işleri [özel yazılım geliştirme](/hizmetler/yazilim-gelistirme/) kapsamında yapıyoruz.

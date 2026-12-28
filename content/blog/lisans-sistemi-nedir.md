@@ -2,7 +2,7 @@
 title: "Yazılım Lisans Sistemi Nedir, Neden Gerekir?"
 description: "Sattığınız script ve temaların izinsiz dağıtılmasını nasıl önlersiniz? Lisans sistemlerinin çalışma mantığı, sık yapılan hatalar ve dikkat edilecekler."
 date: "2026-11-20"
-updated: "2026-12-14"
+updated: "2026-12-28"
 keyword: "yazılım lisans sistemi"
 category: "gelistiriciler-icin"
 tags: ["lisans", "script", "güvenlik"]
@@ -13,67 +13,53 @@ relatedProducts: ["lisans-sistemi"]
 relatedServices: ["yazilim-gelistirme"]
 ---
 
-Bir script, tema ya da eklenti satıyorsanız, büyük ihtimalle şu durumla karşılaşmışsınızdır: Ürününüzü bir kişi satın alıyor, birkaç hafta sonra aynı ürün forumlarda ücretsiz dağıtılıyor ya da başka bir isimle satılıyor. Lisans sistemleri tam olarak bu sorunu azaltmak için var.
+Bir script yazdınız, sattınız, iki hafta sonra aynı dosya bir forumda bedava dağıtılıyor. Script, tema ya da eklenti satan hemen herkes bunu bir kez yaşar. Lisans sistemi bu sorunu yok etmez, ama kopyalamayı zahmetli hale getirir ve kimin neyi kullandığını görmenizi sağlar.
+
+Yazılım satan değil kullanan taraftaysanız ve "programım lisanslı mı" diye merak ediyorsanız doğru yazı [lisanslı yazılım nedir](/blog/lisansli-yazilim-nedir/).
 
 ## Lisans sistemi nedir?
 
-Lisans sistemi, yazılımınızın yalnızca hak sahibi kişiler tarafından kullanılmasını sağlayan bir doğrulama mekanizmasıdır. Temel mantık basittir:
-
-1. Müşteri ürünü satın aldığında ona özel bir **lisans anahtarı** üretilir.
-2. Yazılım kurulduğunda veya belirli aralıklarla, bu anahtarı sizin **lisans sunucunuza** gönderir.
-3. Sunucu anahtarın geçerli olup olmadığını, hangi alan adı veya sunucu için verildiğini kontrol eder.
-4. Doğrulama başarısızsa yazılım çalışmaz ya da sınırlı modda çalışır.
-
-Bu yazı yazılım **satanlar** içindir. Kullandığınız programın lisanslı olup olmadığını merak ediyorsanız [lisanslı yazılım nedir](/blog/lisansli-yazilim-nedir/) yazımıza bakın.
+Yazılımın yalnızca parasını ödeyen kişide çalışmasını sağlayan doğrulama düzeneğidir. Müşteri satın aldığında ona özel bir **lisans anahtarı** üretilir. Yazılım kurulurken ve sonra ara sıra bu anahtarı sizin sunucunuza sorar: geçerli mi, hangi alan adı için verilmiş? Cevap olumsuzsa program çalışmaz ya da sınırlı çalışır.
 
 ## Neden gerekir?
 
-- **Gelir kaybını azaltır:** İzinsiz kopyalar, potansiyel müşterilerinizin ürünü ücretsiz bulmasına yol açar.
-- **Kimin neyi kullandığını görürsünüz:** Hangi lisansın hangi alan adında aktif olduğunu bilmek, destek taleplerini yönetmeyi kolaylaştırır.
-- **Güncellemeleri kontrol edersiniz:** Güncellemeleri yalnızca geçerli lisans sahiplerine sunabilirsiniz.
-- **İş modelinizi esnetir:** Tek seferlik, yıllık ya da alan adı başına lisans gibi farklı modelleri uygulayabilirsiniz.
+Akla ilk gelen gelir kaybı. Bir süre kullananlar başka bir faydayı daha çok seviyor: destek. "Çalışmıyor" diye yazan birinin gerçekten müşteriniz olup olmadığını, hangi sürümü hangi sitede kullandığını saniyeler içinde görürsünüz. Güncellemeleri yalnızca lisansı geçerli olanlara açabilirsiniz. Yıllık ödeme ya da alan adı başına ücret gibi modeller de ancak böyle mümkün.
 
-## Sık yapılan hatalar
+## Dört klasik hata
 
-**1. Kontrolü tek bir yere koymak.** Lisans kontrolü kodda tek bir fonksiyonda yapılıyorsa, o satırı silmek korumayı devre dışı bırakır. Kontrolleri ürünün akışına dağıtmak işi zorlaştırır.
+**Kontrolü tek yere koymak.** Bütün kontrol tek bir fonksiyondaysa kırmak isteyen kişi o satırı siler, iş biter. Kontrolleri ürünün akışına yayın.
 
-**2. Sunucuya körü körüne güvenmek.** Sunucudan gelen "geçerli" cevabı doğrulamadan kabul etmek, sahte bir lisans sunucusuyla korumanın atlatılmasına yol açar. Cevapların imzalanması bu riski ciddi ölçüde azaltır.
+**Sunucunun cevabına inanmak.** Yazılım "geçerli" yazan her cevabı kabul ediyorsa birisi sahte bir lisans sunucusu kurup hep "geçerli" dedirtir. Cevapları dijital olarak imzalayın; yazılım imzası tutmayan cevabı çöpe atsın.
 
-**3. Lisans sunucusunu ihmal etmek.** Lisans sunucunuz çökerse, ödeme yapmış müşterileriniz de etkilenebilir. Kısa süreli bağlantı sorunlarında yazılımın hemen kilitlenmemesi için makul bir tolerans süresi tanımlanmalıdır.
+**Sunucunun çökebileceğini unutmak.** Bir pazar sabahı lisans sunucunuz durur ve parasını ödemiş bütün müşterilerinizin sitesi kapanır. Korsanın veremeyeceği zararı kendinize verirsiniz. Birkaç günlük tolerans süresi koyun.
 
-**4. Kullanıcıyı cezalandırmak.** Hiçbir lisans sistemi yüzde yüz koruma sağlamaz. Amaç, kopyalamayı zahmetli hale getirirken dürüst müşteriye sorunsuz bir deneyim sunmaktır.
+**Müşteriyi şüpheli gibi davranmak.** Alan adı değiştiren biri lisansını panelden kendisi taşıyabilmeli. Size e-posta atıp iki gün beklemek zorunda kalan müşteri, bir sonraki ürününüzü almaz.
 
-## Hangi lisans modelini seçmelisiniz?
+Baştan kabul etmekte fayda var: yeterince uğraşan biri her lisans sistemini kırar. Hedef onu durdurmak değil, uğraşmaya değmez hale getirmek.
 
-Lisans sistemi yalnızca bir koruma aracı değil, aynı zamanda nasıl para kazanacağınızı belirleyen bir araçtır. En yaygın modeller şunlardır:
+## Hangi lisans modeli?
 
-| Model | Nasıl çalışır? | Kime uygun? |
+| Model | Nasıl işler | Kime uyar |
 |---|---|---|
-| **Tek seferlik, tek alan adı** | Müşteri bir kez öder, ürünü tek bir sitede kullanır. | Tema ve script satanlar; sade ve anlaşılır bir model. |
-| **Tek seferlik, sınırlı güncelleme** | Ödeme kalıcıdır ama güncellemeler 6–12 ay için geçerlidir; sonrası yenileme ister. | Sürekli geliştirilen ürünler. |
-| **Yıllık abonelik** | Lisans her yıl yenilenmezse ürün sınırlı modda çalışır. | Destek ve barındırma maliyeti olan ürünler. |
-| **Geliştirici / ajans lisansı** | Birden fazla alan adında kullanım hakkı verir. | Müşterileri için kurulum yapan ajanslar. |
+| Tek ödeme, tek alan adı | Bir kez ödenir, bir sitede çalışır | Tema ve script satanlar |
+| Tek ödeme, süreli güncelleme | Ürün kalıcı, güncelleme 6–12 ay | Sık geliştirilen ürünler |
+| Yıllık abonelik | Yenilenmezse kısıtlanır | Sürekli destek gerektirenler |
+| Ajans lisansı | Birden çok sitede kullanılır | Müşterisi için kurulum yapanlar |
 
-Hangi modeli seçerseniz seçin, lisans koşullarını satış sayfasında açıkça yazın. Müşterinin "bu lisans neyi kapsıyor?" sorusuna net cevap bulamaması, destek taleplerinin ve iade isteklerinin en sık sebebidir.
+Yeni başlıyorsanız ilk satırdan gidin. Anlatması kolay, iadesi kolay.
 
-## Lisans sistemi kurarken kontrol listesi
+Modeli seçtikten sonra satış sayfasına açıkça yazın: kaç site, ne kadar güncelleme, taşınabilir mi? Bu üç cevap yazılı değilse her biri size e-posta olarak döner.
 
-Kendi sisteminizi yazsanız da hazır bir çözüm kullansanız da şu maddeleri kontrol edin:
+## Kendiniz yazacaksanız
 
-- **Anahtar formatı:** Tahmin edilemeyen, rastgele üretilmiş anahtarlar kullanın; sıra numarası gibi tahmin edilebilir değerlerden kaçının.
-- **Alan adı bağlama:** Lisansı alan adına bağlayın ama müşterinin taşınma veya test ortamı ihtiyacı için alan adı değiştirme imkânı bırakın.
-- **İmzalı cevaplar:** Sunucu cevaplarını dijital olarak imzalayın; yazılım yalnızca imzası doğru cevaplara güvensin.
-- **Tolerans süresi:** Sunucunuza ulaşılamadığında yazılım hemen kilitlenmesin; birkaç günlük bir tolerans tanıyın.
-- **Kayıt ve izleme:** Aynı anahtarın kaç farklı yerde kullanıldığını izleyin; olağandışı kullanımı fark edebilin.
-- **İptal ve iade:** İade edilen bir satışın lisansını panelden tek tıkla iptal edebilin.
-- **Kişisel veri:** Lisans sunucusuna gereğinden fazla veri göndermeyin; alan adı ve sürüm bilgisi çoğu zaman yeterlidir. Toplanan veriyi gizlilik metninizde belirtin.
+- Anahtarlar rastgele üretilsin, sıra numarası olmasın.
+- Alan adına bağlayın, ama test ortamı için pay bırakın.
+- Aynı anahtarın kaç yerde kullanıldığını kaydedin. Kırk farklı alan adından gelen istek size bir şey söylüyor.
+- İade yaptığınızda lisansı tek tıkla iptal edebilin.
+- Sunucunuza alan adı ve sürüm dışında veri göndermeyin. Gönderiyorsanız gizlilik metninize yazın.
 
-## Lisans sistemi dürüst müşteriyi rahatsız eder mi?
+## Yazmalı mı, almalı mı?
 
-Doğru kurulursa etmez. Aktivasyon tek seferlik ve birkaç saniyelik olmalı, hata mesajları ne yapılacağını açıkça söylemeli ("Bu lisans başka bir alan adında aktif, panelden taşıyabilirsiniz" gibi). Müşteriniz lisans ekranıyla değil, ürününüzle uğraşmalı. Destek taleplerinde lisans sorunları sık görülüyorsa, sorun korsanlar değil kullanıcı deneyimidir.
+Anahtar üretip kontrol eden basit bir şey bir akşamda yazılır. Panel, iptal, alan adı taşıma, imzalı cevap ve kayıt eklenince aynı iş haftalara yayılır. Asıl ürününüz lisans sistemi değilse o haftaları ürününüze harcamak çoğu zaman daha kârlı.
 
-## Kendiniz mi yazmalısınız?
-
-Basit bir lisans kontrolü yazmak kolaydır; güvenli ve yönetilebilir bir sistem kurmak ise zaman alır. Anahtar üretimi, alan adı bağlama, lisans iptali, yönetim paneli ve imzalı cevaplar gibi parçaları tek tek geliştirmek yerine hazır bir altyapı kullanmak çoğu zaman daha mantıklıdır.
-
-Ürünlerinizi korumak için hazırladığımız [Lisans Sistemi](/urunler/lisans-sistemi) scriptine göz atabilir, ürününüze özel bir entegrasyon gerekiyorsa [özel yazılım geliştirme](/hizmetler/yazilim-gelistirme) hizmetimiz için bizimle iletişime geçebilirsiniz.
+Bu parçaları hazır isteyenler için [Lisans Sistemi](/urunler/lisans-sistemi/) scriptini satıyoruz. Ürününüz alışılmadık bir yapıdaysa [özel yazılım](/hizmetler/yazilim-gelistirme/) olarak ona göre de uyarlayabiliriz.

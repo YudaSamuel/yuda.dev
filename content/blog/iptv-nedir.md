@@ -2,7 +2,7 @@
 title: "IPTV Nedir, Nasıl Çalışır? Yasal mı? 2026 Rehberi"
 description: "IPTV nedir, nasıl çalışır, OTT ve uydu yayınından farkı ne? Yasal ve lisanssız IPTV ayrımı ve otellerde IPTV sistemleri üzerine sade bir rehber."
 date: "2026-11-28"
-updated: "2026-12-14"
+updated: "2026-12-28"
 keyword: "iptv nedir"
 category: "isletmeler-icin"
 tags: ["iptv", "otel", "yayın teknolojileri"]
@@ -12,152 +12,74 @@ author: "Yuda"
 relatedServices: ["yazilim-gelistirme"]
 ---
 
-**IPTV (Internet Protocol Television, İnternet Protokolü Televizyonu)**, televizyon kanallarının ve video içeriklerinin uydu, anten veya kablo yerine **IP tabanlı bir veri ağı** üzerinden iletilmesidir. Yayın küçük veri paketlerine bölünerek gönderilir ve televizyon, set üstü kutu, akıllı TV uygulaması, telefon ya da bilgisayarda yeniden birleştirilerek izlenir.
+**IPTV, televizyon yayınının uydu, anten veya kablo yerine internet protokolü (IP) kullanan bir ağ üzerinden gönderilmesidir.** Açılımı Internet Protocol Television. Yayın küçük paketlere bölünür, televizyonunuzdaki kutu ya da uygulama bunları yeniden birleştirir.
 
-IPTV bir **teknolojidir**: Türk Telekom'un Tivibu'su gibi lisanslı hizmetler de, otel odalarındaki televizyon sistemleri de bu teknolojiyi kullanır. "IPTV yasal mı?" sorusunun cevabı teknolojiye değil, **yayınlanan içeriğin lisanslı olup olmamasına** bağlıdır.
+Kelime Türkiye'de iki ayrı şey için kullanılıyor. Biri Tivibu gibi lisanslı hizmetlerin ve otel televizyonlarının kullandığı teknoloji. Diğeri sosyal medyada satılan, izinsiz "bütün kanallar" paketleri. Bu yazı birincisini anlatıyor; ikincisinin neden suç olduğunu [ayrı bir yazıda](/blog/iptv-neden-turkiyede-yasak/) ele aldık.
 
-Bilgi Teknolojileri ve İletişim Kurumu (BTK), IPTV'yi internet sitelerinden TV izlemekten ayırır:
+BTK'nın tanımı da bu ayrımı destekliyor:
 
 > "IPTV hizmeti" kavramından; kullanıcıların herhangi bir internet sitesine bağlanıp TV izlemelerinden ziyade, güvenli ve etkin biçimde yönetilen, hizmet kalitesi garantisinin olduğu, kapalı bir şebeke üzerinden sunulan, gelişmiş bir TV hizmeti anlaşılmalıdır.
 > — BTK, [IPTV Hizmetlerine İlişkin Uluslararası Uygulamalar ve Türkiye için Öneriler](https://www.btk.gov.tr/s3/web-btk-site/7708c26c-5161-4919-8b3d-daa31d4ac8fb/2026/05/320fb5c3-06df-41ea-9f2a-e594ad165c4e.pdf), 2013
 
 ## IPTV nasıl çalışır?
 
-Bir IPTV sistemi dört temel parçadan oluşur:
+Uyduda bütün kanallar aynı anda çatınıza iner, alıcınız birini seçer. IPTV'de ise kumandaya bastığınızda ağa "bana şu kanalı gönder" isteği gider ve yalnızca o kanal gelir. Aradaki temel fark bu.
 
-1. **Yayın kaynağı (headend):** Kanallar uydudan, karasal yayından ya da doğrudan yayıncıdan alınır.
-2. **Kodlama ve paketleme:** Görüntü H.264 veya H.265 gibi formatlarda sıkıştırılır ve ağ üzerinden gönderilebilecek paketlere dönüştürülür.
-3. **Dağıtım:** Operatörün kendi kapalı ağında genellikle **multicast** kullanılır; tek bir yayın, aynı kanalı izleyen herkese aynı anda ulaşır. Açık internet üzerinden yapılan yayınlarda ise HLS veya MPEG-DASH gibi **uyarlanabilir akış** protokolleri kullanılır; bağlantı yavaşladığında görüntü kalitesi otomatik düşer, yayın donmaz.
-4. **Ara katman (middleware) ve oynatıcı:** Kanal listesini, elektronik program rehberini (EPG), kullanıcı yetkilerini ve izleme ekranını yöneten yazılımdır.
+Arka planda yayın önce uydudan ya da doğrudan kanaldan alınır. H.264 veya H.265 ile sıkıştırılıp paketlere ayrılır. Operatör kendi ağında genellikle **multicast** kullanır: aynı maçı izleyen bin ev için bin ayrı yayın değil, tek yayın yola çıkar. Açık internette bu yapılamaz, orada HLS veya MPEG-DASH gibi yöntemler devreye girer ve bağlantı zayıflayınca görüntü donmak yerine bulanıklaşır.
 
-Uydu yayınında bütün kanallar aynı anda evinize gelir. IPTV'de ise kumandadan kanal değiştirdiğinizde ağdaki sunucuya "bu yayını gönder" isteği gider ve yalnızca izlediğiniz yayın size ulaşır.
+Kanal listesini, program rehberini ve kimin neyi izleyebileceğini yöneten yazılıma da ara katman (middleware) deniyor. Kullanıcının gördüğü ekran odur.
 
-### IPTV kutusu ne işe yarar?
+## IPTV'nin içinde neler var?
 
-IPTV kutusu (set üstü kutu), internet bağlantısından gelen yayını çözüp televizyona aktaran küçük bir cihazdır. Lisanslı operatörler kutuyu abonelikle birlikte verir; kutunun içinde operatörün kendi uygulaması ve kanal listesi bulunur. Akıllı televizyonlarda aynı işi doğrudan TV'ye kurulan resmi uygulama da yapabilir.
+Canlı kanallar, istediğiniz anda açtığınız film ve diziler, kaçırdığınız programı geri sarma, program rehberi. Bazı kutular canlı yayını antenden, filmleri internetten alır; bunlara hibrit deniyor. Hangi kanalların geleceği tamamen aldığınız pakete bağlı.
 
-## IPTV türleri
+## Uydu, kablo ve OTT ile farkı
 
-- **Canlı TV:** Kanalların gerçek zamanlı yayını.
-- **İsteğe bağlı video (VOD):** Film ve dizilerin istendiği anda izlenmesi.
-- **Zaman kaydırmalı TV (time-shift / catch-up):** Kaçırılan bir programı geriye sararak ya da sonradan izleme.
-- **Hibrit:** Uydu veya karasal yayını IPTV ile birleştiren kutular; canlı yayın antenden, isteğe bağlı içerik internetten gelir.
-
-## IPTV, OTT, uydu ve kablo arasındaki fark
-
-| | IPTV | OTT (İnternet TV) | Uydu | Kablo |
+| | IPTV | OTT (internet TV) | Uydu | Kablo |
 |---|---|---|---|---|
-| İletim | Operatörün yönettiği kapalı IP ağı | Açık internet | Uydu sinyali | Kablo TV şebekesi |
-| Kalite | Operatör garanti eder | İnternet hızına bağlı | Hava koşullarına duyarlı | Operatör garanti eder |
-| Örnek | Tivibu (evde), otel TV sistemleri | Dizi/film ve spor platformlarının uygulamaları | Çanakla izlenen yayınlar | Kablo TV operatörleri |
-| Gereken | Modem + set üstü kutu veya uygulama | Uygulama + internet | Çanak + uydu alıcısı | Kablo bağlantısı |
+| Yol | Operatörün kapalı ağı | Açık internet | Uydu sinyali | Kablo şebekesi |
+| Kalite | Operatör garanti eder | Bağlantınıza bağlı | Hava koşuluna duyarlı | Operatör garanti eder |
+| Örnek | Tivibu (evde), oteller | Dizi ve spor uygulamaları | Çanak | Kablo TV |
+| Gereken | Modem, kutu veya uygulama | Uygulama | Çanak, alıcı | Kablo bağlantısı |
 
-Günlük dilde internet üzerinden yapılan bütün TV yayınlarına "IPTV" deniyor. Teknik ayrım ise BTK'nın tanımındaki gibidir: kalitesi garantili kapalı ağ IPTV, açık internet OTT'dir. Uluslararası tanımlar ve tarihçe için [Wikipedia'daki IPTV maddesine](https://en.wikipedia.org/wiki/Internet_Protocol_television) bakabilirsiniz.
+En çok karışan ikili IPTV ile OTT. Yayın operatörün kendi ağından geliyorsa IPTV, herhangi bir internet bağlantısıyla açtığınız uygulamadan geliyorsa OTT. Günlük konuşmada ikisine de IPTV deniyor. Tarihçesi ve uluslararası tanımlar için [Wikipedia maddesi](https://en.wikipedia.org/wiki/Internet_Protocol_television) iyi bir başlangıç.
 
-## Türkiye'de IPTV'nin kısa tarihi
+## TV+ IPTV mi?
 
-BTK raporuna göre Türkiye'de ilk IPTV hizmeti, Mart 2009'dan itibaren yaklaşık bir buçuk yıl süren deneme yayınının ardından **24 Eylül 2010**'da TTNET tarafından IPTV Platform İşletmeciliği lisansıyla başlatıldı. Hizmetin abone sayısı 2012'nin ilk çeyreğinde 51.485 iken 2013'ün ilk çeyreğinde **175.681**'e ulaştı. Bugün aynı hizmet Tivibu adıyla sunuluyor; IPTV ise otellerden hastanelere kadar kurumsal ağlarda da yaygın olarak kullanılıyor.
+İkisi birden. Turkcell'in TV+ hizmeti evdeki kutuda IPTV, telefon ve televizyon uygulamasında OTT gibi çalışıyor. Lisanslı bir hizmet. Paketler sık değiştiği için güncel bilgiyi [Turkcell'in sayfasından](https://www.turkcell.com.tr/servisler/tvplus) alın.
 
-## IPTV'nin avantajları ve dezavantajları
+## IPTV kutusu (set top box) nedir?
 
-**Avantajları**
+Ağdan gelen yayını çözüp HDMI ile televizyona veren küçük cihaz. Operatör abonelikle birlikte verir. Akıllı televizyonunuzda operatörün resmi uygulaması varsa kutuya ihtiyacınız olmayabilir.
 
-- İsteğe bağlı içerik, geri sarma ve kaçırılan programı sonradan izleme.
-- Tek internet bağlantısıyla birden fazla ekranda izleme.
-- Çanak veya anten kurulumu gerektirmemesi.
-- Etkileşimli özellikler: program rehberi, kayıt, kişisel listeler.
+## Ne kadar internet hızı gerekir?
 
-**Dezavantajları**
+BTK'nın 2013 raporundaki değerler şöyle:
 
-- Yayın kalitesi internet bağlantısına ve ev içi ağa bağlıdır; zayıf Wi-Fi donmaya yol açar.
-- Bağlantı kesildiğinde yayın da kesilir; uydu yayını internetten bağımsızdır.
-- Lisanssız hizmetlerin yaygınlığı, kullanıcılar için dolandırıcılık ve güvenlik riski yaratır.
-
-## IPTV nasıl kullanılır?
-
-1. **Lisanslı bir hizmet seçin:** İnternet servis sağlayıcınızın IPTV paketi ya da yayın platformlarının resmi uygulamaları.
-2. **Cihazı hazırlayın:** Operatörün verdiği kutuyu modeme bağlayın veya resmi uygulamayı akıllı TV'nize, telefonunuza ya da bilgisayarınıza resmi uygulama mağazasından kurun.
-3. **Bağlantıyı kontrol edin:** Mümkünse kutuyu modeme kabloyla bağlayın. Yüksek çözünürlüklü ve 4K yayınlar, standart yayına göre belirgin şekilde daha fazla bant genişliği ister.
-4. **Hesabınızla giriş yapın:** Kanal listesi ve abonelik haklarınız hesabınıza göre açılır.
-
-Lisanslı hizmetlerde "M3U listesi" ya da "kanal kodu" satın almanız istenmez; kanal listesi uygulamanın içinde gelir. Size dışarıdan bir liste veya kod satılıyorsa bu, lisanssız bir hizmete işarettir.
-
-## IPTV yasal mı?
-
-**Teknoloji yasaldır; içerik lisanslı değilse yayını yasa dışıdır.** Türkiye'de IPTV platformları Radyo ve Televizyon Üst Kurulu'ndan (RTÜK) lisans ve izin alarak yayın yapar. RTÜK'ün "IPTV Yayın Lisans ve İzin Yönetmeliği" 17 Temmuz 2010 tarihli Resmi Gazete'de yayımlanmıştır; BTK ise yayının iletildiği şebekeler tarafını düzenler. Yayın hakları da içerik sahiplerinden satın alınır.
-
-Sosyal medyada ve forumlarda "yıllık birkaç yüz liraya bütün kanallar" diye satılan paketlerin büyük çoğunluğu, ücretli kanalları izinsiz yeniden yayınlar. Bu tür yayınları satmak ve dağıtmak, [5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)](https://www.wipo.int/wipolex/en/legislation/details/10675) kapsamında hapis ve adli para cezası gerektiren suçlar arasında değerlendirilir; izleyicinin de hukuki risk taşıyabileceğini belirten hukuk değerlendirmeleri vardır. Ceza miktarları kaynaklarda farklı aktarılıyor ve sonuç somut olaya göre değişir; kesin bilgi için bir avukata danışın.
-
-### Lisanslı mı, değil mi? Hızlı kontrol listesi
-
-- Hizmeti sunan firmanın açık bir **ticari unvanı**, adresi ve **faturası** var mı?
-- Uygulaması **resmi uygulama mağazalarında** mı, yoksa size bir APK dosyası mı gönderiliyor?
-- Fiyat, aynı kanalları sunan resmi platformların **çok altında** mı?
-- Ödeme kredi kartı ve fatura yerine **havale, kripto para veya hediye kartı** ile mi isteniyor?
-- Size bir "M3U listesi" veya "kanal kodu" mu satılıyor?
-
-Bu sorulardan birine bile şüpheli cevap alıyorsanız uzak durun. Lisanssız paketlerde ödeme yapıp hizmet alamama, kısa sürede kapanan yayın ve resmi olmayan uygulamalarla cihaza zararlı yazılım bulaşması sık görülen sorunlardır.
-
-## Otellerde IPTV sistemleri
-
-IPTV'nin en yaygın ve tamamen yasal kullanım alanlarından biri otellerdir. Pek çok otelde odadaki televizyon, otelin kendi ağında çalışan bir IPTV sistemine bağlıdır. Bu sistemler şunları sağlar:
-
-- **Kişiselleştirilmiş karşılama ekranı:** Misafirin adı ve diliyle açılan hoş geldin sayfası.
-- **Otel bilgileri:** Restoran saatleri, menüler, spa ve aktivite programı, transfer bilgisi.
-- **Çok dilli kanal listesi:** Misafirin diline göre sıralanan lisanslı kanallar.
-- **Merkezi yönetim:** Tüm odalardaki ekranlara tek panelden duyuru gönderme ve içerik güncelleme.
-- **Entegrasyon:** Otel yönetim sistemiyle (PMS) bağlantı; örneğin oda servisi siparişi veya hesap özeti.
-
-Bu sistemlerde kanalların lisansı otel tarafından ilgili yayıncı ya da dağıtıcıdan alınır; IPTV yazılımı yayını odalara dağıtır ve yönetir.
-
-## Sık sorulan sorular
-
-### IPTV için ne gerekir?
-
-Yeterli hızda bir internet bağlantısı, IPTV'yi destekleyen bir cihaz (set üstü kutu, akıllı TV uygulaması, telefon veya bilgisayar) ve lisanslı bir abonelik.
-
-### TV+ nedir, IPTV mi?
-
-TV+, Turkcell'in televizyon platformudur ve lisanslı bir hizmettir. Evdeki kutulu kullanımı IPTV, telefon ve akıllı TV uygulaması ise OTT mantığıyla çalışır. Güncel paketler ve cihazlar için [Turkcell'in TV+ sayfasına](https://www.turkcell.com.tr/servisler/tvplus) bakın.
-
-### IPTV paralı mı?
-
-Teknolojinin kendisi için ücret ödenmez; ödediğiniz ücret yayın paketi içindir. Lisanslı hizmetler aylık abonelikle çalışır ve fatura keser. Ücret pakete ve kampanyaya göre değişir.
-
-### IPTV'nin içinde neler var?
-
-Lisanslı bir IPTV paketinde genellikle canlı kanallar, isteğe bağlı film ve diziler, program rehberi ve geri izleme bulunur. Hangi kanalların olduğu satın aldığınız pakete bağlıdır; listeyi operatörün kendi sayfasından kontrol edin.
-
-### Set top box (IPTV cihazı) nedir?
-
-Set top box, Türkçesiyle set üstü kutu, ağdan gelen yayını çözüp HDMI ile televizyona aktaran cihazdır. Akıllı televizyonunuzda operatörün resmi uygulaması varsa ayrı bir kutuya ihtiyaç duymayabilirsiniz.
-
-### IPTV ile OTT aynı şey mi?
-
-Değil. IPTV, kalitesi operatör tarafından yönetilen kapalı bir ağ üzerinden yapılan yayındır; OTT ise açık internet üzerinden uygulamalarla sunulur. Günlük dilde ikisi sık sık karıştırılır.
-
-### IPTV için internet hızı ne olmalı?
-
-Gereken hız, yayının çözünürlüğüne ve sıkıştırma yöntemine bağlıdır. BTK'nın 2013 raporundaki değerler şöyledir:
-
-| Yayın | MPEG-2 ile | MPEG-4 (H.264) ile |
+| Yayın | MPEG-2 | MPEG-4 (H.264) |
 |---|---|---|
-| HD yayın | 16–20 Mbps | 6–8 Mbps |
-| SD yayın | 5 Mbps | 2 Mbps |
+| HD | 16–20 Mbps | 6–8 Mbps |
+| SD | 5 Mbps | 2 Mbps |
 | İsteğe bağlı video | 5 Mbps | 2 Mbps |
 
-Bugün yaygınlaşan H.265 gibi yeni formatlar aynı kaliteyi daha düşük bant genişliğiyle sunabilir; 4K yayınlar ise HD'ye göre belirgin şekilde daha fazlasını ister. Evde birden fazla ekranda aynı anda izleme yapılacaksa ihtiyaç buna göre artar.
+Rapor eski, H.265 bugün aynı görüntüyü daha az veriyle taşıyor. Buna karşılık 4K geldi ve çok daha fazlasını istiyor. Tabloyu bir ekran için düşünün; evde iki televizyon aynı anda açıksa ikiye katlayın.
 
-### IPTV donma sorunu neden olur?
+## Yayın neden donar?
 
-Genellikle internet bağlantısının yayın için yetersiz kalmasından, Wi-Fi sinyalinin zayıflığından ya da sunucu yoğunluğundan. Lisanslı hizmetlerde cihazı modeme kabloyla bağlamak çoğu zaman sorunu çözer.
+Suçlu çoğunlukla internet paketi değil, evin içindeki Wi-Fi. Kutuyu bir kez kabloyla modeme bağlayın. Donma bitiyorsa sebebi buldunuz. Bitmiyorsa akşam saatlerinde mi oluyor diye bakın ve operatörü arayın.
 
-### IPTV izleyenler tespit edilebilir mi?
+## IPTV yasal mı, paralı mı?
 
-Lisanssız bir hizmete ödeme yapmak, hesap açmak ve kişisel bilgi vermek iz bırakır. Hangi durumda kimin tespit edilebileceği teknik ve hukuki koşullara bağlıdır; kesin bir cevap vermek mümkün değildir. Riski tamamen ortadan kaldırmanın yolu lisanslı hizmet kullanmaktır.
+Teknoloji yasal. Türkiye'de bu hizmeti verenler RTÜK'ten lisans alır; ilgili yönetmelik 17 Temmuz 2010'da Resmi Gazete'de yayımlandı. Ağ tarafını BTK düzenler.
 
-### Otel IPTV sistemi kurmak için ne gerekir?
+Para ödediğiniz şey teknoloji değil, yayın. Lisanslı hizmet aylık abonelikle çalışır ve fatura keser. Bir yıllık "her şey dahil" paket birkaç yüz liraya satılıyorsa ortada lisans yoktur. Bu paketler için "izleyen tespit edilir mi" diye soranlar oluyor. Kesin bir cevabı yok, ama ödeme yapmak ve kayıt olmak iz bırakır.
 
-Otel içinde yeterli bant genişliğine sahip bir ağ, odalarda uyumlu televizyonlar veya set üstü kutular, bir yönetim yazılımı ve kanalların yayın lisansları.
+## Türkiye'de ne zaman başladı?
 
-Otelinize özel IPTV, misafir karşılama ekranı veya PMS entegrasyonu düşünüyorsanız [özel yazılım geliştirme](/hizmetler/yazilim-gelistirme) sayfamızda nasıl çalıştığımızı anlattık. Otelinizin dijital tarafını bütün olarak ele almak için [otel web sitesiyle doğrudan rezervasyon](/blog/otel-web-sitesi-dogrudan-rezervasyon) yazımız da işinize yarayabilir.
+BTK raporuna göre yaklaşık bir buçuk yıllık denemenin ardından 24 Eylül 2010'da, TTNET ile. İlk büyüme hızlıydı: 2012'nin ilk çeyreğinde 51.485 olan abone sayısı bir yıl sonra 175.681'e çıktı. O hizmet bugün Tivibu adıyla sürüyor.
+
+## Oteller neden IPTV kullanıyor?
+
+Çünkü tek panelden yüzlerce odaya ulaşabiliyorlar. Misafir kendi dilinde karşılanıyor, restoran saatini televizyondan görüyor, resepsiyon duyuruyu bir kez yazıyor. Diğer kullanım yerleriyle birlikte [IPTV ne işe yarar](/blog/iptv-ne-ise-yarar/) yazısında anlattık.
+
+Bir otel sistemi için gerekenler: yeterli kapasitede bir iç ağ, uyumlu televizyon ya da kutular, yönetim yazılımı ve kanalların lisansı. Yazılım kısmını [özel yazılım geliştirme](/hizmetler/yazilim-gelistirme/) kapsamında yapıyoruz.

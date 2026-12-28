@@ -2,7 +2,7 @@
 title: "IPTV Türkiye'de Neden Yasak, Yasaklandı mı?"
 description: "IPTV Türkiye'de neden yasak sanılıyor? Yasak olan teknoloji değil lisanssız yayın. Hangi kanunlar uygulanıyor, riskler neler, sade bir anlatım."
 date: "2026-12-09"
-updated: "2026-12-14"
+updated: "2026-12-28"
 keyword: "iptv neden türkiyede yasak"
 category: "isletmeler-icin"
 tags: ["iptv", "telif hakkı", "rtük"]
@@ -12,88 +12,61 @@ author: "Yuda"
 relatedServices: ["yazilim-gelistirme"]
 ---
 
-**IPTV Türkiye'de yasak değildir.** Yasak olan, televizyon kanallarının ve maç, film, dizi gibi içeriklerin **hak sahibinin izni olmadan** IPTV üzerinden yeniden yayınlanması ve satılmasıdır. Türk Telekom'un Tivibu'su gibi lisanslı IPTV hizmetleri 2010'dan beri yasal olarak yayın yapıyor; otellerdeki oda televizyonları da çoğunlukla IPTV ile çalışıyor. "IPTV yasak" algısı, sosyal medyada satılan ucuz ve **lisanssız** paketlere yönelik soruşturma ve erişim engeli haberlerinden doğuyor.
+IPTV Türkiye'de yasak değil. Tivibu bir IPTV hizmetidir ve 2010'dan beri yayında. Otel odanızdaki televizyon da büyük ihtimalle IPTV ile çalışıyor.
 
-Bu yazıda neyin yasak olduğunu, hangi kanunların uygulandığını ve lisanssız IPTV'nin neden bu kadar sıkı takip edildiğini anlatıyoruz. Bu yazı genel bilgi amaçlıdır, hukuki danışmanlık değildir.
+Yasak olan, başkasının yayınını izinsiz kopyalayıp satmak. "Yıllık şu kadara bütün kanallar" ilanlarının sattığı şey bu. Haberlerde ikisi de kısaca "IPTV" diye geçtiği için kafalar karışıyor.
 
-## Kısa cevap: Yasak olan IPTV değil, lisanssız yayın
-
-| | Lisanslı IPTV | Lisanssız IPTV |
-|---|---|---|
-| Örnek | Operatörlerin IPTV paketleri, otel TV sistemleri | Sosyal medyada satılan "bütün kanallar" paketleri |
-| Yayın hakkı | Yayıncıdan satın alınmış | Yok, şifreli yayın kopyalanıyor |
-| Düzenleyici | RTÜK lisansı, BTK düzenlemeleri | Yok |
-| Fatura ve muhatap | Var | Genellikle yok |
-| Hukuki durum | Yasal | Telif hakkı ihlali, suç |
-
-IPTV yalnızca bir yayın taşıma yöntemidir; uydu veya kablo gibi. Nasıl ki uydudan korsan yayın yapmak uydu teknolojisini yasak yapmıyorsa, lisanssız IPTV de IPTV'yi yasak yapmaz. Teknolojinin nasıl çalıştığını [IPTV nedir](/blog/iptv-nedir/) yazımızda anlattık.
+Aşağıdakiler genel bilgidir. Başınızda bir dosya varsa bir avukatla konuşun.
 
 ## IPTV yasaklandı mı?
 
-Hayır, IPTV teknolojisi yasaklanmadı. Tivibu gibi lisanslı hizmetler yayında. Haberlerde "IPTV yasaklandı" diye geçen gelişmeler, izinsiz yayın yapan satıcılara yönelik soruşturmalar ve bu yayınların sunulduğu adreslere getirilen erişim engelleridir.
+Hayır. "IPTV yasaklandı" başlığıyla çıkan haberler, izinsiz yayın satanlara yönelik operasyonları ve bu yayınların sunulduğu adreslere getirilen erişim engellerini anlatıyor. Teknolojiyi yasaklayan bir düzenleme yok.
 
-## Lisanssız IPTV neden yasak? 5 temel neden
+| | Lisanslı | Lisanssız |
+|---|---|---|
+| Örnek | Operatör paketleri, otel sistemleri | Sosyal medyada satılan paketler |
+| Yayın hakkı | Satın alınmış | Yok |
+| Fatura | Var | Genellikle yok |
+| Durum | Yasal | Suç |
 
-### 1. Yayın hakları satın alınmış bir maldır
+## Neden bu kadar sıkı takip ediliyor?
 
-Bir televizyon kanalı, yayınladığı film, dizi ve özellikle **spor müsabakalarının** yayın haklarını yüksek bedellerle satın alır. 5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK), radyo-televizyon kuruluşlarını **bağlantılı hak (komşu hak) sahibi** olarak korur. Lisanssız IPTV satıcısı, bu hakları satın almadan şifreli yayını kopyalayıp ücret karşılığında dağıtır. Bu, başkasının malını izinsiz satmakla aynı mantıktadır.
+En başta para var. Bir kanal maç yayını için yüksek bedel öder ve bunu abonelerden çıkarır. Şifreli yayını kopyalayıp onda bir fiyatına satan kişi, o bedelin hiçbirini ödememiştir. 5846 sayılı Fikir ve Sanat Eserleri Kanunu yayın kuruluşlarını bağlantılı hak sahibi olarak korur ve izinsiz yayını suç sayar. Hukuk kaynakları 71. madde için bir yıldan beş yıla kadar hapis veya adli para cezası aktarıyor ([bir değerlendirme](https://www.tahanci.av.tr/kacak-mac-yayini-ve-ip-tv-mac-izleme-sucu-ve-cezasi/), [kanun metni](https://www.wipo.int/wipolex/en/legislation/details/10675)). Şifre kırmaya yarayan araçlar için 72. madde ayrıca devreye giriyor.
 
-### 2. FSEK bu eylemi suç olarak tanımlar
+İkinci neden lisans. Türkiye'de internetten yayın yapmak da izne bağlı. 6112 sayılı Kanun'a 2018'de eklenen 29/A maddesi internet yayınlarını RTÜK denetimine aldı. 1 Ağustos 2019'da yayımlanan [yönetmelik](https://www.lexpera.com.tr/mevzuat/yonetmelikler/radyo-televizyon-ve-istege-bagli-yayinlarin-internet-ortamindan-sunumu-hakkinda-yonetmelik), yayıncıdan yayın lisansı, yayını ileten platformdan da iletim yetkisi istiyor. Paket satan hesaplarda ikisi de yok.
 
-FSEK'in 71. maddesi, eser ve bağlantılı haklara tecavüz eden kişileri cezalandırır. Hukuk kaynaklarında, izinsiz yeniden yayın için **bir yıldan beş yıla kadar hapis veya adli para cezası** öngörüldüğü aktarılır ([örnek değerlendirme](https://www.tahanci.av.tr/kacak-mac-yayini-ve-ip-tv-mac-izleme-sucu-ve-cezasi/)). Şifreli yayınları açmaya yarayan araçları üretmek veya dağıtmak ise kanunun 72. maddesi kapsamında ayrıca suçtur. Kanun metnine [WIPO Lex üzerinden](https://www.wipo.int/wipolex/en/legislation/details/10675) ulaşabilirsiniz.
+Vergi tarafı da var: satışlar kayıt dışı, ödeme havale ya da kripto ile alınıyor.
 
-### 3. Yayın yapmak için RTÜK lisansı gerekir
+## Alıcı neyi riske atıyor?
 
-Türkiye'de televizyon yayını yapmak lisansa bağlıdır. 6112 sayılı Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanun'a 2018'de eklenen **29/A maddesi** ile internet üzerinden yapılan yayınlar da RTÜK denetimine girdi. 1 Ağustos 2019 tarihli Resmi Gazete'de (Sayı: 30849) yayımlanan yönetmeliğe göre yayınlarını internetten sunmak isteyen medya hizmet sağlayıcıların **internet ortamından yayın lisansı**, bu yayınları iletmek isteyen platformların ise **yayın iletim yetkisi** alması gerekir ([yönetmelik metni](https://www.lexpera.com.tr/mevzuat/yonetmelikler/radyo-televizyon-ve-istege-bagli-yayinlarin-internet-ortamindan-sunumu-hakkinda-yonetmelik)). Lisanssız IPTV satıcıları bu lisansların hiçbirine sahip değildir.
+Önce parasını. Ödersiniz, iki hafta sonra yayın kapanır, satıcının hesabı da kapanmıştır. Fatura olmadığı için şikâyet edeceğiniz bir firma yoktur.
 
-### 4. Kayıt dışı ticarettir
+Sonra cihazını. Bu paketler çoğunlukla resmi mağazada bulunmayan bir uygulama dosyasıyla kurulur. Televizyonunuza veya telefonunuza, kimin yazdığını bilmediğiniz bir program yüklemiş olursunuz. O program evdeki ağa bağlıdır; aynı ağda bankacılık yaptığınız telefon da vardır.
 
-Lisanssız paketler genellikle faturasız, havale veya kripto para ile satılır. Satıcının açık bir ticari unvanı, adresi ve muhatabı yoktur. Bu da hem vergi kaybı hem de alıcı açısından hiçbir tüketici güvencesi olmaması anlamına gelir.
+## Sadece izlemek suç mu?
 
-### 5. Kullanıcı için güvenlik riski taşır
+Hukukçuların üzerinde anlaşamadığı kısım burası. Satan ve dağıtan için durum açık. Yalnızca izleyen kişi için farklı görüşler var ve sonuç olayın ayrıntısına göre değişiyor. Yayını başkalarına açmak, para karşılığı paylaşmak ya da şifre kıran araç kullanmak işi ağırlaştırır.
 
-Lisanssız hizmetler çoğu zaman resmi uygulama mağazalarında olmayan uygulamalar (APK dosyaları) ile kurulur. Bu uygulamalar cihaza zararlı yazılım bulaştırma, kişisel verileri toplama veya ev ağınızdaki diğer cihazlara erişme riski taşır. Ödeme yapıp hizmet alamamak ve kısa sürede kapanan yayınlar da sık yaşanan sorunlardır.
+İşletme sahibi için tartışacak pek bir şey yok. Kafede, restoranda ya da otelde maç göstermek ticari gösterim hakkı ister. Kaçak yayın kullanan işletme doğrudan hedef olur, üstelik ekran herkesin gözü önündedir.
 
-## Erişim engeli nasıl uygulanıyor?
+VPN de bir şeyi değiştirmez. Bağlantının nereden geçtiğini gizler, yayının izinsiz olduğu gerçeğini değil.
 
-Lisanssız yayın yapan sitelere ve sunuculara erişim, 5651 sayılı İnternet Kanunu çerçevesinde engellenebilir. Erişim engeli teknik bir tedbirdir; hak sahiplerinin başlattığı ceza soruşturmaları ve tazminat davaları bundan ayrı olarak devam edebilir. Bu yüzden haberlerde hem "erişim engeli" hem de "gözaltı" ifadelerini birlikte görürsünüz.
+## Erişim engeli ne demek?
 
-## Lisanssız IPTV izlemek de suç mu?
+İzinsiz yayın yapan adreslere 5651 sayılı Kanun kapsamında erişim engeli getirilebiliyor. Bu teknik bir önlem. Satıcı hakkındaki ceza soruşturması ve tazminat davası ondan bağımsız yürür. Yani site başka bir adresle yeniden açılsa bile dosya kapanmış olmaz.
 
-Bu konu hukukçular arasında tartışmalıdır. Lisanssız yayını **satan ve dağıtanların** sorumluluğu açıktır. Yalnızca izleyen kişinin durumu ise eylemin niteliğine göre değişir: yayını başkalarıyla paylaşmak, işletmede halka açık göstermek veya şifre kırma araçları kullanmak, sorumluluğu ağırlaştıran durumlar olarak değerlendirilir. Bazı hukuk değerlendirmeleri izleyicinin de risk taşıyabileceğini belirtir. Kesin bir cevap somut olaya bağlıdır; şüpheniz varsa bir avukata danışın.
+## Satın almadan önce lisanslı olduğunu nasıl anlarsınız?
 
-İşletmeler için durum daha nettir: bir kafe, restoran veya otelde maç ya da kanal göstermek için **ticari gösterim hakkı** gerekir. Ev aboneliğini işletmede kullanmak bile sözleşmeye aykırı olabilir; lisanssız paket kullanmak ise işletme sahibini doğrudan riske sokar.
+Firma adı, adres ve fatura arayın. Üçü de yoksa cevabınızı aldınız.
 
-## Lisanslı mı, lisanssız mı? Nasıl anlaşılır?
+Fiyata bakın. Tek bir platformun aylık ücretine, bütün platformların bir yılını veren teklif gerçek olamaz.
 
-- Hizmeti sunan firmanın **ticari unvanı, adresi ve faturası** var mı?
-- Uygulama **resmi uygulama mağazasında** mı, yoksa size dosya mı gönderiliyor?
-- Size bir **"M3U listesi" veya "kanal kodu"** mu satılıyor? Lisanslı hizmetlerde kanal listesi uygulamanın içinde gelir.
-- Fiyat, aynı kanalları sunan resmi platformların **çok altında** mı?
-- Ödeme kart ve fatura yerine **havale, kripto para veya hediye kartı** ile mi isteniyor?
+Bir de teslim şekline dikkat edin. Lisanslı hizmette resmi uygulamayı mağazadan indirir, hesabınızla girersiniz. Size "M3U listesi" ya da "kod" gönderiliyorsa satılan şey izinsiz bir yayının adresidir.
 
-Bu sorulardan birine bile şüpheli cevap alıyorsanız uzak durun.
+## Paketi satın aldım, şimdi ne yapmalıyım?
 
-## Yasal IPTV nerelerde kullanılır?
+Yenilemeyin ve satıcıya yeni ödeme yapmayın. Kart bilgisi verdiyseniz bankanızı arayıp kartı yenileyin. Telefon veya televizyona kurduğunuz uygulamayı kaldırın; mağaza dışından yüklenen bir dosyaysa cihazı fabrika ayarlarına döndürmek daha güvenli olur. Aynı parolayı başka yerde kullandıysanız oradaki parolayı da değiştirin.
 
-IPTV'nin tamamen yasal ve yaygın kullanım alanları vardır: internet servis sağlayıcılarının TV paketleri, otel oda televizyonları, hastanelerde hasta bilgilendirme ekranları, okullarda kampüs yayınları ve şirket içi duyuru sistemleri. Bu sistemlerde kanalların lisansı yayıncıdan veya dağıtıcıdan alınır; IPTV yazılımı ise yayını ekranlara dağıtır ve yönetir.
+## Yasal IPTV kurmak isteyen işletmeler
 
-## Sık sorulan sorular
-
-### IPTV Türkiye'de ne zamandan beri var?
-
-Türkiye'de ilk lisanslı IPTV hizmeti 24 Eylül 2010'da TTNET tarafından başlatıldı; hizmet bugün Tivibu adıyla sunuluyor.
-
-### IPTV kutusu almak yasak mı?
-
-Hayır. Kutu yalnızca bir cihazdır. Önemli olan, kutuyla hangi hizmeti, lisanslı mı lisanssız mı kullandığınızdır.
-
-### VPN ile lisanssız IPTV kullanmak sorunu çözer mi?
-
-Hayır. VPN yalnızca bağlantınızı başka bir ülke üzerinden geçirir; yayının lisanssız olduğu gerçeğini değiştirmez.
-
-### Otelime yasal IPTV sistemi kurabilir miyim?
-
-Evet. Kanal lisansları yayıncı veya dağıtıcıdan alınır, IPTV yazılımı ise odalardaki ekranları yönetir.
-
-Otelinize veya işletmenize lisanslı kanallarla çalışan bir IPTV yönetim paneli, misafir karşılama ekranı ya da PMS entegrasyonu düşünüyorsanız [özel yazılım geliştirme hizmetimizde](/hizmetler/yazilim-gelistirme/) nasıl çalıştığımızı anlattık.
+Otel, hastane veya okul için IPTV kurmak tamamen yasal ve yaygın. Kanalların hakkını yayıncıdan ya da dağıtıcıdan alırsınız, yazılım da yayını ekranlara dağıtır. Hangi işletmenin bunu nasıl kullandığını [IPTV ne işe yarar](/blog/iptv-ne-ise-yarar/) yazısında, sistemin teknik yapısını [IPTV nedir](/blog/iptv-nedir/) yazısında bulabilirsiniz. Yönetim paneli veya karşılama ekranı gibi parçaları biz [özel yazılım](/hizmetler/yazilim-gelistirme/) olarak geliştiriyoruz; kanal satmıyoruz.

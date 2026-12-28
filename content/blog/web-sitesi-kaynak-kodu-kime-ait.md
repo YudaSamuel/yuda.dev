@@ -2,6 +2,7 @@
 title: "Web Sitesinin Kaynak Kodu Kime Ait?"
 description: "Para ödediğiniz web sitesinin kaynak kodu kime ait? Kullanım hakkı ile mülkiyet farkı, sözleşmeye yazılacaklar ve kodu teslim alma listesi."
 date: "2026-12-18"
+updated: "2026-12-28"
 keyword: "web sitesinin kaynak kodu kime ait"
 category: "isletmeler-icin"
 tags: ["kaynak kod", "web sitesi", "sözleşme"]
@@ -11,9 +12,9 @@ author: "Yuda"
 relatedServices: ["yazilim-gelistirme", "web-tasarim"]
 ---
 
-**Kısa cevap: Parasını ödemiş olmanız, kodun haklarının kendiliğinden size geçtiği anlamına gelmez.** Kodun hakları kural olarak onu yazana aittir. Bu hakların size geçmesi için yazılı bir sözleşme ve hangi hakların devredildiğinin tek tek yazılması gerekir.
+**Parasını ödemiş olmanız, kodun haklarının kendiliğinden size geçtiği anlamına gelmez.** Kodun hakları kural olarak onu yazana aittir. Bu hakların size geçmesi için yazılı bir sözleşme ve hangi hakların devredildiğinin tek tek yazılması gerekir.
 
-Çoğu işletme bunu ancak yazılımcısını değiştirmek istediğinde fark eder. Bu yazıda sitenizin hangi parçasının kime ait olduğunu, sözleşmeye ne yazdırmanız gerektiğini ve kodu teslim alırken neleri kontrol edeceğinizi anlatıyoruz. Yazı genel bilgi verir, hukuki danışmanlık değildir.
+Çoğu işletme bunu yazılımcısını değiştirmek istediği gün öğrenir. Yeni ekip "kodu alabilir miyiz" diye sorar, eski ekip "o bizim" der ve herkes haklı olduğunu düşünür.
 
 ## Bir web sitesi tek parça değildir
 
@@ -38,9 +39,9 @@ Yazılımı kendi çalışanınız yaptıysa durum farklıdır. Kanun, çalışa
 
 ## Devir mi, kullanım izni mi?
 
-**Devir (hakların size geçmesi):** Kodu değiştirir, başka bir ekibe verir, satarsınız. Genellikle daha pahalıdır. İşinizin kalbinde olan özel yazılımlar için uygundur.
+Hakları devralırsanız kodu değiştirir, başka ekibe verir, isterseniz satarsınız. Genellikle daha pahalıdır ve işinizin kalbindeki bir yazılım için o parayı hak eder.
 
-**Kullanım izni (lisans):** Kod geliştiricide kalır, siz belirlenen koşullarla kullanırsınız. Standart bir tanıtım sitesi için yeterli olabilir. Ama izin şu üç hakkı açıkça içermeli:
+Beş sayfalık tanıtım sitesinde ise kullanım izni çoğu zaman yeter. Kod geliştiricide kalır, siz kullanırsınız. Yalnız izin metninde şu üç hak açıkça yazmalı:
 
 1. Süresiz kullanma.
 2. Değiştirme ve geliştirme.
@@ -58,7 +59,7 @@ Yazılımı kendi çalışanınız yaptıysa durum farklıdır. Kanun, çalışa
 6. Geliştirici alt yüklenici kullanıyorsa onların hakları da size geçiyor mu?
 7. Ödeme tamamlanmazsa veya iş yarıda kalırsa ne olacak?
 
-Üçüncü madde kötü niyet göstermez. Her yazılımcının tekrar kullandığı genel parçalar vardır. Önemli olan, size özel iş mantığının ve verinizin bunun dışında tutulmasıdır.
+Üçüncü maddeye "evet, kullanacağız" cevabı alırsanız şaşırmayın. Biz de dahil her yazılımcının projeden projeye taşıdığı genel parçalar vardır. Size özel iş mantığı ve veriniz bunun dışında kalsın, yeter.
 
 ## Kodu teslim alırken kontrol listesi
 
@@ -75,7 +76,7 @@ En iyi test şudur: **bu paketi alan başka bir geliştirici siteyi sıfırdan �
 
 ## Hazır site paketlerinde durum
 
-Aylık ücretli site kurma servislerinde kod size verilmez. Aboneliği bıraktığınızda site de kapanır. Bu bir hata değil, modelin kendisidir. Alan adınızın size ait olduğundan ve metinlerle görselleri dışa aktarabildiğinizden emin olun.
+Aylık ücretli site kurma servislerinde kod size verilmez. Aboneliği bıraktığınızda site de kapanır. Alan adınızın size ait olduğundan ve metinlerle görselleri dışa aktarabildiğinizden emin olun.
 
 ## Sözleşmem yok, şimdi ne yapabilirim?
 
@@ -83,18 +84,12 @@ Geç kalmış sayılmazsınız. Geliştiricinizle aranız iyiyken kısa bir ek s
 
 Geliştiriciye ulaşamıyorsanız önce erişimleri kurtarmaya odaklanın. Sırayla ne yapacağınızı [web tasarımcı siteyi yarım bıraktı](/blog/web-tasarimci-siteyi-yarim-birakti/) yazımızda anlattık.
 
-## Sık sorulan sorular
-
-### Tarayıcıda "sayfa kaynağını görüntüle" deyince çıkan kod kaynak kod mu?
+## "Sayfa kaynağını görüntüle" deyince çıkan kod o kod mu?
 
 Hayır. Orada yalnızca sayfanın tarayıcıya gönderilen hali görünür. Sitenin sunucuda çalışan kısmı, veritabanı ve yönetim paneli orada yer almaz.
 
-### WordPress sitenin kodu bana mı ait?
+## WordPress kullanıyorsanız
 
 WordPress'in kendisi açık kaynaktır, kimsenin özel malı değildir. Size özel yazılan tema veya eklenti için yukarıdaki kurallar geçerlidir. Satın alınan premium temalarda yalnızca kullanım hakkınız olur.
 
-### Yazılımcı kodu vermek zorunda mı?
-
-Sözleşmede ne yazdığına bağlıdır. Teslim açıkça yazmıyorsa tartışma çıkabilir. Bu yüzden konuyu iş başlamadan netleştirmek gerekir.
-
-Bizim çalışma şeklimizde kaynak kod ve erişimler sizde kalır. Nasıl ilerlediğimizi [özel yazılım geliştirme](/hizmetler/yazilim-gelistirme/) sayfamızda anlattık.
+Bizde kaynak kod ve erişimler müşteride kalıyor; [özel yazılım](/hizmetler/yazilim-gelistirme/) işlerinde bunu teklife de yazıyoruz. Yukarıdakiler genel bilgi, elinizde imzalı bir sözleşme varsa onu bir avukata okutun.

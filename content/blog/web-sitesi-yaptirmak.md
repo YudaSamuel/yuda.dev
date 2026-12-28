@@ -2,6 +2,7 @@
 title: "Web Sitesi Yaptırmak: Bilmeniz Gerekenler"
 description: "Web sitesi yaptırmadan önce bilmeniz gerekenler: fiyatı neler belirler, ajans nasıl seçilir, hangi özellikler gerçekten gerekli?"
 date: "2026-11-18"
+updated: "2026-12-28"
 keyword: "web sitesi yaptırmak"
 category: "isletmeler-icin"
 tags: ["web tasarım", "web sitesi", "seo"]
@@ -11,82 +12,74 @@ author: "Yuda"
 relatedServices: ["web-tasarim"]
 ---
 
-Bir işletme sahibiyseniz, müşterilerinizin büyük kısmı sizi önce Google'da ya da haritalarda arıyor. Otelinizi, kliniğinizi veya restoranınızı arayan biri, sizi bulamazsa rakibinizi bulur. Bu rehberde, web sitesi yaptırmadan önce sormanız gereken soruları ve dikkat etmeniz gereken noktaları topladık.
+Web sitesi yaptırmak için üç ajanstan teklif alın, üç ayrı fiyat gelir. Biri diğerinin beş katı olabilir. Bunun nedeni çoğu zaman kandırılmanız değil, üçünün farklı işleri fiyatlamasıdır. Teklifleri karşılaştırabilmek için önce ne istediğinizi sizin netleştirmeniz gerekiyor.
 
-## 1. Önce amacı netleştirin
+## Sitenin tek bir işi olsun
 
-"Bir web sitemiz olsun" yeterli bir hedef değil. Sitenin ziyaretçiye ne yaptırması gerektiğini önceden belirleyin:
+"Bir web sitemiz olsun" bir hedef değil. Ziyaretçi siteden çıkmadan ne yapmış olsun istiyorsunuz? Otel için cevap rezervasyondur, klinik için randevu, emlakçı için telefon. Restoranda insanlar çoğunlukla menüye ve konuma bakar.
 
-- **Bir otel veya pansiyon** için hedef genellikle doğrudan rezervasyon ya da WhatsApp üzerinden talep almaktır.
-- **Bir klinik veya güzellik merkezi** için randevu ve telefon araması.
-- **Bir emlak ofisi** için ilan detaylarının incelenmesi ve iletişim formu.
-- **Bir restoran** için menü, konum ve rezervasyon.
+Bu cevap tasarımı da belirler. Randevu istiyorsanız randevu düğmesi her ekranda durur, "Hakkımızda" sayfası beklemeye geçer.
 
-Hedef belli olunca, tasarımdan menüye kadar her karar daha kolay verilir.
+## Fiyatı ne belirler?
 
-## 2. Fiyatı ne belirler?
+En büyük kalem sayfa sayısı sanılır, ama asıl farkı özellikler yaratır. Beş sayfalık bir tanıtım sitesiyle, takvimden boş gün gösterip kapora alan beş sayfalık bir site aynı iş değildir.
 
-Web sitesi fiyatları büyük farklılık gösterir, çünkü "web sitesi" kelimesi çok farklı işleri kapsar. Maliyeti belirleyen başlıca etkenler şunlardır:
+Fiyatı oynatan diğer şeyler şunlar:
 
-- **Sayfa sayısı ve içerik:** Tek sayfalık tanıtım ile 20 sayfalık kurumsal site aynı iş değildir. Metinlerin sizin tarafınızdan mı, ajans tarafından mı yazılacağı da fiyatı etkiler.
-- **Dil seçenekleri:** Yabancı müşteri alan işletmeler Türkçenin yanında İngilizce, Rusça ya da Almanca içerik ister. Her dil ek çeviri ve düzenleme demektir.
-- **Özel özellikler:** Rezervasyon, online ödeme, üyelik ve çok şubeli yapılar maliyeti artırır.
-- **Hazır tema veya özel tasarım:** Hazır temalar ucuzdur ama hantal olabilir ve rakiplerinizle aynı görünmenize yol açabilir.
-- **Bakım ve barındırma:** Sitenin yayında, güncel ve güvenli kalması sürekli bir iştir. Bunu teklifte mutlaka ayrıca sorun.
+- Metinleri kim yazacak? Ajans yazacaksa bu ayrı bir iştir.
+- Kaç dil olacak? Her dil, her güncellemede tekrar ödenen bir maliyet.
+- Hazır tema mı, size özel tasarım mı?
+- Yayından sonra bakımı kim yapacak?
 
-## 3. Mutlaka olması gerekenler
+Hazır tema kötü bir seçenek değildir. Bütçe kısıtlıysa ve özel bir özellik gerekmiyorsa mantıklı da olabilir. Sorun, tema kullanılıp size özel tasarım parası istenmesidir. Sormaktan çekinmeyin.
 
-Bütçeniz ne olursa olsun, şu özelliklerden vazgeçmeyin:
+## Bütçe ne olursa olsun pazarlık etmeyeceğiniz şeyler
 
-1. **Mobil uyumluluk:** Ziyaretçilerin büyük çoğunluğu telefondan gelir.
-2. **Hız:** Yavaş açılan sayfa, ziyaretçiyi ilk saniyelerde kaybettirir.
-3. **Net iletişim:** Telefon, WhatsApp ve konum bilgisi her sayfadan tek dokunuşla ulaşılabilir olmalı.
-4. **SSL sertifikası:** Adres çubuğundaki kilit simgesi artık standarttır.
-5. **Temel SEO altyapısı:** Her sayfanın kendine ait başlığı ve açıklaması, site haritası ve yapılandırılmış veri.
+Site telefonda düzgün açılmalı ve hızlı olmalı. Kendi telefonunuzdan, Wi-Fi kapalıyken deneyin. Beklerken sıkılıyorsanız müşteriniz de sıkılır.
 
-## 4. Yerel SEO'yu unutmayın
+Telefon numarasına dokununca arama başlamalı. Kulağa basit geliyor, ama numaranın resim olarak eklendiği siteler hâlâ var.
 
-Belirli bir şehirde müşteri arıyorsanız, sitenizin o şehir ve hizmet verdiğiniz ilçelerle ilişkilendirilmesi gerekir. Bunun için:
+Adres çubuğunda "güvenli değil" yazmamalı. SSL sertifikası bugün çoğu barındırma firmasında ücretsiz.
 
-- **Google İşletme Profili** açın ve sitedeki işletme adı, telefon ve hizmet bölgesi bilgileriyle birebir aynı tutun.
-- Hizmet sayfalarınızda hangi bölgelere hizmet verdiğinizi doğal bir dille anlatın.
-- Müşterilerinizden Google yorumu isteyin.
-- Düzenli olarak müşterilerinizin sorduğu sorulara cevap veren içerikler yayınlayın.
+Her sayfanın kendi başlığı ve açıklaması olmalı. Google sonuçlarında görünen yazı budur. Bütün sayfaların başlığı "Anasayfa" ise geri kalan SEO işlerinin pek anlamı kalmaz.
 
-## 5. Ajans veya geliştirici seçerken sorun
+## Şehrinizde aranıyorsanız
 
-- Daha önce yaptığı ve hâlâ yayında olan işleri görebilir misiniz?
-- Site teslim edildiğinde alan adı, barındırma ve yönetim paneli kimin adına olacak?
-- Teslimden sonra hatalar ve güncellemeler için ne tür destek veriliyor?
-- Sitenin güvenliği nasıl sağlanıyor?
+Müşteriniz aynı şehirdeyse siteden önce [Google İşletme Profili](/blog/google-isletme-profili-nasil-acilir/) açın. Ücretsiz, ve harita sonuçlarında görünmenin yolu orası. Sitedeki işletme adı ve telefon, profildekiyle harfi harfine aynı olsun.
 
-Özellikle son soru çoğu zaman atlanır. Güncellenmeyen eklentiler ve zayıf parolalar, hacklenen sitelerin en yaygın sebebidir.
+## Kime yaptıracağınızı seçerken
 
-## 6. Sık yapılan 5 hata
+Yaptığı işleri görmek isteyin, ama ekran görüntüsü değil, çalışan adres isteyin. Sonra o siteleri telefonunuzdan açın.
 
-İşletme sitelerinde en sık karşılaştığımız hatalar şunlar:
+Şu soruyu mutlaka sorun: alan adı ve hosting kimin üzerine olacak? Doğru cevap "sizin". Ajans kendi üzerine alıyorsa, yollar ayrıldığında adresinizi geri almak aylar sürebilir. Bu duruma düştüyseniz [siteyi yarım bırakan tasarımcı](/blog/web-tasarimci-siteyi-yarim-birakti/) yazısında adım adım ne yapacağınız var.
 
-1. **Alan adını ajansın adına almak.** Alan adı ve barındırma hesabı mutlaka işletmenin kendi adına olmalı. Aksi halde ajansla yollarınız ayrıldığında sitenize ulaşamayabilirsiniz.
-2. **Sezona yetişmeye çalışmak.** Turizm sezonu başlamadan iki hafta önce site yaptırmak; hem acele işe hem de Google'ın siteyi tanıması için zaman kalmamasına yol açar. Kış aylarında başlamak en iyisidir.
-3. **Sadece tasarıma odaklanmak.** Güzel ama yavaş açılan, telefon numarası bulunamayan bir site müşteri getirmez. Tasarımdan önce "ziyaretçi ne yapmalı?" sorusunu cevaplayın.
-4. **Tek dilde bırakmak.** Yabancı misafir ağırlayan bir otel, klinik ya da tur şirketi için Türkçe tek dil yetmez; en azından İngilizce, hedef pazarınıza göre Rusça veya Almanca sürüm planlayın.
-5. **Yayına alıp unutmak.** Site yayına girdiğinde iş bitmez. Güncel olmayan fiyatlar, kapanmış kampanyalar ve bozuk linkler güveni azaltır; güncellenmeyen yazılım ise güvenlik riski oluşturur.
+Güvenliği nasıl sağladıklarını da sorun. "SSL var" cevabı yeterli değil; SSL yalnızca bağlantıyı şifreler. Güncellemeleri kimin, ne sıklıkla yapacağını duymak istiyorsunuz.
 
-## 7. Süreç ne kadar sürer?
+## Ne kadar sürer?
 
-Kurumsal bir tanıtım sitesi için tipik süreç şöyle ilerler:
+Tanıtım amaçlı kurumsal bir sitede takvim kabaca böyle:
 
-| Aşama | Süre | Sizden beklenen |
+| Aşama | Süre | Sizin işiniz |
 |---|---|---|
-| Keşif görüşmesi ve teklif | 2–3 gün | Hedefleriniz, örnek beğendiğiniz siteler |
-| Tasarım | 1 hafta | Ana sayfa ve bir iç sayfa tasarımına geri bildirim |
-| İçerik ve geliştirme | 1–2 hafta | Metinler, fotoğraflar, iletişim bilgileri |
-| Test ve yayın | 2–3 gün | Son kontrol ve onay |
+| Görüşme ve teklif | 2–3 gün | Beğendiğiniz birkaç site |
+| Tasarım | 1 hafta | Geri bildirim |
+| İçerik ve kodlama | 1–2 hafta | Metin, fotoğraf |
+| Test ve yayın | 2–3 gün | Son onay |
 
-En sık gecikme sebebi içeriklerin hazır olmamasıdır. Fotoğraf ve metinleri erken toparlamak süreci belirgin şekilde hızlandırır.
+İşi en çok geciktiren kodlama değil, gelmeyen fotoğraflar ve yazılmayan metinlerdir. Ajansı seçmeden önce bunları bir klasörde toplamaya başlayın.
 
-## Sonuç
+Sezonluk çalışıyorsanız takvimi tersten kurun. Haziranda dolmak isteyen bir pansiyonun sitesi mayısta değil, kışın yayına girmeli. Google'ın yeni bir siteyi tanıyıp göstermesi zaman alıyor.
 
-İyi bir web sitesi, işletmeniz için 7/24 çalışan bir satış temsilcisi gibidir. Amacınızı netleştirir, olmazsa olmazlardan taviz vermez ve yerel SEO'yu baştan planlarsanız, siteniz yalnızca güzel görünmekle kalmaz, müşteri de getirir.
+## Teklifte görmek isteyeceğiniz satırlar
 
-İşletmeniz için bir web sitesi planlıyorsanız, [web tasarım hizmetimize](/hizmetler/web-tasarim) göz atabilir ya da [bizden ücretsiz teklif](/iletisim) isteyebilirsiniz.
+"Kurumsal web sitesi, 1 adet" yazan tek satırlık teklif, ileride tartışma demektir. Şunların ayrı ayrı yazılmasını isteyin: hangi sayfalar yapılacak, kaç tasarım düzeltmesi hakkınız var, metinleri kim giriyor, alan adı ve hosting fiyata dahil mi, KDV dahil mi, yayından sonra çıkan hatalar kaç ay ücretsiz düzeltiliyor.
+
+Ödemeyi de aşamalara bölün. Bir kısmı başlarken, bir kısmı tasarım onayında, kalanı site yayına girdiğinde. İşin tamamını peşin ödemek sizi, tamamını sona bırakmak da karşı tarafı gereksiz riske sokar.
+
+## Yayından sonra
+
+Site bittiğinde iş bitmiyor. Geçen yılın fiyat listesi, kapanmış kampanya, çalışmayan bir link; bunların her biri ziyaretçiye "burada kimse yok" der. Ayda bir kez siteyi yabancı gözüyle gezmek çoğunu yakalar.
+
+Yazılım tarafı da güncellenmek ister. Özellikle WordPress kullanıyorsanız eski eklentiler, sitenin ele geçirilmesinin en sık yollarından biridir.
+
+Teklif karşılaştırırken elinizde yazılı bir liste olsun: sayfalar, diller, özellikler, bakım. Aynı listeyi herkese gönderin. Bize de gönderebilirsiniz; nasıl çalıştığımız [web tasarım](/hizmetler/web-tasarim/) sayfasında yazıyor.

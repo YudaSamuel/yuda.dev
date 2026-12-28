@@ -2,6 +2,7 @@
 title: "Lisanslı Yazılım Nedir? Kısa ve Net Anlatım"
 description: "Lisanslı yazılım nedir, ücretsiz ve korsan yazılımdan farkı ne? Lisans türleri, lisansı kontrol etme yolları ve işletmeler için kontrol listesi."
 date: "2026-12-14"
+updated: "2026-12-28"
 keyword: "lisanslı yazılım nedir"
 category: "isletmeler-icin"
 tags: ["lisans", "yazılım", "işletme"]
@@ -14,7 +15,7 @@ relatedProducts: ["lisans-sistemi"]
 
 **Lisanslı yazılım, kısaca, sahibinin izin verdiği koşullarla kullanılan yazılımdır.** Bu izin **lisans** adı verilen bir sözleşmeyle verilir. Lisans; programı kaç cihaza kurabileceğinizi, ne kadar süre kullanabileceğinizi ve kopyalayıp değiştirip değiştiremeyeceğinizi belirler.
 
-Sık yapılan bir hata, "lisanslı" ile "ücretli" kelimelerini aynı sanmaktır. Ücretsiz bir program da lisanslı olabilir. Önemli olan para ödemeniz değil, programı lisansın izin verdiği şekilde kullanmanızdır.
+"Lisanslı" kelimesi günlük dilde "parasını ödedim" anlamında kullanılıyor. Aslında ikisi ayrı şeyler. LibreOffice ücretsizdir ve lisanslıdır. Beş kişilik lisansla on kişinin kullandığı ücretli program ise lisansa aykırıdır.
 
 ## Lisanslı, ücretsiz ve korsan yazılım arasındaki fark
 
@@ -48,11 +49,11 @@ Sık yapılan bir hata, "lisanslı" ile "ücretli" kelimelerini aynı sanmaktır
 
 ## Lisanssız yazılım kullanmanın riskleri
 
-**Hukuki risk:** Bilgisayar programları, 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nda eser olarak korunur. Lisanssız kullanımda hak sahibi tazminat isteyebilir. Hukuk kaynakları, kanunun 71. maddesi kapsamında hapis veya adli para cezasının da gündeme gelebileceğini aktarır ([örnek değerlendirme](https://bilalalyar.av.tr/yazilim-korsanlik-dava/)). Kanun metnine [WIPO Lex üzerinden](https://www.wipo.int/wipolex/en/legislation/details/10675) ulaşabilirsiniz. Sonuç somut olaya göre değişir; kendi durumunuz için bir avukata danışın.
+Önce hukuki tarafı. Bilgisayar programları 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nda eser olarak korunur, yani hak sahibi tazminat isteyebilir. Hukuk kaynakları, kanunun 71. maddesi kapsamında hapis veya adli para cezasının da gündeme gelebileceğini aktarır ([örnek değerlendirme](https://bilalalyar.av.tr/yazilim-korsanlik-dava/)). Kanun metnine [WIPO Lex üzerinden](https://www.wipo.int/wipolex/en/legislation/details/10675) ulaşabilirsiniz. Kendi durumunuz için bir avukata danışın.
 
-**Güvenlik riski:** Crack dosyaları, programın kodunu değiştiren ve kimin hazırladığı bilinmeyen dosyalardır. Çalıştırdığınızda bilgisayarınızda yetki vermiş olursunuz. Parola çalan veya dosyaları şifreleyen zararlı yazılımlar bu yolla bulaşabilir.
+Bizi asıl ilgilendiren güvenlik tarafı. Crack dosyasını kimin yazdığını bilmezsiniz, üstelik kurulumda size virüs korumasını kapatmanızı söyler. Parola çalan ya da bütün dosyaları şifreleyip para isteyen bir yazılım için bundan rahat bir kapı yok.
 
-**İş riski:** Korsan program güvenlik güncellemesi almayabilir, destek sunmaz ve bir gün çalışmayı bırakabilir. Muhasebe veya rezervasyon gibi günlük işinizin bağlı olduğu bir programda bu ciddi bir kayıptır.
+Bir de şu var: korsan muhasebe programı ay sonunda açılmazsa arayacağınız kimse yoktur.
 
 Aynı risk web siteleri için de geçerlidir. İnternetten indirilen "ücretsiz premium" temalar, sitelerin ele geçirilmesinin bilinen yollarından biridir. Belirtileri [WordPress siteniz hacklendi mi](/blog/wordpress-hacklendi-mi/) yazımızda anlattık.
 
@@ -65,7 +66,7 @@ Aynı risk web siteleri için de geçerlidir. İnternetten indirilen "ücretsiz 
 - Ayrılan çalışanların lisanslarını geri alın; boş yere ödeme yapmayın.
 - Programları kimin kurabileceğini sınırlayın.
 
-Bu listeyi yılda bir gözden geçirmek, hem eksik lisansları hem de kullanılmayan abonelikleri ortaya çıkarır.
+Listeyi yılda bir açıp bakın. Eksik lisansı ararken, kimsenin kullanmadığı bir aboneliğe aylardır para ödediğinizi görmeniz de mümkün.
 
 ## Özel yazılım yaptırırsanız lisans kimde olur?
 
@@ -81,16 +82,10 @@ Bizim çalışma şeklimizde kaynak kod ve erişimler müşteride kalır. Ayrın
 
 Konunun diğer tarafındaysanız, yani script, tema veya program satıyorsanız, ihtiyacınız olan şey lisans anahtarı üreten ve doğrulayan bir sistemdir. Nasıl çalıştığını [yazılım lisans sistemi nedir](/blog/lisans-sistemi-nedir/) yazımızda anlattık; hazır bir çözüm arıyorsanız [Lisans Sistemi](/urunler/lisans-sistemi/) scriptimizi inceleyebilirsiniz.
 
-## Sık sorulan sorular
-
-### Lisanslı yazılım ücretli midir?
-
-Her zaman değil. Ücretsiz ve açık kaynaklı programların da lisansı vardır. Lisans, fiyatı değil kullanım koşullarını belirler.
-
-### Yazılım lisansı başkasına devredilebilir mi?
+## Yazılım lisansı başkasına devredilebilir mi?
 
 Lisans sözleşmesine bağlıdır. Bilgisayarla gelen OEM lisanslar çoğunlukla devredilemez; kalıcı lisansların bazıları üreticinin koşullarıyla devredilebilir.
 
-### Lisans anahtarı nedir?
+## Lisans anahtarı nedir?
 
 Programı satın aldığınızı doğrulayan harf ve rakam dizisidir. Anahtarın çalışması, onu yasal bir kaynaktan aldığınızı tek başına kanıtlamaz; faturanızı da saklayın.

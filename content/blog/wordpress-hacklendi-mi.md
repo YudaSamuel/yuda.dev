@@ -2,6 +2,7 @@
 title: "WordPress Siteniz Hacklendi mi? 7 Belirti ve Çözüm"
 description: "WordPress sitenizin hacklendiğini gösteren 7 belirti, ilk 24 saatte yapılması gerekenler ve sitenizi tekrar hacklenmekten korumanın yolları."
 date: "2026-11-25"
+updated: "2026-12-28"
 keyword: "wordpress hacklendi"
 category: "isletmeler-icin"
 tags: ["wordpress", "siber güvenlik", "web sitesi güvenliği"]
@@ -11,52 +12,58 @@ author: "Yuda"
 relatedServices: ["siber-guvenlik", "web-tasarim"]
 ---
 
-WordPress sitenizin hacklendiğini en hızlı üç yerden anlarsınız: Google Search Console'daki **Güvenlik sorunları** raporu, Google'da `site:alanadiniz.com` aramasında tanımadığınız sayfalar ve WordPress **Kullanıcılar** listesinde sizin açmadığınız bir yönetici hesabı.
+Telefonunuzu alın, Wi-Fi'ı kapatın, Google'da kendi sitenizi aratıp sonuca tıklayın. Başka bir siteye gittiyseniz WordPress siteniz hacklenmiş demektir. Bunu bilgisayarınızdan denediğinizde görmeyebilirsiniz, çünkü yönlendirme kodlarının çoğu giriş yapmış yöneticiyi bilerek atlar. Site sahibi haftalarca hiçbir şey fark etmez, durumu genellikle bir müşteri söyler.
 
-Saldırıların çoğu sessizdir. Site açılmaya devam eder; ama arka planda spam sayfaları yayınlanır, Google'dan gelen ziyaretçiler başka sitelere yönlendirilir ya da sunucunuz spam göndermek için kullanılır.
+## Bakılacak diğer yerler
 
-## 7 belirti
+Google'a `site:alanadiniz.com` yazın. Japonca ürün sayfaları, ilaç ya da bahis başlıkları çıkıyorsa siteniz başkasının reklam panosu olmuş.
 
-**1. Google uyarı gösteriyor.** Arama sonuçlarında "Bu site saldırıya uğramış olabilir" yazısı ya da Chrome'da kırmızı uyarı ekranı, Google'ın sitenizde zararlı içerik tespit ettiğini gösterir.
+Search Console kullanıyorsanız **Güvenlik sorunları** bölümünü açın. Google bir şey bulduysa orada yazar; arama sonuçlarında sitenizin yanında uyarı da çıkabilir.
 
-**2. Ziyaretçiler başka sitelere yönleniyor, siz fark etmiyorsunuz.** Yönlendirme kodları çoğu zaman **giriş yapmış yöneticileri atlar** ve yalnızca mobilden ya da Google aramasından gelenleri yönlendirir. Bu yüzden site sahibine normal görünür. Sitenizi çıkış yapmış halde, telefondan ve Google'da arayıp tıklayarak açın.
+WordPress panelinde Kullanıcılar listesine girin. Tanımadığınız bir yönetici var mı? Yoksa da rahatlamayın. Bazı saldırganlar hesabı panelde gizler, kayıt yalnızca veritabanındaki `wp_users` tablosunda görünür.
 
-**3. Google'da oluşturmadığınız sayfalar var.** `site:` aramasında Japonca ürün sayfaları, ilaç reklamları ya da yüzlerce tanımadığınız sayfa görüyorsanız sitenize spam içerik eklenmiştir.
+Dosyalara erişebiliyorsanız `uploads` klasörüne bakın. Orada resim olur, PHP dosyası olmaz. `mu-plugins` klasöründe tanımadığınız bir dosya da kötü haber.
 
-**4. Tanımadığınız yönetici hesapları var.** Saldırganlar kalıcı arka kapı için yönetici açar. Bazıları panelde görünmez; doğrudan veritabanındaki `wp_users` ve `wp_usermeta` tablolarında durur.
+Bir de dolaylı işaretler var: barındırma firmasından gelen "hesabınız spam gönderiyor" uyarısı, durduk yere yavaşlayan site, müşterilerin spam klasörüne düşen e-postalarınız.
 
-**5. Site yavaşladı veya barındırma firması uyardı.** Ani işlemci kullanımı ya da "hesabınız spam gönderiyor" uyarısı, sunucunuzun kötüye kullanıldığını gösterebilir.
+## WordPress hacklendiyse ilk gün
 
-**6. E-postalarınız spama düşüyor.** Sunucunuzdan izinsiz toplu e-posta gönderildiyse sunucu IP'niz veya alan adınız kara listelere girebilir; özellikle paylaşımlı barındırmada normal e-postalarınız da müşteriye ulaşmaz.
+İlk tepki genellikle yedeği geri yüklemek oluyor. Yapmayın, en azından hemen değil. Açık yerinde durduğu sürece temizlenen site birkaç gün içinde yeniden düşer.
 
-**7. Dosyalarda tuhaf değişiklikler var.** Tema dosyalarına eklenmiş anlamsız kod blokları, `uploads` klasöründe PHP dosyaları, `mu-plugins` klasöründe tanımadığınız dosyalar ciddi uyarı işaretleridir.
+Sıra şöyle olsun:
 
-## WordPress siteniz hacklendiyse ilk 24 saatte yapılacaklar
+1. Barındırma firmanıza haber verin, siteyi bakım moduna alın.
+2. Hacklenmiş halin kopyasını alın. Nasıl girildiğini anlamak için lazım olacak.
+3. Bütün parolaları değiştirin: WordPress, barındırma paneli, FTP, veritabanı, e-posta.
+4. `wp-config.php` içindeki güvenlik anahtarlarını yenileyin. Saldırganınki dahil açık bütün oturumlar kapanır.
+5. WordPress çekirdeğini temiz kopyayla yeniden kurun. WP-CLI varsa `wp core verify-checksums` hangi dosyanın değiştirildiğini söyler.
+6. `.htaccess`, `mu-plugins`, zamanlanmış görevler ve `uploads` klasörünü elle kontrol edin.
+7. Kullanmadığınız eklenti ve temaları silin, kalanları güncelleyin.
 
-1. **Siteyi bakım moduna alın ve barındırma firmanıza haber verin.** Çoğu firma, sunucu tarafında tarama ve kayıt desteği verir.
-2. **Mevcut durumun kopyasını alın.** Hacklenmiş dosyaları ve veritabanını silmeden önce yedekleyin; saldırının nasıl gerçekleştiğini anlamak için gerekir.
-3. **Tüm parolaları değiştirin:** WordPress yöneticileri, barındırma paneli, FTP/SFTP, veritabanı ve e-posta. Mümkünse iki aşamalı doğrulamayı açın.
-4. **Oturumları sonlandırın.** `wp-config.php` dosyasındaki güvenlik anahtarlarını (salt) yenileyin; böylece saldırganınki dahil açık tüm oturumlar kapanır.
-5. **Çekirdeği doğrulayın ve yeniden kurun.** WP-CLI kullanıyorsanız `wp core verify-checksums` değiştirilmiş çekirdek dosyalarını gösterir. Çekirdeği temiz kopyayla yeniden yükleyin.
-6. **Saklanma yerlerini kontrol edin:** `.htaccess`, `wp-config.php`, `mu-plugins`, zamanlanmış görevler (cron), `uploads` içindeki PHP dosyaları ve veritabanındaki kullanıcı tabloları.
-7. **Eklenti ve temaları güncelleyin, kullanılmayanları silin.** En sık giriş kapıları: güncellenmemiş eklentiler, "nulled" (korsan) temalar ve zayıf parolalar.
-8. **Kişisel veri sızdıysa KVKK bildirimini unutmayın.** Müşteri verisi (ad, telefon, e-posta, sipariş bilgisi) ele geçirilmiş olabilirse, Kişisel Verileri Koruma Kurulu'na gecikmeksizin ve en geç **72 saat** içinde bildirim yapılması gerekir; etkilenen kişilere de bilgi verilmelidir.
-9. **Google'dan inceleme isteyin.** Temizledikten sonra Search Console'daki Güvenlik sorunları bölümünden inceleme talep edin.
+Hepsi bittiğinde Search Console'dan inceleme isteyin. Uyarı kendiliğinden kalkmaz.
 
-Temiz bir yedekten geri dönmek hızlıdır; ama açık kapatılmadan geri yüklenen site çoğu zaman kısa sürede tekrar hacklenir.
+## Müşteri bilgisi sızdıysa süre işliyor
 
-## Saldırgan içeri nasıl girdi?
+Sitede sipariş, üyelik ya da form kayıtları varsa bu artık sadece teknik bir sorun değil. Kişisel veriler ele geçirilmişse Kişisel Verileri Koruma Kurulu'na en geç **72 saat** içinde bildirim yapmanız, etkilenen kişilere de haber vermeniz gerekiyor. Sızıp sızmadığından emin değilseniz bunu ilk gün bir avukatla konuşun, üçüncü gün değil.
 
-Barındırma panelinizdeki **erişim kayıtları** (access log), şüpheli dosyaların oluştuğu saatlerde hangi adreslere istek yapıldığını gösterir. Belirli bir eklenti dosyasına yoğun istekler, `xmlrpc.php` ya da giriş sayfasına binlerce deneme gibi kalıplar açığın kaynağını işaret eder. Kaynağı bulmadan yapılan temizlik geçicidir.
+## Nereden girdiler?
 
-## Tekrar yaşamamak için
+Cevap çoğunlukla barındırma panelindeki erişim kayıtlarında. Şüpheli dosyanın oluşturulduğu saati bulun, sonra kayıtta o dakikalara bakın. Tek bir eklentinin dosyasına peş peşe istek gitmişse kapı orası. Giriş sayfasına binlerce deneme varsa parolanız tahmin edilmiştir.
 
-- Güncellemeleri ertelemeyin; eklenti güncellemelerinin önemli bir kısmı güvenlik açıklarını kapatır.
-- Az eklenti kullanın, korsan tema ve eklentiden uzak durun.
-- Yöneticilerde güçlü parola ve iki aşamalı doğrulama kullanın.
-- Herkese yönetici yetkisi vermeyin; içerik ekleyen çalışanlar için Editör veya Yazar rolü yeterlidir.
-- Yedekleri başka bir yerde saklayın ve geri yüklenebildiğini düzenli test edin.
-- Cloudflare gibi bir güvenlik duvarıyla bilinen saldırı kalıplarını sitenize ulaşmadan engelleyin.
-- Form, üyelik veya ödeme alan sitelerde yılda en az bir kez güvenlik testi yaptırın.
+En sık üç neden: aylardır güncellenmeyen eklenti, zayıf parola ve internetten indirilen "ücretsiz premium" tema. Sonuncusunda saldırgan içeri girmez, siz onu davet edersiniz. Zararlı kod temanın içinde gelir.
 
-Philips Hall of Honors listesinde yer alan ve chess.com'a stored XSS raporlamış biri olarak, hacklenmiş sitelerde açığın kaynağını bulma ve kapatma konusunda destek veriyoruz; ayrıntılar [siber güvenlik ve sızma testi](/hizmetler/siber-guvenlik) sayfamızda. Sitenizin güncellemelerini düzenli olarak bizim yapmamızı isterseniz [web tasarım hizmetimizdeki](/hizmetler/web-tasarim) bakım seçeneğine bakabilirsiniz.
+## Bir daha olmasın diye
+
+Eklenti sayısını azaltın. Beş yıl önce denenip bırakılmış, kapalı duran eklenti de risk; kapalı olması dosyalarının sunucuda durmadığı anlamına gelmiyor.
+
+Yönetici sayısını da azaltın. Blog yazısı giren çalışanın yönetici olmasına gerek yok, Editör rolü yeter. Kalan yöneticilerde iki aşamalı doğrulamayı açın.
+
+Yedeği sitenin durduğu sunucuda tutmayın. Sunucu giderse yedek de gider. Ve yılda bir kez o yedeği gerçekten geri yüklemeyi deneyin; çalışmadığını ihtiyaç anında öğrenen çok kişi var.
+
+Form veya ödeme alan bir siteniz varsa büyük değişikliklerden sonra güvenlik testi yaptırmak da mantıklı. Neye benzediğini [sızma testi nedir](/blog/sizma-testi-nedir/) yazısında anlattık.
+
+## Kendiniz temizleyebilir misiniz?
+
+Yukarıdaki yedi adımda takılmıyorsanız evet. `.htaccess` dosyasını daha önce hiç açmadıysanız yardım alın; yanlış silinen bir satır siteyi tamamen kapatabilir. Kime yaptırırsanız yaptırın şunu sorun: "Nereden girdiklerini bulacak mısınız?" Cevap "tarayıp temizliyoruz" ise birkaç hafta sonra yine konuşursunuz.
+
+Biz bu işe [siber güvenlik](/hizmetler/siber-guvenlik/) tarafından bakıyoruz: önce kapıyı buluyoruz, sonra temizliyoruz.

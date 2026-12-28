@@ -1,8 +1,8 @@
 // Editorial quality rules for blog posts (see docs/seo/SEO-STRATEGY.md §2).
 // Enforced by tests/unit/blog-quality.test.ts, which runs in CI before every deploy.
 
-/** Minimum words of body text. Turkish is agglutinative: 600 TR ≈ 750 EN words. */
-export const MIN_WORDS = 600
+/** Floor that only catches empty or stub posts. Never pad a finished post to reach a length. */
+export const MIN_WORDS = 400
 
 /** Keywords owned by the service (pillar) pages. Blog posts must not target them. */
 export const PILLAR_KEYWORDS = [
