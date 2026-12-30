@@ -15,9 +15,6 @@ const tel = computed(() => yuda.business.phone.replace(/[^\d+]/g, ''))
           <p class="mt-4 max-w-sm leading-relaxed text-fg-muted">
             İşletmeler için web tasarım, özel yazılım, mobil uygulama ve siber güvenlik hizmetleri.
           </p>
-          <p class="mt-4 text-sm text-fg-muted">
-            <span class="font-medium text-fg">Hizmet bölgesi:</span> {{ yuda.business.areaServed.join(', ') }}
-          </p>
         </div>
 
         <div>
@@ -33,12 +30,12 @@ const tel = computed(() => yuda.business.phone.replace(/[^\d+]/g, ''))
         <div>
           <h2 class="text-sm font-semibold text-fg">İletişim</h2>
           <ul class="mt-3 text-sm sm:mt-4 sm:space-y-2">
-            <li><a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">{{ yuda.business.email }}</a></li>
+            <li><a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">E-posta</a></li>
             <li v-if="tel"><a :href="`tel:${tel}`" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">{{ yuda.business.phone }}</a></li>
             <li><NuxtLink to="/iletisim" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">Teklif formu</NuxtLink></li>
             <li><NuxtLink to="/blog" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">Blog</NuxtLink></li>
-            <li v-for="url in yuda.business.sameAs" :key="url">
-              <a :href="url" target="_blank" rel="noopener me" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">{{ url.replace(/^https?:\/\/(www\.)?/, '') }}</a>
+            <li v-for="s in yuda.business.social" :key="s.url">
+              <a :href="s.url" :aria-label="`${s.site}: ${s.name}`" target="_blank" rel="noopener me" class="inline-flex min-h-11 items-center text-fg-muted hover:text-fg sm:min-h-0">{{ s.name }}</a>
             </li>
           </ul>
         </div>

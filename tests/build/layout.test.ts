@@ -17,9 +17,11 @@ describe('layout', () => {
   it('footer links the contact email', () => {
     expect(page.querySelector('footer a[href="mailto:contact@yuda.dev"]')).not.toBeNull()
   })
-  it('footer names the service area', () => {
-    const footer = page.querySelector('footer')!.text
-    expect(footer).toContain('Türkiye')
+  it('footer shows contacts by name, not as raw addresses', () => {
+    const footer = page.querySelector('footer')!
+    expect(footer.text).not.toMatch(/Hizmet bölgesi|contact@yuda\.dev|github\.com/)
+    expect(footer.querySelector('a[href="mailto:contact@yuda.dev"]')!.text).toBe('E-posta')
+    expect(footer.querySelector('a[href="https://github.com/yudasamuel"]')!.text).toBe('@yuda')
   })
   it('renders no tel: or wa.me links while phone/whatsapp are empty', () => {
     expect(page.querySelectorAll('a[href^="tel:"]')).toHaveLength(0)

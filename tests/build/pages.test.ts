@@ -44,8 +44,8 @@ describe('/iletisim', () => {
     expect(nodesOfType(page, 'ContactPage').length + nodesOfType(page, 'WebPage').filter((n) => [].concat(n['@type']).includes('ContactPage')).length).toBeGreaterThan(0)
     expect(nodesOfType(page, 'ProfessionalService')).toHaveLength(1)
   })
-  it('lists the service area and email', () => {
-    expect(page.text).toContain('Türkiye')
+  it('lists the email without a service-area card', () => {
+    expect(page.text).not.toContain('Hizmet bölgesi')
     expect(page.querySelector('main a[href="mailto:contact@yuda.dev"]')).not.toBeNull()
   })
 })

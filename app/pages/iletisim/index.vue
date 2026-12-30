@@ -50,13 +50,6 @@ const wa = computed(() => {
               </li>
             </ul>
           </div>
-          <div class="rounded-2xl border border-border bg-bg-subtle p-6">
-            <h2 class="font-semibold">Hizmet bölgesi</h2>
-            <ul class="mt-4 flex flex-wrap gap-2">
-              <li v-for="a in yuda.business.areaServed" :key="a" class="rounded-full border border-border bg-card px-3 py-1 text-sm text-fg-muted">{{ a }}</li>
-            </ul>
-            <p class="mt-4 text-sm text-fg-muted">Bu bölgelerde yüz yüze görüşebiliyoruz; diğer şehirlerdeki projeleri online yürütüyoruz.</p>
-          </div>
           <div class="rounded-2xl border border-border bg-card p-6">
             <h2 class="font-semibold">Ne zaman dönüş yaparız?</h2>
             <p class="mt-2 text-sm text-fg-muted">Hafta içi gelen taleplere genellikle aynı gün dönüş yapıyoruz.</p>

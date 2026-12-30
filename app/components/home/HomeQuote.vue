@@ -18,9 +18,8 @@ const wa = computed(() => {
         <UiButton v-if="wa" :to="wa" size="lg" variant="secondary">
           <Icon name="lucide:message-circle" class="size-4" aria-hidden="true" />WhatsApp'tan yaz
         </UiButton>
-        <a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center justify-center rounded-lg border border-border bg-card px-5 text-[0.9375rem] font-medium shadow-xs transition-colors duration-150 hover:bg-bg-inset">{{ yuda.business.email }}</a>
+        <a :href="`mailto:${yuda.business.email}`" class="inline-flex min-h-11 items-center justify-center rounded-lg border border-border bg-card px-5 text-[0.9375rem] font-medium shadow-xs transition-colors duration-150 hover:bg-bg-inset">E-posta gönder</a>
       </div>
-      <p class="mt-8 text-sm text-fg-muted">Hizmet bölgesi: {{ yuda.business.areaServed.join(', ') }}</p>
     </UiContainer>
   </section>
 </template>

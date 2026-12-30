@@ -11,6 +11,8 @@ export const business = {
   phone: filled ? '+90 555 000 00 00' : '',
   whatsapp: filled ? '+90 555 000 00 00' : '',
   areaServed: ['Türkiye'],
+  // Shown by name in the footer. `sameAs` (schema.org) lists the same profiles.
+  social: [{ site: 'GitHub', name: '@yuda', url: 'https://github.com/yudasamuel' }],
   sameAs: ['https://github.com/yudasamuel'] as string[],
 }
 

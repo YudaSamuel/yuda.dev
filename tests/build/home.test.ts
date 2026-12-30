@@ -75,9 +75,9 @@ describe('sections', () => {
   it('has an FAQ with at least 4 questions', () => {
     expect(page.querySelectorAll('section#sss details').length).toBeGreaterThanOrEqual(4)
   })
-  it('names the service area in the quote section', () => {
+  it('shows no service-area line in the quote section', () => {
     const text = page.querySelector('section#teklif')!.text
-    expect(text).toContain('Hizmet bölgesi: Türkiye')
+    expect(text).not.toContain('Hizmet bölgesi')
   })
   it('avoids doorway keyword lists', () => {
     expect(page.text.toLowerCase()).not.toContain('muratpaşa web tasarım')

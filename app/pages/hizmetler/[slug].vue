@@ -53,7 +53,6 @@ useSchemaOrg([
           </div>
           <ul class="mt-4 space-y-2 rounded-2xl border border-border bg-bg-subtle p-6 text-sm text-fg-muted">
             <li class="flex gap-2"><Icon name="lucide:shield-check" class="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />Güvenlik testi dahil</li>
-            <li class="flex gap-2"><Icon name="lucide:map-pin" class="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />{{ yuda.business.areaServed.join(', ') }}</li>
           </ul>
         </aside>
       </div>
