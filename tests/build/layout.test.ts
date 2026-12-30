@@ -21,7 +21,7 @@ describe('layout', () => {
     const footer = page.querySelector('footer')!
     expect(footer.text).not.toMatch(/Hizmet bölgesi|contact@yuda\.dev|github\.com/)
     expect(footer.querySelector('a[href="mailto:contact@yuda.dev"]')!.text).toBe('E-posta')
-    expect(footer.querySelector('a[href="https://github.com/yudasamuel"]')!.text).toBe('@yuda')
+    expect(footer.querySelector('a[href="https://github.com/yuda"]')!.text).toBe('@yuda')
   })
   it('renders no tel: or wa.me links while phone/whatsapp are empty', () => {
     expect(page.querySelectorAll('a[href^="tel:"]')).toHaveLength(0)
