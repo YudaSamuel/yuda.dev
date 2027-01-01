@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { yuda } = useAppConfig()
+const { reopen } = useCookieChoice()
 const { data: services } = await useAsyncData('footer-services', () =>
   queryCollection('services').select('path', 'navTitle', 'order').order('order', 'ASC').all())
 const year = new Date().getFullYear()
@@ -42,10 +43,11 @@ const tel = computed(() => yuda.business.phone.replace(/[^\d+]/g, ''))
       </div>
       <div class="flex flex-col gap-3 border-t border-border py-6 text-sm text-fg-muted sm:flex-row sm:justify-between">
         <p>© {{ year }} Yuda. Tüm hakları saklıdır.</p>
-        <p class="flex gap-6 sm:gap-4">
+        <div class="flex flex-wrap gap-x-6 sm:gap-x-4">
           <NuxtLink to="/sartlar" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0">Kullanım şartları</NuxtLink>
           <NuxtLink to="/gizlilik" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0">Gizlilik ve KVKK</NuxtLink>
-        </p>
+          <button v-if="yuda.analytics.measurementId" type="button" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0" @click="reopen">Çerez tercihleri</button>
+        </div>
       </div>
     </UiContainer>
   </footer>

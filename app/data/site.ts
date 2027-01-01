@@ -21,6 +21,9 @@ export const form = {
   accessKey: filled ? 'test-key' : '',
 }
 
+/** Google Analytics 4. Loads only on yuda.dev and only after consent; an empty id removes it and the notice. */
+export const analytics = { measurementId: 'G-TG7H08GL86' }
+
 export const author = {
   name: 'Yuda',
   url: '/hakkimizda',

@@ -75,3 +75,21 @@ describe('no city targeting', () => {
     expect(t).toContain('<link rel="canonical" href="https://yuda.dev/blog/web-sitesi-yaptirmak/">')
   })
 })
+
+describe('analytics only after consent', () => {
+  it('ships no page that loads or contacts Google Analytics by itself', () => {
+    const offenders = pages.filter((p) => p.page.querySelectorAll('script[src], link[href], img[src], iframe[src]')
+      .some((el) => /googletagmanager|google-analytics/.test(el.getAttribute('src') ?? el.getAttribute('href') ?? ''))).map((p) => p.route)
+    expect(offenders).toEqual([])
+  })
+  it('lets visitors change their cookie choice from every footer', () => {
+    const missing = pages.filter((p) => !p.page.querySelectorAll('footer button').some((b) => b.text.trim() === 'Çerez tercihleri')).map((p) => p.route)
+    expect(missing).toEqual([])
+  })
+  it('explains Google Analytics on the privacy page', () => {
+    const t = readPage('/gizlilik').querySelector('main')!.text
+    expect(t).toContain('Google Analytics')
+    expect(t).toContain('_ga')
+    expect(t).not.toMatch(/takip amaçlı çerez kullanmaz|çerez kullanmayan/)
+  })
+})
