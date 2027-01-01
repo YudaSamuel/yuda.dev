@@ -4,10 +4,10 @@ on:
   push:
     branches: [main]
   schedule:
-    # Publishes blog posts whose date has arrived (Europe/Istanbul day).
-    # GitHub can delay scheduled runs by hours, worst at the top of the hour,
-    # so run every 3 hours at an odd minute. Builds are idempotent.
-    # 00:17 UTC = 03:17 TR, 03:17 UTC = 06:17 TR, ...
+    # Publishes the post of the day (Europe/Istanbul) once. GitHub delays or drops
+    # most scheduled runs (1 to 4 of these 8 really ran per day in Nov-Dec 2026), so
+    # we try every 3 hours and the "check" job stops when the post is already live.
+    # First try of the day: 21:17 UTC = 00:17 TR.
     - cron: '17 */3 * * *'
   workflow_dispatch:
 
@@ -22,7 +22,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      needed: ${{ github.event_name != 'schedule' || steps.posts.outputs.needed }}
+    steps:
+      # GitHub disables scheduled workflows after 60 days without repository activity.
+      # Re-enabling via the API on every scheduled run keeps future-dated posts publishing
+      # even when you write posts far ahead and push nothing for months.
+      - name: Keep the daily schedule alive
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
+
+      - if: github.event_name == 'schedule'
+        uses: actions/checkout@v4
+
+      - if: github.event_name == 'schedule'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Is a post due that is not live yet?
+        id: posts
+        if: github.event_name == 'schedule'
+        run: node scripts/needs-publish.mjs
+
   build:
+    needs: check
+    if: needs.check.outputs.needed == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -48,15 +77,6 @@ jobs:
 
       - name: Check internal links
         run: npm run check:links
-
-      # GitHub disables scheduled workflows after 60 days without repository activity.
-      # Re-enabling via the API on every scheduled run keeps future-dated posts publishing
-      # even when you write posts far ahead and push nothing for months.
-      - name: Keep the daily schedule alive
-        if: github.event_name == 'schedule'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
 
       - uses: actions/upload-pages-artifact@v3
         with:

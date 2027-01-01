@@ -1,6 +1,6 @@
 # İçerik Takvimi (12 hafta, haftada 3 yazı)
 
-Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) derlenir; `date` alanı o güne ayarlanan yazı otomatik yayına girer.
+Ocak 2027'den itibaren **günde bir yazı**. `date` alanı o güne ayarlanan yazı, gün içinde kendiliğinden bir kez yayınlanır.
 
 **Kurallar**
 - **Tek kelime, tek sayfa:** "Ana kelime" sütunundaki her kelime yalnızca bir sayfaya ait. Hizmet sayfalarının kelimeleri ("antalya web tasarım" vb.) blogda hedeflenmez.
@@ -30,6 +30,45 @@ Yayın günleri: **Pazartesi, Çarşamba, Cuma**. Site her sabah 06:00'da (TR) d
 | Villa Kiralama Sitesi Yaptırmak (21 Aralık) | villa kiralama sitesi yaptırmak | web-tasarim |
 | Web Sitesi Fiyatları 2027 (30 Aralık) | web sitesi fiyatları 2027 | web-tasarim |
 | Sitem Google'da Çıkmıyor (4 Ocak) | sitem google'da çıkmıyor | web-tasarim |
+
+## Ocak 2027: günlük plan (güncel plan bu)
+
+Günde bir yazı. Kelimeler Google'ın Türkiye arama önerilerinden alındı (1 Ocak 2027), yani gerçekten aranıyorlar; aylık hacimleri ölçülmedi. Aşağıdaki eski tablo artık konu havuzudur.
+
+**Seçim ölçütü:** dar soru, ilk sayfada yardım sayfası, forum, çeviri ya da satıcı blogu var, bizim bildiğimiz bir iş. Kaynağı doğrulanamayan konu o güne yetişmezse atlanır; boş gün, yanlış bilgiden iyidir.
+
+| Gün | Ana kelime | Pillar | Durum |
+|---|---|---|---|
+| 2 Cmt | otel wifi girdiğim siteleri görebilir mi | siber-guvenlik | hazır |
+| 3 Paz | xmlrpc php nedir | siber-guvenlik | hazır |
+| 4 Pzt | sitem google'da çıkmıyor | web-tasarim | hazır |
+| 5 Sal | domain transfer kodu nasıl alınır | web-tasarim | hazır |
+| 6 Çar | qr menü zorunlu mu | yazilim-gelistirme | hazır |
+| 7 Per | telegram bot token nasıl alınır | yazilim-gelistirme | hazır |
+| 8 Cum | google işletme profili sahiplik talebi | web-tasarim | hazır |
+| 9 Cmt | idor zafiyeti nedir | siber-guvenlik | hazır |
+| 10 Paz | mail spam olarak düşüyor | web-tasarim | hazır |
+| 11 Pzt | httponly cookie nedir | siber-guvenlik |  |
+| 12 Sal | google işletme olumsuz yorum silme | web-tasarim |  |
+| 13 Çar | otel kanal yöneticisi nedir | yazilim-gelistirme |  |
+| 14 Per | csrf token nedir | siber-guvenlik |  |
+| 15 Cum | yazılım lisans sözleşmesi örneği | /urunler/lisans-sistemi |  |
+| 16 Cmt | google harita yanlış konum düzeltme | web-tasarim |  |
+| 17 Paz | canonical etiketi nedir | web-tasarim |  |
+| 18 Pzt | çerez politikası zorunlu mu | web-tasarim | resmi metin gerekli |
+| 19 Sal | otel rezervasyon motoru | yazilim-gelistirme |  |
+| 20 Çar | security.txt nedir | siber-guvenlik |  |
+| 21 Per | freelance yazılım sözleşmesi örneği | yazilim-gelistirme |  |
+| 22 Cum | noindex etiketi tarafından hariç tutuldu | web-tasarim |  |
+| 23 Cmt | nuxt js nedir | web-tasarim |  |
+| 24 Paz | otel merkezi tv sistemi | yazilim-gelistirme |  |
+| 25 Pzt | villa kiralama izin belgesi nasıl alınır | web-tasarim | 2025 değişikliğinin resmi metni gerekli |
+| 26 Sal | dmarc raporu nedir | siber-guvenlik |  |
+| 27 Çar | iys kayıt nasıl yapılır | web-tasarim | resmi metin gerekli |
+| 28 Per | nginx reverse proxy https | /urunler/proxy-chain |  |
+| 29 Cum | qr kodlu menü nasıl yapılır | yazilim-gelistirme |  |
+| 30 Cmt | vue v-html güvenli mi | siber-guvenlik |  |
+| 31 Paz | otel wifi sistemleri | siber-guvenlik |  |
 
 ## Takvim
 

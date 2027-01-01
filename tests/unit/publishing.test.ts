@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { isPublished, todayInIstanbul } from '~/utils/publishing'
 
 describe('todayInIstanbul', () => {
@@ -36,5 +36,19 @@ describe('isPublished', () => {
   })
   it('accepts ISO datetime strings by their date part', () => {
     expect(isPublished({ date: '2026-11-22T00:00:00.000Z' }, build)).toBe(true)
+  })
+})
+
+describe('in the browser', () => {
+  // The build already left unpublished posts out, so a visitor's clock must never
+  // turn a page they were just served into a 404.
+  beforeEach(() => { vi.stubGlobal('window', {}) })
+  afterEach(() => { vi.unstubAllGlobals() })
+
+  it('trusts the build instead of the visitor clock', () => {
+    expect(isPublished({ date: '2099-01-01' })).toBe(true)
+  })
+  it('still hides drafts', () => {
+    expect(isPublished({ date: '2026-01-01', draft: true })).toBe(false)
   })
 })

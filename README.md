@@ -46,7 +46,7 @@ draft: false
 Yazı içeriği (Markdown)...
 ```
 
-- **İleri tarihli yayın:** `date` gelecekteyse yazı listelenmez, sitemap'e ve RSS'e girmez. Site 3 saatte bir otomatik yeniden derlenir (GitHub zamanlanmış görevleri saatlerce geciktirebildiği için); tarihi gelen yazı genellikle sabah saatlerinde yayına girer. Yazıları toplu yazıp tarihlerini dağıtabilirsin.
+- **İleri tarihli yayın:** `date` gelecekteyse yazı listelenmez, sitemap'e ve RSS'e girmez. Gün içinde birkaç kez kontrol yapılır (GitHub zamanlanmış görevlerin çoğunu geciktirdiği veya atladığı için), ama site yalnızca günün yazısı henüz canlıda değilse bir kez yayınlanır. Yazı genellikle gece ya da sabah saatlerinde çıkar. Yazıları toplu yazıp tarihlerini dağıtabilirsin.
 - **İleri tarihi denemek:** `YUDA_NOW=2027-03-01T04:00:00Z npm run generate` ve ardından aynı değişkenle `npm run test:build`, siteyi o günmüş gibi derleyip test eder. Yeni yazılar eklemeden önce yayın günlerini böyle kontrol edebilirsin.
 - **Gizlilik:** Taslak ve tarihi gelmemiş yazılar build sırasında içerikten tamamen çıkarılır. HTML'e, sitemap'e, RSS'e ve tarayıcıya giden içerik veritabanına girmezler.
 - **Uzun süre push yapmazsan:** GitHub, 60 gün hareketsiz kalan depolarda zamanlanmış iş akışlarını kapatır. İş akışı her zamanlanmış çalışmada kendini yeniden etkinleştiriyor. Yine de Actions sekmesinde "Deploy to GitHub Pages" kapalı görünürse "Enable workflow" de.

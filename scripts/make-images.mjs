@@ -50,6 +50,13 @@ await cover('web-sitesi-fiyatlari', 'Web Sitesi Fiyatları 2027', 'İşletmeler 
 await cover('xss-nedir', 'XSS Nedir? chess.com Örneğiyle', 'Geliştiriciler İçin')
 await cover('sitem-googleda-cikmiyor', "Sitem Google'da Çıkmıyor", 'İşletmeler İçin')
 await cover('qr-menu-zorunlu-mu', 'QR Menü Zorunlu mu?', 'İşletmeler İçin')
+await cover('otel-wifi-girdigim-siteleri-gorebilir-mi', "Otel Wi-Fi'ı Neyi Görebilir?", 'İşletmeler İçin')
+await cover('xmlrpc-php-nedir', "xmlrpc.php Nedir, Kapatmalı mı?", 'Geliştiriciler İçin')
+await cover('domain-transfer-kodu-nasil-alinir', "Domain Transfer Kodu Nasıl Alınır?", 'İşletmeler İçin')
+await cover('telegram-bot-token-nasil-alinir', "Telegram Bot Token Nasıl Alınır?", 'Geliştiriciler İçin')
+await cover('google-isletme-profili-sahiplik-talebi', "Google İşletme Profili Sahiplik Talebi", 'İşletmeler İçin')
+await cover('idor-zafiyeti-nedir', "IDOR Zafiyeti Nedir?", 'Geliştiriciler İçin')
+await cover('mail-spam-olarak-dusuyor', "Mail Spam Olarak Düşüyor", 'İşletmeler İçin')
 await cover('test-planlanmis', 'Planlanmış Test Yazısı', 'Test')
 console.log('images done')
 
