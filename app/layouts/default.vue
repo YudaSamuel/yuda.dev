@@ -11,6 +11,6 @@
     </main>
     <SiteFooter />
     <SiteWhatsAppButton />
-    <SiteCookieNotice />
+    <SiteCookieSettings />
   </div>
 </template>

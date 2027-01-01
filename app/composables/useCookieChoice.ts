@@ -1,27 +1,18 @@
-/** The cookie notice and the visitor's choice. The footer button reopens the notice. */
+/** The cookie settings box, opened from the footer. */
 export function useCookieChoice() {
   const id = useAppConfig().yuda.analytics.measurementId
-  const open = useState('cerez-bildirimi', () => false)
-  const storage = () => window.localStorage
+  const open = useState('cerez-tercihleri', () => false)
 
-  function init() {
-    const choice = readChoice(storage)
-    if (choice === 'kabul') startAnalytics(window, id)
-    else if (!choice && id) open.value = true
-  }
-
-  function choose(choice: CookieChoice) {
-    saveChoice(storage, choice)
-    open.value = false
-    if (choice === 'kabul') startAnalytics(window, id)
-    else stopAnalytics(window, id)
-  }
-
-  async function reopen() {
+  async function show() {
     open.value = true
     await nextTick()
-    document.getElementById('cerez-bildirimi')?.focus()
+    document.getElementById('cerez-tercihleri')?.focus()
   }
 
-  return { open, init, choose, reopen }
+  function choose(on: boolean) {
+    setMeasurement(window, id, on)
+    open.value = false
+  }
+
+  return { open, show, choose }
 }

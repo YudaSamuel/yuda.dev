@@ -21,7 +21,7 @@ export const form = {
   accessKey: filled ? 'test-key' : '',
 }
 
-/** Google Analytics 4. Loads only on yuda.dev and only after consent; an empty id removes it and the notice. */
+/** Google Analytics 4, in the head of every page. An empty id removes it and the footer switch. */
 export const analytics = { measurementId: 'G-TG7H08GL86' }
 
 export const author = {

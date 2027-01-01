@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { yuda } = useAppConfig()
-const { reopen } = useCookieChoice()
+const { show } = useCookieChoice()
 const { data: services } = await useAsyncData('footer-services', () =>
   queryCollection('services').select('path', 'navTitle', 'order').order('order', 'ASC').all())
 const year = new Date().getFullYear()
@@ -46,7 +46,7 @@ const tel = computed(() => yuda.business.phone.replace(/[^\d+]/g, ''))
         <div class="flex flex-wrap gap-x-6 sm:gap-x-4">
           <NuxtLink to="/sartlar" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0">Kullanım şartları</NuxtLink>
           <NuxtLink to="/gizlilik" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0">Gizlilik ve KVKK</NuxtLink>
-          <button v-if="yuda.analytics.measurementId" type="button" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0" @click="reopen">Çerez tercihleri</button>
+          <button v-if="yuda.analytics.measurementId" type="button" class="inline-flex min-h-11 items-center hover:text-fg sm:min-h-0" @click="show">Çerez tercihleri</button>
         </div>
       </div>
     </UiContainer>

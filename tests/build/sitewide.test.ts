@@ -76,20 +76,22 @@ describe('no city targeting', () => {
   })
 })
 
-describe('analytics only after consent', () => {
-  it('ships no page that loads or contacts Google Analytics by itself', () => {
-    const offenders = pages.filter((p) => p.page.querySelectorAll('script[src], link[href], img[src], iframe[src]')
-      .some((el) => /googletagmanager|google-analytics/.test(el.getAttribute('src') ?? el.getAttribute('href') ?? ''))).map((p) => p.route)
+describe('analytics', () => {
+  const src = 'https://www.googletagmanager.com/gtag/js?id=G-TG7H08GL86'
+  it('has the Google tag exactly once in the HTML of every page, without blocking it', () => {
+    const offenders = pages.filter(({ page, html }) => {
+      const tags = page.querySelectorAll('script[src*="googletagmanager"]')
+      return tags.length !== 1 || tags[0]!.getAttribute('src') !== src || !tags[0]!.hasAttribute('async') || (html.match(/gtag\(\s*['"`]config['"`],\s*['"`]G-TG7H08GL86['"`]/g) ?? []).length !== 1
+    }).map((p) => p.route)
     expect(offenders).toEqual([])
   })
-  it('lets visitors change their cookie choice from every footer', () => {
+  it('lets visitors switch measurement off from every footer', () => {
     const missing = pages.filter((p) => !p.page.querySelectorAll('footer button').some((b) => b.text.trim() === 'Çerez tercihleri')).map((p) => p.route)
     expect(missing).toEqual([])
   })
-  it('explains Google Analytics on the privacy page', () => {
+  it('tells visitors on the privacy page that it loads without asking', () => {
     const t = readPage('/gizlilik').querySelector('main')!.text
-    expect(t).toContain('Google Analytics')
-    expect(t).toContain('_ga')
-    expect(t).not.toMatch(/takip amaçlı çerez kullanmaz|çerez kullanmayan/)
+    for (const s of ['Google Analytics', '_ga', 'otomatik olarak yüklenir', 'onay istenmez']) expect(t).toContain(s)
+    expect(t).not.toMatch(/kabul ederseniz|kabul ettiyseniz|açık rızanızla|çerez kullanmaz/i)
   })
 })

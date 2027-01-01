@@ -1,4 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
+import { analytics } from './app/data/site'
+import { analyticsSnippet, analyticsSrc } from './app/utils/analytics'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
@@ -50,6 +52,12 @@ export default defineNuxtConfig({
           tagPriority: 'critical',
           tagPosition: 'head',
         },
+        ...(analytics.measurementId
+          ? [
+              { innerHTML: analyticsSnippet(analytics.measurementId), tagPosition: 'head' as const },
+              { src: analyticsSrc(analytics.measurementId), async: true, fetchpriority: 'low' as const, tagPosition: 'head' as const },
+            ]
+          : []),
       ],
     },
   },

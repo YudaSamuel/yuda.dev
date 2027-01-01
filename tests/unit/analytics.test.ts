@@ -1,73 +1,69 @@
+import { runInNewContext } from 'node:vm'
 import { describe, expect, it } from 'vitest'
-import { readChoice, saveChoice, startAnalytics, stopAnalytics } from '../../app/utils/analytics'
+import { analyticsSnippet, setMeasurement } from '../../app/utils/analytics'
 
 const ID = 'G-TEST123456'
+const FLAG = `ga-disable-${ID}`
 
-function fakeWindow(hostname = 'yuda.dev', cookie = '') {
-  const scripts: { src: string; async: boolean }[] = []
-  const written: string[] = []
-  const win: any = {
-    location: { hostname },
-    document: {
-      createElement: () => ({ src: '', async: false }),
-      head: { append: (s: any) => scripts.push(s) },
-      get cookie() { return cookie },
-      set cookie(v: string) { written.push(v) },
-    },
-  }
-  const calls = () => (win.dataLayer ?? []).map((a: IArguments) => [...a])
-  return { win, scripts, written, calls }
+/** Runs the inline head snippet the way a browser would. */
+function runSnippet(hostname: string, storage: { getItem: (k: string) => string | null }) {
+  const win: any = { location: { hostname }, localStorage: storage, Date }
+  win.window = win
+  runInNewContext(analyticsSnippet(ID), win)
+  return { win, calls: win.dataLayer.map((a: IArguments) => [...a]) as unknown[][] }
 }
+const saved = (value: string | null) => ({ getItem: () => value })
 
-describe('cookie choice', () => {
-  const store = (value: string | null) => () => ({ getItem: () => value }) as unknown as Storage
-  it('reads a saved choice and ignores anything else', () => {
-    expect(readChoice(store('kabul'))).toBe('kabul')
-    expect(readChoice(store('red'))).toBe('red')
-    expect(readChoice(store(null))).toBeNull()
-    expect(readChoice(store('evet'))).toBeNull()
+describe('analyticsSnippet', () => {
+  it('measures every visitor of the live site, with ad features off', () => {
+    const { win, calls } = runSnippet('yuda.dev', saved(null))
+    expect(win[FLAG]).toBeUndefined()
+    expect(calls.map((c) => c[0])).toEqual(['consent', 'js', 'config'])
+    expect(calls[0]![2]).toEqual({ ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' })
+    expect(calls[2]!.slice(1)).toEqual([ID, { allow_google_signals: false, allow_ad_personalization_signals: false }])
   })
-  it('survives a browser that blocks storage', () => {
-    const blocked = () => { throw new Error('SecurityError') }
-    expect(readChoice(blocked)).toBeNull()
-    expect(() => saveChoice(blocked, 'red')).not.toThrow()
+  it('does not measure a visitor who switched it off', () => {
+    expect(runSnippet('yuda.dev', saved('red')).win[FLAG]).toBe(true)
+  })
+  it('does not count local previews', () => {
+    expect(runSnippet('localhost', saved(null)).win[FLAG]).toBe(true)
+  })
+  it('does not break the page when the browser blocks storage', () => {
+    expect(() => runSnippet('yuda.dev', { getItem: () => { throw new Error('SecurityError') } })).not.toThrow()
   })
 })
 
-describe('startAnalytics', () => {
-  it('loads Google Analytics once, with every ad feature off', () => {
-    const { win, scripts, calls } = fakeWindow()
-    startAnalytics(win, ID)
-    startAnalytics(win, ID)
-    expect(scripts.map((s) => s.src)).toEqual([`https://www.googletagmanager.com/gtag/js?id=${ID}`])
-    expect(scripts[0].async).toBe(true)
-    expect(calls()[0]).toEqual(['consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' }])
-    expect(calls().filter((c: unknown[]) => c[0] === 'config')).toEqual([['config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false }]])
-  })
-  it('never counts local previews or an empty id', () => {
-    for (const [host, id] of [['localhost', ID], ['yuda.dev', '']]) {
-      const { win, scripts } = fakeWindow(host)
-      startAnalytics(win, id!)
-      expect(scripts).toEqual([])
-      expect(win.dataLayer).toBeUndefined()
+describe('setMeasurement', () => {
+  function fakeWindow(hostname = 'yuda.dev', cookie = '') {
+    const written: string[] = []
+    const store: Record<string, string> = {}
+    const win: any = {
+      location: { hostname },
+      localStorage: { setItem: (k: string, v: string) => { store[k] = v } },
+      document: { get cookie() { return cookie }, set cookie(v: string) { written.push(v) } },
     }
-  })
-})
-
-describe('stopAnalytics', () => {
-  it('turns measurement off and deletes only the Analytics cookies', () => {
-    const { win, written } = fakeWindow('yuda.dev', '_ga=GA1.1.1; theme=dark; _ga_TEST123456=GS2; _gallery=1')
-    startAnalytics(win, ID)
-    stopAnalytics(win, ID)
-    expect(win[`ga-disable-${ID}`]).toBe(true)
+    return { win, written, store }
+  }
+  it('off: stops measuring, remembers it and deletes only the Analytics cookies', () => {
+    const { win, written, store } = fakeWindow('yuda.dev', '_ga=GA1.1.1; theme=dark; _ga_TEST123456=GS2; _gallery=1')
+    setMeasurement(win, ID, false)
+    expect(win[FLAG]).toBe(true)
+    expect(store['cerez-tercihi']).toBe('red')
     expect(new Set(written.map((w) => w.split('=')[0]))).toEqual(new Set(['_ga', '_ga_TEST123456']))
     expect(written.every((w) => /max-age=0/i.test(w))).toBe(true)
     expect(written.some((w) => w.includes('domain=.yuda.dev'))).toBe(true)
   })
-  it('measures again if the visitor changes their mind', () => {
-    const { win, scripts } = fakeWindow()
-    startAnalytics(win, ID); stopAnalytics(win, ID); startAnalytics(win, ID)
-    expect(win[`ga-disable-${ID}`]).toBe(false)
-    expect(scripts).toHaveLength(1)
+  it('on: measures again, but never on a local preview', () => {
+    const live = fakeWindow(); setMeasurement(live.win, ID, false); setMeasurement(live.win, ID, true)
+    expect(live.win[FLAG]).toBe(false)
+    expect(live.store['cerez-tercihi']).toBe('kabul')
+    const local = fakeWindow('localhost'); setMeasurement(local.win, ID, true)
+    expect(local.win[FLAG]).toBe(true)
+  })
+  it('still stops measuring when storage is blocked', () => {
+    const { win } = fakeWindow()
+    Object.defineProperty(win, 'localStorage', { get() { throw new Error('SecurityError') } })
+    setMeasurement(win, ID, false)
+    expect(win[FLAG]).toBe(true)
   })
 })

@@ -84,7 +84,7 @@ Eski görsel yolları (`/img/*.png`) korunur, `/terms.html` yeni `/sartlar` adre
   - `www.yuda.dev/*` → `https://yuda.dev/${1}` (301)
   - `yuda.dev/terms.html` → `https://yuda.dev/sartlar` (301). Sitede yedek yönlendirme sayfası da var.
 - **Managed robots.txt (AI eğitim botlarını engelleme):** açık kalabilir. Sitenin kendi robots.txt'si arama botlarına ve OAI-SearchBot/PerplexityBot'a izin verir.
-- **Web Analytics:** isteğe bağlı (çerezsiz). Sitede zaten Google Analytics var: kimliği `app/data/site.ts` içindeki `analytics.measurementId`, yalnızca ziyaretçi çerez bildirimini kabul edince ve yalnızca yuda.dev'de yüklenir.
+- **Web Analytics:** isteğe bağlı (çerezsiz). Sitede zaten Google Analytics var: kimliği `app/data/site.ts` içindeki `analytics.measurementId`, her sayfada onay istemeden yüklenir, ziyaretçi footer'daki "Çerez tercihleri" ile kapatabilir. Yerel önizlemeler sayılmaz.
 - **Speed → Brotli:** açık.
 
 ## 6. Yayın sonrası

@@ -18,13 +18,13 @@ Teklif ve iletişim formu aracılığıyla bize ilettiğiniz şu bilgiler işlen
 - Telefon numarası veya e-posta adresi
 - İlgilendiğiniz hizmet, bütçe aralığı ve mesajınızın içeriği
 
-Çerez bildiriminde "Kabul et" derseniz, ziyaretinize ait istatistik verileri de işlenir. Ayrıntıları aşağıdadır.
+Siteyi ziyaret ettiğinizde, ziyaretinize ait istatistik verileri de işlenir. Ayrıntıları aşağıdadır.
 
 ## 3. Çerezler ve Ziyaret İstatistikleri
 
-Siteyi kaç kişinin ziyaret ettiğini ve hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Google Analytics yalnızca siz kabul ederseniz yüklenir. Reddederseniz ya da seçim yapmazsanız hiçbir analiz çerezi yerleştirilmez ve site aynı şekilde çalışır.
+Siteyi kaç kişinin ziyaret ettiğini ve hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Google Analytics, siteyi açtığınızda otomatik olarak yüklenir; bunun için ayrıca onay istenmez.
 
-Kabul ettiğinizde tarayıcınıza şu çerezler yerleştirilir:
+Tarayıcınıza şu çerezler yerleştirilir:
 
 | Çerez | Ne işe yarar | Süre |
 |---|---|---|
@@ -33,22 +33,22 @@ Kabul ettiğinizde tarayıcınıza şu çerezler yerleştirilir:
 
 Bu yolla görüntülediğiniz sayfalar, siteye nereden geldiğiniz, cihaz ve tarayıcı türünüz ve yaklaşık konumunuz gibi bilgiler Google'a iletilir. Reklam çerezi kullanmıyoruz ve Google Analytics'in reklam özelliklerini kapalı tutuyoruz.
 
-Kararınızı sayfanın altındaki "Çerez tercihleri" bağlantısından istediğiniz zaman değiştirebilirsiniz. Reddettiğinizde ölçüm durur ve bu çerezler silinir. Seçiminiz ve açık/koyu tema tercihiniz yalnızca tarayıcınızda saklanır.
+Ölçülmek istemiyorsanız sayfanın altındaki "Çerez tercihleri" bağlantısından "Ölçümü kapat" seçeneğini kullanabilirsiniz. Kapattığınızda o tarayıcıda ölçüm durur, bu çerezler silinir ve site aynı şekilde çalışır. Seçiminiz ve açık/koyu tema tercihiniz yalnızca tarayıcınızda saklanır.
 
 ## 4. İşleme Amaçları
 
 - Teklif ve bilgi taleplerinize cevap vermek
 - Sizinle iletişime geçmek ve görüşme planlamak
 - Hizmet sözleşmesinin kurulmasına hazırlık yapmak
-- Onay verdiyseniz, site ziyaretlerini ölçmek ve içeriği geliştirmek
+- Site ziyaretlerini ölçmek ve içeriği geliştirmek
 
 ## 5. Hukuki Sebep
 
-Verileriniz, KVKK md. 5/2-c (sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması) ve md. 5/2-f (meşru menfaat) hukuki sebeplerine ve formda verdiğiniz onaya dayanılarak işlenir. Ziyaret istatistikleri yalnızca açık rızanızla (KVKK md. 5/1) işlenir.
+Verileriniz, KVKK md. 5/2-c (sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması) ve md. 5/2-f (meşru menfaat) hukuki sebeplerine ve formda verdiğiniz onaya dayanılarak işlenir. Ziyaret istatistikleri md. 5/2-f (meşru menfaat) kapsamında işlenir.
 
 ## 6. Aktarım
 
-Form gönderimleri, formu e-posta olarak iletmemizi sağlayan form hizmeti sağlayıcısı üzerinden bize ulaşır. Site trafiği, içerik dağıtım ve güvenlik hizmeti sağlayıcısı (Cloudflare) üzerinden geçer. Analiz çerezlerini kabul ettiyseniz ziyaret verileri Google'a aktarılır. Bu hizmet sağlayıcıların sunucuları yurt dışında bulunabilir. Verileriniz bunlar dışında üçüncü kişilerle paylaşılmaz ve pazarlama amacıyla kullanılmaz.
+Form gönderimleri, formu e-posta olarak iletmemizi sağlayan form hizmeti sağlayıcısı üzerinden bize ulaşır. Site trafiği, içerik dağıtım ve güvenlik hizmeti sağlayıcısı (Cloudflare) üzerinden geçer. Ziyaret istatistikleri Google'a aktarılır. Bu hizmet sağlayıcıların sunucuları yurt dışında bulunabilir. Verileriniz bunlar dışında üçüncü kişilerle paylaşılmaz ve pazarlama amacıyla kullanılmaz.
 
 ## 7. Saklama Süresi
 
